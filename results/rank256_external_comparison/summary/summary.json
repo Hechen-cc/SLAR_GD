@@ -1,0 +1,1810 @@
+{
+  "status": "complete",
+  "version": "external-rcv-comparison-v1",
+  "bundle_sha256": "656b09c17b37b32b7ad5efeb61c2c016f8ab2372c7629772f0d912db4cd5ee71",
+  "seeds": [
+    20260826,
+    20260926,
+    20261026
+  ],
+  "diseases": 48,
+  "positive_pairs": 150,
+  "summaries": {
+    "all_external_targets": {
+      "hgb_structure_rank256": {
+        "AP": {
+          "mean": 0.1951485400375008,
+          "seed_std": 0.00589952142731563,
+          "per_seed": {
+            "20260826": 0.18864942822662378,
+            "20260926": 0.20016600779697657,
+            "20261026": 0.19663018408890198
+          },
+          "diseases": 48
+        },
+        "NDCG@10": {
+          "mean": 0.23367390307947242,
+          "seed_std": 0.0058027147184752026,
+          "per_seed": {
+            "20260826": 0.22729995366294342,
+            "20260926": 0.23865003254086928,
+            "20261026": 0.23507172303460447
+          },
+          "diseases": 48
+        },
+        "MRR": {
+          "mean": 0.21663555105923324,
+          "seed_std": 0.009770372747349645,
+          "per_seed": {
+            "20260826": 0.20894113130686223,
+            "20260926": 0.22762818689388298,
+            "20261026": 0.21333733497695442
+          },
+          "diseases": 48
+        },
+        "P@1": {
+          "mean": 0.11805555555555555,
+          "seed_std": 0.0120281306081172,
+          "per_seed": {
+            "20260826": 0.10416666666666667,
+            "20260926": 0.125,
+            "20261026": 0.125
+          },
+          "diseases": 48
+        },
+        "R@10": {
+          "mean": 0.35694444444444445,
+          "seed_std": 0.011728712329204513,
+          "per_seed": {
+            "20260826": 0.35000000000000003,
+            "20260926": 0.3503472222222222,
+            "20261026": 0.37048611111111107
+          },
+          "diseases": 48
+        },
+        "HR@10": {
+          "mean": 0.4652777777777778,
+          "seed_std": 0.012028130608117226,
+          "per_seed": {
+            "20260826": 0.4583333333333333,
+            "20260926": 0.4583333333333333,
+            "20261026": 0.4791666666666667
+          },
+          "diseases": 48
+        }
+      },
+      "hgb_lore_concat_rank256": {
+        "AP": {
+          "mean": 0.2809220961678297,
+          "seed_std": 0.015865453119727296,
+          "per_seed": {
+            "20260826": 0.275309659139015,
+            "20260926": 0.29883089776071925,
+            "20261026": 0.26862573160375486
+          },
+          "diseases": 48
+        },
+        "NDCG@10": {
+          "mean": 0.3421327669277258,
+          "seed_std": 0.01877294067469798,
+          "per_seed": {
+            "20260826": 0.33539947995837754,
+            "20260926": 0.36334374947320663,
+            "20261026": 0.3276550713515931
+          },
+          "diseases": 48
+        },
+        "MRR": {
+          "mean": 0.2940724710984505,
+          "seed_std": 0.020007999543362808,
+          "per_seed": {
+            "20260826": 0.2899622505205258,
+            "20260926": 0.3158164008245404,
+            "20261026": 0.2764387619502854
+          },
+          "diseases": 48
+        },
+        "P@1": {
+          "mean": 0.13194444444444445,
+          "seed_std": 0.02405626121623441,
+          "per_seed": {
+            "20260826": 0.10416666666666667,
+            "20260926": 0.14583333333333334,
+            "20261026": 0.14583333333333334
+          },
+          "diseases": 48
+        },
+        "R@10": {
+          "mean": 0.5421296296296296,
+          "seed_std": 0.023370746845738016,
+          "per_seed": {
+            "20260826": 0.5277777777777778,
+            "20260926": 0.5690972222222223,
+            "20261026": 0.5295138888888888
+          },
+          "diseases": 48
+        },
+        "HR@10": {
+          "mean": 0.6180555555555556,
+          "seed_std": 0.024056261216234453,
+          "per_seed": {
+            "20260826": 0.6041666666666666,
+            "20260926": 0.6458333333333334,
+            "20261026": 0.6041666666666666
+          },
+          "diseases": 48
+        }
+      },
+      "hgb_lore_sirer_rank256": {
+        "AP": {
+          "mean": 0.32220583795572094,
+          "seed_std": 0.016509432383140607,
+          "per_seed": {
+            "20260826": 0.3270640186390595,
+            "20260926": 0.33574108029504773,
+            "20261026": 0.3038124149330556
+          },
+          "diseases": 48
+        },
+        "NDCG@10": {
+          "mean": 0.37468959092750853,
+          "seed_std": 0.008936096589778817,
+          "per_seed": {
+            "20260826": 0.38144022752278506,
+            "20260926": 0.3780726379226567,
+            "20261026": 0.3645559073370837
+          },
+          "diseases": 48
+        },
+        "MRR": {
+          "mean": 0.3376430503661518,
+          "seed_std": 0.02311770029591913,
+          "per_seed": {
+            "20260826": 0.3506402424839304,
+            "20260926": 0.35133684928067027,
+            "20261026": 0.31095205933385467
+          },
+          "diseases": 48
+        },
+        "P@1": {
+          "mean": 0.19444444444444445,
+          "seed_std": 0.024056261216234418,
+          "per_seed": {
+            "20260826": 0.20833333333333334,
+            "20260926": 0.20833333333333334,
+            "20261026": 0.16666666666666666
+          },
+          "diseases": 48
+        },
+        "R@10": {
+          "mean": 0.5464120370370371,
+          "seed_std": 0.02282265368204435,
+          "per_seed": {
+            "20260826": 0.5486111111111112,
+            "20260926": 0.5225694444444445,
+            "20261026": 0.5680555555555555
+          },
+          "diseases": 48
+        },
+        "HR@10": {
+          "mean": 0.625,
+          "seed_std": 0.02083333333333337,
+          "per_seed": {
+            "20260826": 0.625,
+            "20260926": 0.6041666666666666,
+            "20261026": 0.6458333333333334
+          },
+          "diseases": 48
+        }
+      },
+      "hergepred": {
+        "AP": {
+          "mean": 0.15108294188185706,
+          "seed_std": 0.008399919306260132,
+          "per_seed": {
+            "20260826": 0.15886690872803,
+            "20260926": 0.15220254897026916,
+            "20261026": 0.14217936794727207
+          },
+          "diseases": 48
+        },
+        "NDCG@10": {
+          "mean": 0.2015354554240832,
+          "seed_std": 0.0028190662752114537,
+          "per_seed": {
+            "20260826": 0.20295089960082535,
+            "20260926": 0.20336633984341065,
+            "20261026": 0.1982891268280135
+          },
+          "diseases": 48
+        },
+        "MRR": {
+          "mean": 0.18730568445003176,
+          "seed_std": 0.005980140873518684,
+          "per_seed": {
+            "20260826": 0.18557136387346573,
+            "20260926": 0.19396129737873638,
+            "20261026": 0.18238439209789323
+          },
+          "diseases": 48
+        },
+        "P@1": {
+          "mean": 0.08333333333333333,
+          "seed_std": 0.020833333333333336,
+          "per_seed": {
+            "20260826": 0.0625,
+            "20260926": 0.10416666666666667,
+            "20261026": 0.08333333333333333
+          },
+          "diseases": 48
+        },
+        "R@10": {
+          "mean": 0.34328703703703706,
+          "seed_std": 0.007024995789580358,
+          "per_seed": {
+            "20260826": 0.33888888888888885,
+            "20260926": 0.33958333333333335,
+            "20261026": 0.3513888888888889
+          },
+          "diseases": 48
+        },
+        "HR@10": {
+          "mean": 0.4166666666666667,
+          "seed_std": 0.0,
+          "per_seed": {
+            "20260826": 0.4166666666666667,
+            "20260926": 0.4166666666666667,
+            "20261026": 0.4166666666666667
+          },
+          "diseases": 48
+        }
+      },
+      "kdgene": {
+        "AP": {
+          "mean": 0.18029634575051232,
+          "seed_std": 0.0071866086795398035,
+          "per_seed": {
+            "20260826": 0.1752864780653678,
+            "20260926": 0.17707212052339158,
+            "20261026": 0.18853043866277755
+          },
+          "diseases": 48
+        },
+        "NDCG@10": {
+          "mean": 0.2075158395615622,
+          "seed_std": 0.007528300048768563,
+          "per_seed": {
+            "20260826": 0.20697768336614897,
+            "20260926": 0.20027105762887878,
+            "20261026": 0.2152987776896588
+          },
+          "diseases": 48
+        },
+        "MRR": {
+          "mean": 0.20989882162924578,
+          "seed_std": 0.005831477505165878,
+          "per_seed": {
+            "20260826": 0.20334119953930693,
+            "20260926": 0.21185312360009936,
+            "20261026": 0.21450214174833104
+          },
+          "diseases": 48
+        },
+        "P@1": {
+          "mean": 0.13194444444444445,
+          "seed_std": 0.012028130608117209,
+          "per_seed": {
+            "20260826": 0.125,
+            "20260926": 0.125,
+            "20261026": 0.14583333333333334
+          },
+          "diseases": 48
+        },
+        "R@10": {
+          "mean": 0.3101851851851852,
+          "seed_std": 0.020321648383044986,
+          "per_seed": {
+            "20260826": 0.3236111111111111,
+            "20260926": 0.2868055555555556,
+            "20261026": 0.3201388888888889
+          },
+          "diseases": 48
+        },
+        "HR@10": {
+          "mean": 0.4027777777777778,
+          "seed_std": 0.024056261216234418,
+          "per_seed": {
+            "20260826": 0.4166666666666667,
+            "20260926": 0.375,
+            "20261026": 0.4166666666666667
+          },
+          "diseases": 48
+        }
+      }
+    },
+    "targets_without_direct_literature": {
+      "hgb_structure_rank256": {
+        "AP": {
+          "mean": 0.14926586096890432,
+          "seed_std": 0.01951482358751459,
+          "per_seed": {
+            "20260826": 0.14515505791744582,
+            "20260926": 0.17050861023620287,
+            "20261026": 0.1321339147530642
+          },
+          "diseases": 14
+        },
+        "NDCG@10": {
+          "mean": 0.20466102957716195,
+          "seed_std": 0.018001517994819704,
+          "per_seed": {
+            "20260826": 0.20081016255795983,
+            "20260926": 0.22427636889539107,
+            "20261026": 0.1888965572781349
+          },
+          "diseases": 14
+        },
+        "MRR": {
+          "mean": 0.1766445928760455,
+          "seed_std": 0.03959262461749103,
+          "per_seed": {
+            "20260826": 0.16796086731068113,
+            "20260926": 0.21985830417189514,
+            "20261026": 0.14211460714556035
+          },
+          "diseases": 14
+        },
+        "P@1": {
+          "mean": 0.09523809523809523,
+          "seed_std": 0.041239304942116126,
+          "per_seed": {
+            "20260826": 0.07142857142857142,
+            "20260926": 0.14285714285714285,
+            "20261026": 0.07142857142857142
+          },
+          "diseases": 14
+        },
+        "R@10": {
+          "mean": 0.375,
+          "seed_std": 0.0,
+          "per_seed": {
+            "20260826": 0.375,
+            "20260926": 0.375,
+            "20261026": 0.375
+          },
+          "diseases": 14
+        },
+        "HR@10": {
+          "mean": 0.42857142857142855,
+          "seed_std": 0.0,
+          "per_seed": {
+            "20260826": 0.42857142857142855,
+            "20260926": 0.42857142857142855,
+            "20261026": 0.42857142857142855
+          },
+          "diseases": 14
+        }
+      },
+      "hgb_lore_concat_rank256": {
+        "AP": {
+          "mean": 0.14724097104736739,
+          "seed_std": 0.016601175981832177,
+          "per_seed": {
+            "20260826": 0.15464303935635096,
+            "20260926": 0.1588535283247252,
+            "20261026": 0.12822634546102601
+          },
+          "diseases": 14
+        },
+        "NDCG@10": {
+          "mean": 0.1950340898300464,
+          "seed_std": 0.014654452143319695,
+          "per_seed": {
+            "20260826": 0.1886601452656367,
+            "20260926": 0.211796134511256,
+            "20261026": 0.18464598971324644
+          },
+          "diseases": 14
+        },
+        "MRR": {
+          "mean": 0.16497886065610268,
+          "seed_std": 0.025591485217700403,
+          "per_seed": {
+            "20260826": 0.1778466169784386,
+            "20260926": 0.18158277212565924,
+            "20261026": 0.13550719286421026
+          },
+          "diseases": 14
+        },
+        "P@1": {
+          "mean": 0.07142857142857142,
+          "seed_std": 0.0,
+          "per_seed": {
+            "20260826": 0.07142857142857142,
+            "20260926": 0.07142857142857142,
+            "20261026": 0.07142857142857142
+          },
+          "diseases": 14
+        },
+        "R@10": {
+          "mean": 0.35119047619047616,
+          "seed_std": 0.04123930494211614,
+          "per_seed": {
+            "20260826": 0.30357142857142855,
+            "20260926": 0.375,
+            "20261026": 0.375
+          },
+          "diseases": 14
+        },
+        "HR@10": {
+          "mean": 0.40476190476190477,
+          "seed_std": 0.041239304942116105,
+          "per_seed": {
+            "20260826": 0.35714285714285715,
+            "20260926": 0.42857142857142855,
+            "20261026": 0.42857142857142855
+          },
+          "diseases": 14
+        }
+      },
+      "hgb_lore_sirer_rank256": {
+        "AP": {
+          "mean": 0.14426153706487055,
+          "seed_std": 0.017950111454898336,
+          "per_seed": {
+            "20260826": 0.1635892268539906,
+            "20260926": 0.14108127195349604,
+            "20261026": 0.12811411238712508
+          },
+          "diseases": 14
+        },
+        "NDCG@10": {
+          "mean": 0.19319725294691717,
+          "seed_std": 0.022321210748171623,
+          "per_seed": {
+            "20260826": 0.21832257605289776,
+            "20260926": 0.17565713688591264,
+            "20261026": 0.18561204590194116
+          },
+          "diseases": 14
+        },
+        "MRR": {
+          "mean": 0.17028193446876583,
+          "seed_std": 0.03793820549346277,
+          "per_seed": {
+            "20260826": 0.21353955702100755,
+            "20260926": 0.15464403334136595,
+            "20261026": 0.1426622130439239
+          },
+          "diseases": 14
+        },
+        "P@1": {
+          "mean": 0.09523809523809523,
+          "seed_std": 0.041239304942116126,
+          "per_seed": {
+            "20260826": 0.14285714285714285,
+            "20260926": 0.07142857142857142,
+            "20261026": 0.07142857142857142
+          },
+          "diseases": 14
+        },
+        "R@10": {
+          "mean": 0.35119047619047616,
+          "seed_std": 0.04123930494211614,
+          "per_seed": {
+            "20260826": 0.375,
+            "20260926": 0.30357142857142855,
+            "20261026": 0.375
+          },
+          "diseases": 14
+        },
+        "HR@10": {
+          "mean": 0.40476190476190477,
+          "seed_std": 0.041239304942116105,
+          "per_seed": {
+            "20260826": 0.42857142857142855,
+            "20260926": 0.35714285714285715,
+            "20261026": 0.42857142857142855
+          },
+          "diseases": 14
+        }
+      },
+      "hergepred": {
+        "AP": {
+          "mean": 0.09539252310909044,
+          "seed_std": 0.03886562655978311,
+          "per_seed": {
+            "20260826": 0.06430656188132121,
+            "20260926": 0.1389673461310962,
+            "20261026": 0.08290366131485394
+          },
+          "diseases": 14
+        },
+        "NDCG@10": {
+          "mean": 0.13162590767968782,
+          "seed_std": 0.047035650871070325,
+          "per_seed": {
+            "20260826": 0.08406992477243737,
+            "20260926": 0.17812335819727837,
+            "20261026": 0.13268444006934768
+          },
+          "diseases": 14
+        },
+        "MRR": {
+          "mean": 0.11629226948030584,
+          "seed_std": 0.0418915717211829,
+          "per_seed": {
+            "20260826": 0.0893217591960143,
+            "20260926": 0.16455319805266289,
+            "20261026": 0.09500185119224025
+          },
+          "diseases": 14
+        },
+        "P@1": {
+          "mean": 0.023809523809523808,
+          "seed_std": 0.041239304942116126,
+          "per_seed": {
+            "20260826": 0.0,
+            "20260926": 0.07142857142857142,
+            "20261026": 0.0
+          },
+          "diseases": 14
+        },
+        "R@10": {
+          "mean": 0.25595238095238093,
+          "seed_std": 0.08247860988423222,
+          "per_seed": {
+            "20260826": 0.16071428571428573,
+            "20260926": 0.30357142857142855,
+            "20261026": 0.30357142857142855
+          },
+          "diseases": 14
+        },
+        "HR@10": {
+          "mean": 0.30952380952380953,
+          "seed_std": 0.08247860988423227,
+          "per_seed": {
+            "20260826": 0.21428571428571427,
+            "20260926": 0.35714285714285715,
+            "20261026": 0.35714285714285715
+          },
+          "diseases": 14
+        }
+      },
+      "kdgene": {
+        "AP": {
+          "mean": 0.1450882889857643,
+          "seed_std": 0.0015600140205776509,
+          "per_seed": {
+            "20260826": 0.14377739321774483,
+            "20260926": 0.14467377988071314,
+            "20261026": 0.14681369385883497
+          },
+          "diseases": 14
+        },
+        "NDCG@10": {
+          "mean": 0.19735046940499737,
+          "seed_std": 0.00863202416130303,
+          "per_seed": {
+            "20260826": 0.20729059643334366,
+            "20260926": 0.19174224672840973,
+            "20261026": 0.19301856505323864
+          },
+          "diseases": 14
+        },
+        "MRR": {
+          "mean": 0.15759516117482578,
+          "seed_std": 0.001068690610035668,
+          "per_seed": {
+            "20260826": 0.15717638829760025,
+            "20260926": 0.1567992757208874,
+            "20261026": 0.15880981950598988
+          },
+          "diseases": 14
+        },
+        "P@1": {
+          "mean": 0.07142857142857142,
+          "seed_std": 0.0,
+          "per_seed": {
+            "20260826": 0.07142857142857142,
+            "20260926": 0.07142857142857142,
+            "20261026": 0.07142857142857142
+          },
+          "diseases": 14
+        },
+        "R@10": {
+          "mean": 0.39880952380952384,
+          "seed_std": 0.04123930494211614,
+          "per_seed": {
+            "20260826": 0.44642857142857145,
+            "20260926": 0.375,
+            "20261026": 0.375
+          },
+          "diseases": 14
+        },
+        "HR@10": {
+          "mean": 0.4523809523809524,
+          "seed_std": 0.04123930494211614,
+          "per_seed": {
+            "20260826": 0.5,
+            "20260926": 0.42857142857142855,
+            "20261026": 0.42857142857142855
+          },
+          "diseases": 14
+        }
+      }
+    }
+  },
+  "paired_contrasts": [
+    {
+      "target_group": "all_external_targets",
+      "reference": "kdgene",
+      "metric": "AP",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": 0.14190949220520865,
+      "CI95_low": 0.07180364047932207,
+      "CI95_high": 0.21953231443039814,
+      "diseases": 48,
+      "positive_diseases": 35,
+      "negative_diseases": 10,
+      "zero_diseases": 3,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "all_external_targets",
+      "reference": "kdgene",
+      "metric": "NDCG@10",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": 0.16717375136594637,
+      "CI95_low": 0.0869707439486004,
+      "CI95_high": 0.25347350705385846,
+      "diseases": 48,
+      "positive_diseases": 23,
+      "negative_diseases": 8,
+      "zero_diseases": 17,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "all_external_targets",
+      "reference": "kdgene",
+      "metric": "MRR",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": 0.12774422873690597,
+      "CI95_low": 0.045611480995255346,
+      "CI95_high": 0.2128620245039934,
+      "diseases": 48,
+      "positive_diseases": 34,
+      "negative_diseases": 10,
+      "zero_diseases": 4,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "all_external_targets",
+      "reference": "kdgene",
+      "metric": "P@1",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": 0.0625,
+      "CI95_low": -0.02777777777777778,
+      "CI95_high": 0.1597222222222222,
+      "diseases": 48,
+      "positive_diseases": 7,
+      "negative_diseases": 2,
+      "zero_diseases": 39,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "all_external_targets",
+      "reference": "kdgene",
+      "metric": "R@10",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": 0.23622685185185185,
+      "CI95_low": 0.11122685185185187,
+      "CI95_high": 0.362962962962963,
+      "diseases": 48,
+      "positive_diseases": 19,
+      "negative_diseases": 3,
+      "zero_diseases": 26,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "all_external_targets",
+      "reference": "kdgene",
+      "metric": "HR@10",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": 0.22222222222222224,
+      "CI95_low": 0.09027777777777779,
+      "CI95_high": 0.3611111111111111,
+      "diseases": 48,
+      "positive_diseases": 14,
+      "negative_diseases": 3,
+      "zero_diseases": 31,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "all_external_targets",
+      "reference": "hergepred",
+      "metric": "AP",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": 0.17112289607386388,
+      "CI95_low": 0.0842432479612686,
+      "CI95_high": 0.26218043537495267,
+      "diseases": 48,
+      "positive_diseases": 35,
+      "negative_diseases": 13,
+      "zero_diseases": 0,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "all_external_targets",
+      "reference": "hergepred",
+      "metric": "NDCG@10",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": 0.1731541355034254,
+      "CI95_low": 0.07994747329334007,
+      "CI95_high": 0.26927754500226037,
+      "diseases": 48,
+      "positive_diseases": 25,
+      "negative_diseases": 11,
+      "zero_diseases": 12,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "all_external_targets",
+      "reference": "hergepred",
+      "metric": "MRR",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": 0.15033736591612,
+      "CI95_low": 0.0592602715939013,
+      "CI95_high": 0.24407614939681152,
+      "diseases": 48,
+      "positive_diseases": 32,
+      "negative_diseases": 15,
+      "zero_diseases": 1,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "all_external_targets",
+      "reference": "hergepred",
+      "metric": "P@1",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": 0.11111111111111112,
+      "CI95_low": 0.006944444444444443,
+      "CI95_high": 0.22222222222222224,
+      "diseases": 48,
+      "positive_diseases": 11,
+      "negative_diseases": 5,
+      "zero_diseases": 32,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "all_external_targets",
+      "reference": "hergepred",
+      "metric": "R@10",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": 0.203125,
+      "CI95_low": 0.060185185185185196,
+      "CI95_high": 0.34723668981481465,
+      "diseases": 48,
+      "positive_diseases": 19,
+      "negative_diseases": 6,
+      "zero_diseases": 23,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "all_external_targets",
+      "reference": "hergepred",
+      "metric": "HR@10",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": 0.20833333333333334,
+      "CI95_low": 0.0625,
+      "CI95_high": 0.36111111111111116,
+      "diseases": 48,
+      "positive_diseases": 15,
+      "negative_diseases": 6,
+      "zero_diseases": 27,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "all_external_targets",
+      "reference": "hgb_structure_rank256",
+      "metric": "AP",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": 0.12705729791822015,
+      "CI95_low": 0.06766960126728101,
+      "CI95_high": 0.19476082536178463,
+      "diseases": 48,
+      "positive_diseases": 31,
+      "negative_diseases": 11,
+      "zero_diseases": 6,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "all_external_targets",
+      "reference": "hgb_structure_rank256",
+      "metric": "NDCG@10",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": 0.14101568784803611,
+      "CI95_low": 0.07637545569021163,
+      "CI95_high": 0.21450336705870982,
+      "diseases": 48,
+      "positive_diseases": 19,
+      "negative_diseases": 5,
+      "zero_diseases": 24,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "all_external_targets",
+      "reference": "hgb_structure_rank256",
+      "metric": "MRR",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": 0.12100749930691855,
+      "CI95_low": 0.062029855578730544,
+      "CI95_high": 0.19008413598716242,
+      "diseases": 48,
+      "positive_diseases": 29,
+      "negative_diseases": 11,
+      "zero_diseases": 8,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "all_external_targets",
+      "reference": "hgb_structure_rank256",
+      "metric": "P@1",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": 0.07638888888888888,
+      "CI95_low": 0.020833333333333332,
+      "CI95_high": 0.14583333333333334,
+      "diseases": 48,
+      "positive_diseases": 6,
+      "negative_diseases": 0,
+      "zero_diseases": 42,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "all_external_targets",
+      "reference": "hgb_structure_rank256",
+      "metric": "R@10",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": 0.1894675925925926,
+      "CI95_low": 0.09108796296296295,
+      "CI95_high": 0.3003472222222222,
+      "diseases": 48,
+      "positive_diseases": 14,
+      "negative_diseases": 1,
+      "zero_diseases": 33,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "all_external_targets",
+      "reference": "hgb_structure_rank256",
+      "metric": "HR@10",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": 0.15972222222222224,
+      "CI95_low": 0.0625,
+      "CI95_high": 0.2708333333333333,
+      "diseases": 48,
+      "positive_diseases": 9,
+      "negative_diseases": 1,
+      "zero_diseases": 38,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "all_external_targets",
+      "reference": "hgb_lore_concat_rank256",
+      "metric": "AP",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": 0.041283741787891216,
+      "CI95_low": 0.010213145706161098,
+      "CI95_high": 0.0783297428320388,
+      "diseases": 48,
+      "positive_diseases": 21,
+      "negative_diseases": 20,
+      "zero_diseases": 7,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "all_external_targets",
+      "reference": "hgb_lore_concat_rank256",
+      "metric": "NDCG@10",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": 0.03255682399978277,
+      "CI95_low": 0.005280272661604524,
+      "CI95_high": 0.06539613191279647,
+      "diseases": 48,
+      "positive_diseases": 16,
+      "negative_diseases": 10,
+      "zero_diseases": 22,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "all_external_targets",
+      "reference": "hgb_lore_concat_rank256",
+      "metric": "MRR",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": 0.04357057926770125,
+      "CI95_low": 0.009999715226482998,
+      "CI95_high": 0.08315529132339146,
+      "diseases": 48,
+      "positive_diseases": 18,
+      "negative_diseases": 22,
+      "zero_diseases": 8,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "all_external_targets",
+      "reference": "hgb_lore_concat_rank256",
+      "metric": "P@1",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": 0.0625,
+      "CI95_low": 0.01388888888888889,
+      "CI95_high": 0.125,
+      "diseases": 48,
+      "positive_diseases": 7,
+      "negative_diseases": 1,
+      "zero_diseases": 40,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "all_external_targets",
+      "reference": "hgb_lore_concat_rank256",
+      "metric": "R@10",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": 0.004282407407407409,
+      "CI95_low": -0.026970486111111112,
+      "CI95_high": 0.03611400462962959,
+      "diseases": 48,
+      "positive_diseases": 5,
+      "negative_diseases": 3,
+      "zero_diseases": 40,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "all_external_targets",
+      "reference": "hgb_lore_concat_rank256",
+      "metric": "HR@10",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": 0.006944444444444447,
+      "CI95_low": -0.020833333333333332,
+      "CI95_high": 0.03472222222222223,
+      "diseases": 48,
+      "positive_diseases": 3,
+      "negative_diseases": 2,
+      "zero_diseases": 43,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "targets_without_direct_literature",
+      "reference": "kdgene",
+      "metric": "AP",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": -0.0008267519208937304,
+      "CI95_low": -0.04940590390253099,
+      "CI95_high": 0.044134425344439156,
+      "diseases": 14,
+      "positive_diseases": 6,
+      "negative_diseases": 7,
+      "zero_diseases": 1,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "targets_without_direct_literature",
+      "reference": "kdgene",
+      "metric": "NDCG@10",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": -0.004153216458080163,
+      "CI95_low": -0.08422516283712,
+      "CI95_high": 0.06069473658282471,
+      "diseases": 14,
+      "positive_diseases": 4,
+      "negative_diseases": 3,
+      "zero_diseases": 7,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "targets_without_direct_literature",
+      "reference": "kdgene",
+      "metric": "MRR",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": 0.012686773293940001,
+      "CI95_low": -0.042568013396267174,
+      "CI95_high": 0.06722286198060325,
+      "diseases": 14,
+      "positive_diseases": 6,
+      "negative_diseases": 7,
+      "zero_diseases": 1,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "targets_without_direct_literature",
+      "reference": "kdgene",
+      "metric": "P@1",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": 0.023809523809523808,
+      "CI95_low": 0.0,
+      "CI95_high": 0.07142857142857142,
+      "diseases": 14,
+      "positive_diseases": 1,
+      "negative_diseases": 0,
+      "zero_diseases": 13,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "targets_without_direct_literature",
+      "reference": "kdgene",
+      "metric": "R@10",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": -0.047619047619047616,
+      "CI95_low": -0.23809523809523808,
+      "CI95_high": 0.11904761904761904,
+      "diseases": 14,
+      "positive_diseases": 1,
+      "negative_diseases": 2,
+      "zero_diseases": 11,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "targets_without_direct_literature",
+      "reference": "kdgene",
+      "metric": "HR@10",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": -0.047619047619047616,
+      "CI95_low": -0.23809523809523808,
+      "CI95_high": 0.11904761904761904,
+      "diseases": 14,
+      "positive_diseases": 1,
+      "negative_diseases": 2,
+      "zero_diseases": 11,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "targets_without_direct_literature",
+      "reference": "hergepred",
+      "metric": "AP",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": 0.04886901395578013,
+      "CI95_low": -0.015058423920352552,
+      "CI95_high": 0.13872925028324437,
+      "diseases": 14,
+      "positive_diseases": 8,
+      "negative_diseases": 6,
+      "zero_diseases": 0,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "targets_without_direct_literature",
+      "reference": "hergepred",
+      "metric": "NDCG@10",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": 0.061571345267229384,
+      "CI95_low": -0.005008681866591169,
+      "CI95_high": 0.1415529626177901,
+      "diseases": 14,
+      "positive_diseases": 4,
+      "negative_diseases": 2,
+      "zero_diseases": 8,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "targets_without_direct_literature",
+      "reference": "hergepred",
+      "metric": "MRR",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": 0.05398966498845998,
+      "CI95_low": -0.012373621763375068,
+      "CI95_high": 0.144228503279264,
+      "diseases": 14,
+      "positive_diseases": 7,
+      "negative_diseases": 7,
+      "zero_diseases": 0,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "targets_without_direct_literature",
+      "reference": "hergepred",
+      "metric": "P@1",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": 0.07142857142857142,
+      "CI95_low": -0.047619047619047616,
+      "CI95_high": 0.2380952380952381,
+      "diseases": 14,
+      "positive_diseases": 2,
+      "negative_diseases": 1,
+      "zero_diseases": 11,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "targets_without_direct_literature",
+      "reference": "hergepred",
+      "metric": "R@10",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": 0.09523809523809525,
+      "CI95_low": 0.0,
+      "CI95_high": 0.23809523809523814,
+      "diseases": 14,
+      "positive_diseases": 2,
+      "negative_diseases": 0,
+      "zero_diseases": 12,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "targets_without_direct_literature",
+      "reference": "hergepred",
+      "metric": "HR@10",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": 0.09523809523809525,
+      "CI95_low": 0.0,
+      "CI95_high": 0.2619047619047619,
+      "diseases": 14,
+      "positive_diseases": 2,
+      "negative_diseases": 0,
+      "zero_diseases": 12,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "targets_without_direct_literature",
+      "reference": "hgb_structure_rank256",
+      "metric": "AP",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": -0.005004323904033747,
+      "CI95_low": -0.016902157525663177,
+      "CI95_high": 0.003773093387603935,
+      "diseases": 14,
+      "positive_diseases": 2,
+      "negative_diseases": 11,
+      "zero_diseases": 1,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "targets_without_direct_literature",
+      "reference": "hgb_structure_rank256",
+      "metric": "NDCG@10",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": -0.011463776630244728,
+      "CI95_low": -0.036098102852677026,
+      "CI95_high": 0.0033011162822193757,
+      "diseases": 14,
+      "positive_diseases": 1,
+      "negative_diseases": 4,
+      "zero_diseases": 9,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "targets_without_direct_literature",
+      "reference": "hgb_structure_rank256",
+      "metric": "MRR",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": -0.006362658407279727,
+      "CI95_low": -0.018489262751828855,
+      "CI95_high": 0.003180218331678262,
+      "diseases": 14,
+      "positive_diseases": 2,
+      "negative_diseases": 11,
+      "zero_diseases": 1,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "targets_without_direct_literature",
+      "reference": "hgb_structure_rank256",
+      "metric": "P@1",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": 0.0,
+      "CI95_low": 0.0,
+      "CI95_high": 0.0,
+      "diseases": 14,
+      "positive_diseases": 0,
+      "negative_diseases": 0,
+      "zero_diseases": 14,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "targets_without_direct_literature",
+      "reference": "hgb_structure_rank256",
+      "metric": "R@10",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": -0.02380952380952381,
+      "CI95_low": -0.07142857142857142,
+      "CI95_high": 0.0,
+      "diseases": 14,
+      "positive_diseases": 0,
+      "negative_diseases": 1,
+      "zero_diseases": 13,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "targets_without_direct_literature",
+      "reference": "hgb_structure_rank256",
+      "metric": "HR@10",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": -0.02380952380952381,
+      "CI95_low": -0.07142857142857142,
+      "CI95_high": 0.0,
+      "diseases": 14,
+      "positive_diseases": 0,
+      "negative_diseases": 1,
+      "zero_diseases": 13,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "targets_without_direct_literature",
+      "reference": "hgb_lore_concat_rank256",
+      "metric": "AP",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": -0.002979433982496841,
+      "CI95_low": -0.01546131426096109,
+      "CI95_high": 0.007104926816302043,
+      "diseases": 14,
+      "positive_diseases": 5,
+      "negative_diseases": 7,
+      "zero_diseases": 2,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "targets_without_direct_literature",
+      "reference": "hgb_lore_concat_rank256",
+      "metric": "NDCG@10",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": -0.0018368368831291812,
+      "CI95_low": -0.01245235046763263,
+      "CI95_high": 0.008196779810349534,
+      "diseases": 14,
+      "positive_diseases": 2,
+      "negative_diseases": 2,
+      "zero_diseases": 10,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "targets_without_direct_literature",
+      "reference": "hgb_lore_concat_rank256",
+      "metric": "MRR",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": 0.0053030738126631045,
+      "CI95_low": -0.01393473363698216,
+      "CI95_high": 0.032542491616304264,
+      "diseases": 14,
+      "positive_diseases": 5,
+      "negative_diseases": 7,
+      "zero_diseases": 2,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "targets_without_direct_literature",
+      "reference": "hgb_lore_concat_rank256",
+      "metric": "P@1",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": 0.023809523809523808,
+      "CI95_low": 0.0,
+      "CI95_high": 0.07142857142857142,
+      "diseases": 14,
+      "positive_diseases": 1,
+      "negative_diseases": 0,
+      "zero_diseases": 13,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "targets_without_direct_literature",
+      "reference": "hgb_lore_concat_rank256",
+      "metric": "R@10",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": 0.0,
+      "CI95_low": 0.0,
+      "CI95_high": 0.0,
+      "diseases": 14,
+      "positive_diseases": 0,
+      "negative_diseases": 0,
+      "zero_diseases": 14,
+      "bootstrap_repeats": 10000
+    },
+    {
+      "target_group": "targets_without_direct_literature",
+      "reference": "hgb_lore_concat_rank256",
+      "metric": "HR@10",
+      "seeds_averaged_within_disease": 3,
+      "mean_difference": 0.0,
+      "CI95_low": 0.0,
+      "CI95_high": 0.0,
+      "diseases": 14,
+      "positive_diseases": 0,
+      "negative_diseases": 0,
+      "zero_diseases": 14,
+      "bootstrap_repeats": 10000
+    }
+  ],
+  "primary_AP_tests": [
+    {
+      "reference": "kdgene",
+      "mean_difference": 0.14190949220520865,
+      "two_sided_p": 0.0001,
+      "holm_adjusted_p": 0.0002
+    },
+    {
+      "reference": "hergepred",
+      "mean_difference": 0.17112289607386388,
+      "two_sided_p": 0.00035,
+      "holm_adjusted_p": 0.00035
+    }
+  ],
+  "aggregation": "average within disease over all three seeds, then disease-paired inference; seed SD separately",
+  "scope": "fixed-public-literature cross-database recovery; no test-label tuning",
+  "source_jobs": [
+    {
+      "method": "rank256",
+      "seed": 20260826,
+      "completion_sha256": "e44e2276da3ac227e08a09c42c7e58f98f6ca4459be052de8d52aea5bb3c9b0a",
+      "predictions_sha256": "0f69344ac388b968363a1ac8de756d829d042c0bf54aa34ab7ae71135216e071",
+      "runtime": {
+        "python": "3.10.11",
+        "numpy": "2.2.6",
+        "scipy": "1.15.3",
+        "scikit-learn": "1.7.2",
+        "joblib": "1.6.0",
+        "threadpoolctl": "3.6.0",
+        "gensim": "4.4.0"
+      },
+      "threads": 4,
+      "device": "cpu",
+      "source_sha256": {
+        "src/mfgh_gda/external_comparison.py": "1040e9d2edc355cad1b4539535cc47491dd324d72189f8bf5a1e3571c2fafd4d",
+        "src/mfgh_gda/external_comparison_runner.py": "28f2587ae4de1b3a742f8f6bfde6266b78f1fad68875173ba83255860b5f13af",
+        "src/mfgh_gda/external_training.py": "cf28bd4805307bd816281484b2caa8d2dabcc00969cd772658a6dd133ea5ea29",
+        "src/mfgh_gda/external_kdgene.py": "1f3162d1df6a5a5210e1ee6e88a1a7aa5f3dcfc2d38dcf665a549c7f0dc60079",
+        "src/mfgh_gda/rank256_sirer.py": "ec0c313ef3f76de19038cbe3b05d473958f93a7bf4e7eb49dd651d36159cf7e6",
+        "src/mfgh_gda/rank256_export.py": "26ddd1407a757b012451440628fa723719149c397be46f7ad9b37ca8790aa26b",
+        "src/mfgh_gda/experiments.py": "6703a7d624925f9489caf6528092890ed4e21bd1e74f3ac4d41c20a280a0cc30",
+        "src/mfgh_gda/splits.py": "a9d1d93194d63d20060d5fedba4f2f5d1ef7919c6b622fa791c941627aad21bd",
+        "src/mfgh_gda/final_sirer.py": "f14b1347a0283b2f7647afea054ff63c4e489ea7e22f3d9fb61c3fff8faf11d0",
+        "src/mfgh_gda/lore_features.py": "6f09533b6bf635291c8ddffd1d7a355b17c857ff08e858d5ec58c8bdd375844f",
+        "src/mfgh_gda/sirer_evidence_audit.py": "916275f563b567eb758d120bfb02866042f48a487e1df493085948b9bbe22efa",
+        "src/mfgh_gda/features.py": "5d851754046e2d55a813fc03a9523954dedb3b57c6251d6a8caa8755f62e836a",
+        "src/mfgh_gda/v5_features.py": "1994593787e55954bdf48ce9acd57e42211fa0b7098df97422c1102b3e941567",
+        "src/mfgh_gda/qrec_model.py": "846ffdfa5cfa897b11ca01111d899d778963d0af6f330b98a6d5fd3b7bda2c86",
+        "src/mfgh_gda/fusion.py": "5c8385d8b94a3dcbec37484ba64afda3aaf927afb92304fd8eac2be54ce7bbd6",
+        "src/mfgh_gda/rank256_external_validation.py": "867016e04a31ea88cc561e9496135e409736636c5b8780970ff1180800c53c0c",
+        "fair_comparison/fair_gda/__init__.py": "e8aa9599de70014acd010d6945b97576a931dbb2b9b3e5aa896393659224d9b6",
+        "fair_comparison/fair_gda/cli.py": "c09426a47a44734821792da40c75e866e1cb1876516eb978b0199d201a31ce6f",
+        "fair_comparison/fair_gda/evaluation.py": "0b4526bfccd0d6d921617a895cebe28cec4ad66e7a7cac952e1eae61c78e3e1e",
+        "fair_comparison/fair_gda/experiment.py": "62c151174fe320a5367b554c9c2297a4ac28a5caef27a363caac9e18bdf6bcd7",
+        "fair_comparison/fair_gda/io_utils.py": "4b7cc632d257685d6f5a985d886215c96ff7e91d0a2e38bddd6084792317b8cb",
+        "fair_comparison/fair_gda/kg_data.py": "2e5ecc4ecd30c0b608bf8ec411de8ac0b56e12d2801cf7388c8d58773a8f593b",
+        "fair_comparison/fair_gda/metrics.py": "7b6eb56f1a9601979fa8bfa90f8320c1e8375dc50e2f9cb788111b59a2499775",
+        "fair_comparison/fair_gda/models/__init__.py": "0efd5d7254e2e4c64f5577e9c295f6cdc499ea7003fab384bf33e17f19a15c07",
+        "fair_comparison/fair_gda/models/hergepred.py": "e4e032c68c0286f06b9568f5d089e1f7044304c12d98c6bd4426c29496a8ca5a",
+        "fair_comparison/fair_gda/models/kge.py": "3d72a162a246354c978944c72d380ff27a5868d096bbd969b3b5d886557a019e",
+        "fair_comparison/fair_gda/models/modulepred.py": "3b28460a35e0a0917fbcd680d7ead4e4cd220ee83e4d96a039daf16d0d445826",
+        "fair_comparison/fair_gda/models/nbfnet.py": "efdeeafb11834a369cb8f22fd6555f87423c9efea568bd2e5f0a43202e110fca",
+        "fair_comparison/fair_gda/models/pdgnet.py": "1d5994240c2908397874405ab321df7783cc6e5d89fb0554159e66e85e27ca42",
+        "fair_comparison/fair_gda/models/rotate.py": "3281d4be67aa4b931f12e807962045d82526a50e40e3fb435f172d4f40a3d92c",
+        "fair_comparison/fair_gda/models/simkgc.py": "e37c3d8e5af12b96597f8163968978dc7af3e9f349ae59cec81db2199e2a4292",
+        "fair_comparison/fair_gda/node2vec.py": "e7f08f9df948d483e076cb30b8d35b3f89317607eb2c7ecf1e99612e3fae6cb7",
+        "fair_comparison/fair_gda/paths.py": "05858058a06e9e51407f02f6936607e5d5ad9e6d174384c10ffce15f41465010",
+        "fair_comparison/fair_gda/protocol.py": "7f3ea1cca04d076d468188952293b29452a206ae28a02c0c78edf7f0fe2e28b7"
+      }
+    },
+    {
+      "method": "rank256",
+      "seed": 20260926,
+      "completion_sha256": "5f8f7f4b302c35571d3cd5fc1c2b9c4d739977a37004a97ac347d9862a6ab376",
+      "predictions_sha256": "dc3f4e0be5be6f6e507b2292b6d6da2fc65f622ed9f114711ea6b87e45b45fca",
+      "runtime": {
+        "python": "3.10.11",
+        "numpy": "2.2.6",
+        "scipy": "1.15.3",
+        "scikit-learn": "1.7.2",
+        "joblib": "1.6.0",
+        "threadpoolctl": "3.6.0",
+        "gensim": "4.4.0"
+      },
+      "threads": 4,
+      "device": "cpu",
+      "source_sha256": {
+        "src/mfgh_gda/external_comparison.py": "1040e9d2edc355cad1b4539535cc47491dd324d72189f8bf5a1e3571c2fafd4d",
+        "src/mfgh_gda/external_comparison_runner.py": "28f2587ae4de1b3a742f8f6bfde6266b78f1fad68875173ba83255860b5f13af",
+        "src/mfgh_gda/external_training.py": "cf28bd4805307bd816281484b2caa8d2dabcc00969cd772658a6dd133ea5ea29",
+        "src/mfgh_gda/external_kdgene.py": "1f3162d1df6a5a5210e1ee6e88a1a7aa5f3dcfc2d38dcf665a549c7f0dc60079",
+        "src/mfgh_gda/rank256_sirer.py": "ec0c313ef3f76de19038cbe3b05d473958f93a7bf4e7eb49dd651d36159cf7e6",
+        "src/mfgh_gda/rank256_export.py": "26ddd1407a757b012451440628fa723719149c397be46f7ad9b37ca8790aa26b",
+        "src/mfgh_gda/experiments.py": "6703a7d624925f9489caf6528092890ed4e21bd1e74f3ac4d41c20a280a0cc30",
+        "src/mfgh_gda/splits.py": "a9d1d93194d63d20060d5fedba4f2f5d1ef7919c6b622fa791c941627aad21bd",
+        "src/mfgh_gda/final_sirer.py": "f14b1347a0283b2f7647afea054ff63c4e489ea7e22f3d9fb61c3fff8faf11d0",
+        "src/mfgh_gda/lore_features.py": "6f09533b6bf635291c8ddffd1d7a355b17c857ff08e858d5ec58c8bdd375844f",
+        "src/mfgh_gda/sirer_evidence_audit.py": "916275f563b567eb758d120bfb02866042f48a487e1df493085948b9bbe22efa",
+        "src/mfgh_gda/features.py": "5d851754046e2d55a813fc03a9523954dedb3b57c6251d6a8caa8755f62e836a",
+        "src/mfgh_gda/v5_features.py": "1994593787e55954bdf48ce9acd57e42211fa0b7098df97422c1102b3e941567",
+        "src/mfgh_gda/qrec_model.py": "846ffdfa5cfa897b11ca01111d899d778963d0af6f330b98a6d5fd3b7bda2c86",
+        "src/mfgh_gda/fusion.py": "5c8385d8b94a3dcbec37484ba64afda3aaf927afb92304fd8eac2be54ce7bbd6",
+        "src/mfgh_gda/rank256_external_validation.py": "867016e04a31ea88cc561e9496135e409736636c5b8780970ff1180800c53c0c",
+        "fair_comparison/fair_gda/__init__.py": "e8aa9599de70014acd010d6945b97576a931dbb2b9b3e5aa896393659224d9b6",
+        "fair_comparison/fair_gda/cli.py": "c09426a47a44734821792da40c75e866e1cb1876516eb978b0199d201a31ce6f",
+        "fair_comparison/fair_gda/evaluation.py": "0b4526bfccd0d6d921617a895cebe28cec4ad66e7a7cac952e1eae61c78e3e1e",
+        "fair_comparison/fair_gda/experiment.py": "62c151174fe320a5367b554c9c2297a4ac28a5caef27a363caac9e18bdf6bcd7",
+        "fair_comparison/fair_gda/io_utils.py": "4b7cc632d257685d6f5a985d886215c96ff7e91d0a2e38bddd6084792317b8cb",
+        "fair_comparison/fair_gda/kg_data.py": "2e5ecc4ecd30c0b608bf8ec411de8ac0b56e12d2801cf7388c8d58773a8f593b",
+        "fair_comparison/fair_gda/metrics.py": "7b6eb56f1a9601979fa8bfa90f8320c1e8375dc50e2f9cb788111b59a2499775",
+        "fair_comparison/fair_gda/models/__init__.py": "0efd5d7254e2e4c64f5577e9c295f6cdc499ea7003fab384bf33e17f19a15c07",
+        "fair_comparison/fair_gda/models/hergepred.py": "e4e032c68c0286f06b9568f5d089e1f7044304c12d98c6bd4426c29496a8ca5a",
+        "fair_comparison/fair_gda/models/kge.py": "3d72a162a246354c978944c72d380ff27a5868d096bbd969b3b5d886557a019e",
+        "fair_comparison/fair_gda/models/modulepred.py": "3b28460a35e0a0917fbcd680d7ead4e4cd220ee83e4d96a039daf16d0d445826",
+        "fair_comparison/fair_gda/models/nbfnet.py": "efdeeafb11834a369cb8f22fd6555f87423c9efea568bd2e5f0a43202e110fca",
+        "fair_comparison/fair_gda/models/pdgnet.py": "1d5994240c2908397874405ab321df7783cc6e5d89fb0554159e66e85e27ca42",
+        "fair_comparison/fair_gda/models/rotate.py": "3281d4be67aa4b931f12e807962045d82526a50e40e3fb435f172d4f40a3d92c",
+        "fair_comparison/fair_gda/models/simkgc.py": "e37c3d8e5af12b96597f8163968978dc7af3e9f349ae59cec81db2199e2a4292",
+        "fair_comparison/fair_gda/node2vec.py": "e7f08f9df948d483e076cb30b8d35b3f89317607eb2c7ecf1e99612e3fae6cb7",
+        "fair_comparison/fair_gda/paths.py": "05858058a06e9e51407f02f6936607e5d5ad9e6d174384c10ffce15f41465010",
+        "fair_comparison/fair_gda/protocol.py": "7f3ea1cca04d076d468188952293b29452a206ae28a02c0c78edf7f0fe2e28b7"
+      }
+    },
+    {
+      "method": "rank256",
+      "seed": 20261026,
+      "completion_sha256": "4991b6d8eb7f140fa3c3b5e0bfc511a28654db094af2e2b2ced1658fbecd882b",
+      "predictions_sha256": "82ede6701346bfa4c61be78f060c9e3d8c01a13ce20e07b05101f775a5e8717b",
+      "runtime": {
+        "python": "3.10.11",
+        "numpy": "2.2.6",
+        "scipy": "1.15.3",
+        "scikit-learn": "1.7.2",
+        "joblib": "1.6.0",
+        "threadpoolctl": "3.6.0",
+        "gensim": "4.4.0"
+      },
+      "threads": 4,
+      "device": "cpu",
+      "source_sha256": {
+        "src/mfgh_gda/external_comparison.py": "1040e9d2edc355cad1b4539535cc47491dd324d72189f8bf5a1e3571c2fafd4d",
+        "src/mfgh_gda/external_comparison_runner.py": "28f2587ae4de1b3a742f8f6bfde6266b78f1fad68875173ba83255860b5f13af",
+        "src/mfgh_gda/external_training.py": "cf28bd4805307bd816281484b2caa8d2dabcc00969cd772658a6dd133ea5ea29",
+        "src/mfgh_gda/external_kdgene.py": "1f3162d1df6a5a5210e1ee6e88a1a7aa5f3dcfc2d38dcf665a549c7f0dc60079",
+        "src/mfgh_gda/rank256_sirer.py": "ec0c313ef3f76de19038cbe3b05d473958f93a7bf4e7eb49dd651d36159cf7e6",
+        "src/mfgh_gda/rank256_export.py": "26ddd1407a757b012451440628fa723719149c397be46f7ad9b37ca8790aa26b",
+        "src/mfgh_gda/experiments.py": "6703a7d624925f9489caf6528092890ed4e21bd1e74f3ac4d41c20a280a0cc30",
+        "src/mfgh_gda/splits.py": "a9d1d93194d63d20060d5fedba4f2f5d1ef7919c6b622fa791c941627aad21bd",
+        "src/mfgh_gda/final_sirer.py": "f14b1347a0283b2f7647afea054ff63c4e489ea7e22f3d9fb61c3fff8faf11d0",
+        "src/mfgh_gda/lore_features.py": "6f09533b6bf635291c8ddffd1d7a355b17c857ff08e858d5ec58c8bdd375844f",
+        "src/mfgh_gda/sirer_evidence_audit.py": "916275f563b567eb758d120bfb02866042f48a487e1df493085948b9bbe22efa",
+        "src/mfgh_gda/features.py": "5d851754046e2d55a813fc03a9523954dedb3b57c6251d6a8caa8755f62e836a",
+        "src/mfgh_gda/v5_features.py": "1994593787e55954bdf48ce9acd57e42211fa0b7098df97422c1102b3e941567",
+        "src/mfgh_gda/qrec_model.py": "846ffdfa5cfa897b11ca01111d899d778963d0af6f330b98a6d5fd3b7bda2c86",
+        "src/mfgh_gda/fusion.py": "5c8385d8b94a3dcbec37484ba64afda3aaf927afb92304fd8eac2be54ce7bbd6",
+        "src/mfgh_gda/rank256_external_validation.py": "867016e04a31ea88cc561e9496135e409736636c5b8780970ff1180800c53c0c",
+        "fair_comparison/fair_gda/__init__.py": "e8aa9599de70014acd010d6945b97576a931dbb2b9b3e5aa896393659224d9b6",
+        "fair_comparison/fair_gda/cli.py": "c09426a47a44734821792da40c75e866e1cb1876516eb978b0199d201a31ce6f",
+        "fair_comparison/fair_gda/evaluation.py": "0b4526bfccd0d6d921617a895cebe28cec4ad66e7a7cac952e1eae61c78e3e1e",
+        "fair_comparison/fair_gda/experiment.py": "62c151174fe320a5367b554c9c2297a4ac28a5caef27a363caac9e18bdf6bcd7",
+        "fair_comparison/fair_gda/io_utils.py": "4b7cc632d257685d6f5a985d886215c96ff7e91d0a2e38bddd6084792317b8cb",
+        "fair_comparison/fair_gda/kg_data.py": "2e5ecc4ecd30c0b608bf8ec411de8ac0b56e12d2801cf7388c8d58773a8f593b",
+        "fair_comparison/fair_gda/metrics.py": "7b6eb56f1a9601979fa8bfa90f8320c1e8375dc50e2f9cb788111b59a2499775",
+        "fair_comparison/fair_gda/models/__init__.py": "0efd5d7254e2e4c64f5577e9c295f6cdc499ea7003fab384bf33e17f19a15c07",
+        "fair_comparison/fair_gda/models/hergepred.py": "e4e032c68c0286f06b9568f5d089e1f7044304c12d98c6bd4426c29496a8ca5a",
+        "fair_comparison/fair_gda/models/kge.py": "3d72a162a246354c978944c72d380ff27a5868d096bbd969b3b5d886557a019e",
+        "fair_comparison/fair_gda/models/modulepred.py": "3b28460a35e0a0917fbcd680d7ead4e4cd220ee83e4d96a039daf16d0d445826",
+        "fair_comparison/fair_gda/models/nbfnet.py": "efdeeafb11834a369cb8f22fd6555f87423c9efea568bd2e5f0a43202e110fca",
+        "fair_comparison/fair_gda/models/pdgnet.py": "1d5994240c2908397874405ab321df7783cc6e5d89fb0554159e66e85e27ca42",
+        "fair_comparison/fair_gda/models/rotate.py": "3281d4be67aa4b931f12e807962045d82526a50e40e3fb435f172d4f40a3d92c",
+        "fair_comparison/fair_gda/models/simkgc.py": "e37c3d8e5af12b96597f8163968978dc7af3e9f349ae59cec81db2199e2a4292",
+        "fair_comparison/fair_gda/node2vec.py": "e7f08f9df948d483e076cb30b8d35b3f89317607eb2c7ecf1e99612e3fae6cb7",
+        "fair_comparison/fair_gda/paths.py": "05858058a06e9e51407f02f6936607e5d5ad9e6d174384c10ffce15f41465010",
+        "fair_comparison/fair_gda/protocol.py": "7f3ea1cca04d076d468188952293b29452a206ae28a02c0c78edf7f0fe2e28b7"
+      }
+    },
+    {
+      "method": "hergepred",
+      "seed": 20260826,
+      "completion_sha256": "2ce680dbf1b81b2ebdeb068b80fe80ce5caddcca46b8890f242dee44f0933feb",
+      "predictions_sha256": "0ea169f364950b571d3c80eba76bbbf382042367afcfdef137cb588cc660f611",
+      "runtime": {
+        "python": "3.10.11",
+        "numpy": "2.2.6",
+        "scipy": "1.15.3",
+        "scikit-learn": "1.7.2",
+        "joblib": "1.6.0",
+        "threadpoolctl": "3.6.0",
+        "gensim": "4.4.0"
+      },
+      "threads": 4,
+      "device": "cpu",
+      "source_sha256": {
+        "src/mfgh_gda/external_comparison.py": "1040e9d2edc355cad1b4539535cc47491dd324d72189f8bf5a1e3571c2fafd4d",
+        "src/mfgh_gda/external_comparison_runner.py": "28f2587ae4de1b3a742f8f6bfde6266b78f1fad68875173ba83255860b5f13af",
+        "src/mfgh_gda/external_training.py": "cf28bd4805307bd816281484b2caa8d2dabcc00969cd772658a6dd133ea5ea29",
+        "src/mfgh_gda/external_kdgene.py": "1f3162d1df6a5a5210e1ee6e88a1a7aa5f3dcfc2d38dcf665a549c7f0dc60079",
+        "src/mfgh_gda/rank256_sirer.py": "ec0c313ef3f76de19038cbe3b05d473958f93a7bf4e7eb49dd651d36159cf7e6",
+        "src/mfgh_gda/rank256_export.py": "26ddd1407a757b012451440628fa723719149c397be46f7ad9b37ca8790aa26b",
+        "src/mfgh_gda/experiments.py": "6703a7d624925f9489caf6528092890ed4e21bd1e74f3ac4d41c20a280a0cc30",
+        "src/mfgh_gda/splits.py": "a9d1d93194d63d20060d5fedba4f2f5d1ef7919c6b622fa791c941627aad21bd",
+        "src/mfgh_gda/final_sirer.py": "f14b1347a0283b2f7647afea054ff63c4e489ea7e22f3d9fb61c3fff8faf11d0",
+        "src/mfgh_gda/lore_features.py": "6f09533b6bf635291c8ddffd1d7a355b17c857ff08e858d5ec58c8bdd375844f",
+        "src/mfgh_gda/sirer_evidence_audit.py": "916275f563b567eb758d120bfb02866042f48a487e1df493085948b9bbe22efa",
+        "src/mfgh_gda/features.py": "5d851754046e2d55a813fc03a9523954dedb3b57c6251d6a8caa8755f62e836a",
+        "src/mfgh_gda/v5_features.py": "1994593787e55954bdf48ce9acd57e42211fa0b7098df97422c1102b3e941567",
+        "src/mfgh_gda/qrec_model.py": "846ffdfa5cfa897b11ca01111d899d778963d0af6f330b98a6d5fd3b7bda2c86",
+        "src/mfgh_gda/fusion.py": "5c8385d8b94a3dcbec37484ba64afda3aaf927afb92304fd8eac2be54ce7bbd6",
+        "src/mfgh_gda/rank256_external_validation.py": "867016e04a31ea88cc561e9496135e409736636c5b8780970ff1180800c53c0c",
+        "fair_comparison/fair_gda/__init__.py": "e8aa9599de70014acd010d6945b97576a931dbb2b9b3e5aa896393659224d9b6",
+        "fair_comparison/fair_gda/cli.py": "c09426a47a44734821792da40c75e866e1cb1876516eb978b0199d201a31ce6f",
+        "fair_comparison/fair_gda/evaluation.py": "0b4526bfccd0d6d921617a895cebe28cec4ad66e7a7cac952e1eae61c78e3e1e",
+        "fair_comparison/fair_gda/experiment.py": "62c151174fe320a5367b554c9c2297a4ac28a5caef27a363caac9e18bdf6bcd7",
+        "fair_comparison/fair_gda/io_utils.py": "4b7cc632d257685d6f5a985d886215c96ff7e91d0a2e38bddd6084792317b8cb",
+        "fair_comparison/fair_gda/kg_data.py": "2e5ecc4ecd30c0b608bf8ec411de8ac0b56e12d2801cf7388c8d58773a8f593b",
+        "fair_comparison/fair_gda/metrics.py": "7b6eb56f1a9601979fa8bfa90f8320c1e8375dc50e2f9cb788111b59a2499775",
+        "fair_comparison/fair_gda/models/__init__.py": "0efd5d7254e2e4c64f5577e9c295f6cdc499ea7003fab384bf33e17f19a15c07",
+        "fair_comparison/fair_gda/models/hergepred.py": "e4e032c68c0286f06b9568f5d089e1f7044304c12d98c6bd4426c29496a8ca5a",
+        "fair_comparison/fair_gda/models/kge.py": "3d72a162a246354c978944c72d380ff27a5868d096bbd969b3b5d886557a019e",
+        "fair_comparison/fair_gda/models/modulepred.py": "3b28460a35e0a0917fbcd680d7ead4e4cd220ee83e4d96a039daf16d0d445826",
+        "fair_comparison/fair_gda/models/nbfnet.py": "efdeeafb11834a369cb8f22fd6555f87423c9efea568bd2e5f0a43202e110fca",
+        "fair_comparison/fair_gda/models/pdgnet.py": "1d5994240c2908397874405ab321df7783cc6e5d89fb0554159e66e85e27ca42",
+        "fair_comparison/fair_gda/models/rotate.py": "3281d4be67aa4b931f12e807962045d82526a50e40e3fb435f172d4f40a3d92c",
+        "fair_comparison/fair_gda/models/simkgc.py": "e37c3d8e5af12b96597f8163968978dc7af3e9f349ae59cec81db2199e2a4292",
+        "fair_comparison/fair_gda/node2vec.py": "e7f08f9df948d483e076cb30b8d35b3f89317607eb2c7ecf1e99612e3fae6cb7",
+        "fair_comparison/fair_gda/paths.py": "05858058a06e9e51407f02f6936607e5d5ad9e6d174384c10ffce15f41465010",
+        "fair_comparison/fair_gda/protocol.py": "7f3ea1cca04d076d468188952293b29452a206ae28a02c0c78edf7f0fe2e28b7"
+      }
+    },
+    {
+      "method": "hergepred",
+      "seed": 20260926,
+      "completion_sha256": "7fbdfd998506e183aab04b404df6a4489e31f81f9d5a80ada3696c07d36d2d8f",
+      "predictions_sha256": "9c1a069fece4540d075600563525c051000965508076bcc91110697fc5552e5f",
+      "runtime": {
+        "python": "3.10.11",
+        "numpy": "2.2.6",
+        "scipy": "1.15.3",
+        "scikit-learn": "1.7.2",
+        "joblib": "1.6.0",
+        "threadpoolctl": "3.6.0",
+        "gensim": "4.4.0"
+      },
+      "threads": 4,
+      "device": "cpu",
+      "source_sha256": {
+        "src/mfgh_gda/external_comparison.py": "1040e9d2edc355cad1b4539535cc47491dd324d72189f8bf5a1e3571c2fafd4d",
+        "src/mfgh_gda/external_comparison_runner.py": "28f2587ae4de1b3a742f8f6bfde6266b78f1fad68875173ba83255860b5f13af",
+        "src/mfgh_gda/external_training.py": "cf28bd4805307bd816281484b2caa8d2dabcc00969cd772658a6dd133ea5ea29",
+        "src/mfgh_gda/external_kdgene.py": "1f3162d1df6a5a5210e1ee6e88a1a7aa5f3dcfc2d38dcf665a549c7f0dc60079",
+        "src/mfgh_gda/rank256_sirer.py": "ec0c313ef3f76de19038cbe3b05d473958f93a7bf4e7eb49dd651d36159cf7e6",
+        "src/mfgh_gda/rank256_export.py": "26ddd1407a757b012451440628fa723719149c397be46f7ad9b37ca8790aa26b",
+        "src/mfgh_gda/experiments.py": "6703a7d624925f9489caf6528092890ed4e21bd1e74f3ac4d41c20a280a0cc30",
+        "src/mfgh_gda/splits.py": "a9d1d93194d63d20060d5fedba4f2f5d1ef7919c6b622fa791c941627aad21bd",
+        "src/mfgh_gda/final_sirer.py": "f14b1347a0283b2f7647afea054ff63c4e489ea7e22f3d9fb61c3fff8faf11d0",
+        "src/mfgh_gda/lore_features.py": "6f09533b6bf635291c8ddffd1d7a355b17c857ff08e858d5ec58c8bdd375844f",
+        "src/mfgh_gda/sirer_evidence_audit.py": "916275f563b567eb758d120bfb02866042f48a487e1df493085948b9bbe22efa",
+        "src/mfgh_gda/features.py": "5d851754046e2d55a813fc03a9523954dedb3b57c6251d6a8caa8755f62e836a",
+        "src/mfgh_gda/v5_features.py": "1994593787e55954bdf48ce9acd57e42211fa0b7098df97422c1102b3e941567",
+        "src/mfgh_gda/qrec_model.py": "846ffdfa5cfa897b11ca01111d899d778963d0af6f330b98a6d5fd3b7bda2c86",
+        "src/mfgh_gda/fusion.py": "5c8385d8b94a3dcbec37484ba64afda3aaf927afb92304fd8eac2be54ce7bbd6",
+        "src/mfgh_gda/rank256_external_validation.py": "867016e04a31ea88cc561e9496135e409736636c5b8780970ff1180800c53c0c",
+        "fair_comparison/fair_gda/__init__.py": "e8aa9599de70014acd010d6945b97576a931dbb2b9b3e5aa896393659224d9b6",
+        "fair_comparison/fair_gda/cli.py": "c09426a47a44734821792da40c75e866e1cb1876516eb978b0199d201a31ce6f",
+        "fair_comparison/fair_gda/evaluation.py": "0b4526bfccd0d6d921617a895cebe28cec4ad66e7a7cac952e1eae61c78e3e1e",
+        "fair_comparison/fair_gda/experiment.py": "62c151174fe320a5367b554c9c2297a4ac28a5caef27a363caac9e18bdf6bcd7",
+        "fair_comparison/fair_gda/io_utils.py": "4b7cc632d257685d6f5a985d886215c96ff7e91d0a2e38bddd6084792317b8cb",
+        "fair_comparison/fair_gda/kg_data.py": "2e5ecc4ecd30c0b608bf8ec411de8ac0b56e12d2801cf7388c8d58773a8f593b",
+        "fair_comparison/fair_gda/metrics.py": "7b6eb56f1a9601979fa8bfa90f8320c1e8375dc50e2f9cb788111b59a2499775",
+        "fair_comparison/fair_gda/models/__init__.py": "0efd5d7254e2e4c64f5577e9c295f6cdc499ea7003fab384bf33e17f19a15c07",
+        "fair_comparison/fair_gda/models/hergepred.py": "e4e032c68c0286f06b9568f5d089e1f7044304c12d98c6bd4426c29496a8ca5a",
+        "fair_comparison/fair_gda/models/kge.py": "3d72a162a246354c978944c72d380ff27a5868d096bbd969b3b5d886557a019e",
+        "fair_comparison/fair_gda/models/modulepred.py": "3b28460a35e0a0917fbcd680d7ead4e4cd220ee83e4d96a039daf16d0d445826",
+        "fair_comparison/fair_gda/models/nbfnet.py": "efdeeafb11834a369cb8f22fd6555f87423c9efea568bd2e5f0a43202e110fca",
+        "fair_comparison/fair_gda/models/pdgnet.py": "1d5994240c2908397874405ab321df7783cc6e5d89fb0554159e66e85e27ca42",
+        "fair_comparison/fair_gda/models/rotate.py": "3281d4be67aa4b931f12e807962045d82526a50e40e3fb435f172d4f40a3d92c",
+        "fair_comparison/fair_gda/models/simkgc.py": "e37c3d8e5af12b96597f8163968978dc7af3e9f349ae59cec81db2199e2a4292",
+        "fair_comparison/fair_gda/node2vec.py": "e7f08f9df948d483e076cb30b8d35b3f89317607eb2c7ecf1e99612e3fae6cb7",
+        "fair_comparison/fair_gda/paths.py": "05858058a06e9e51407f02f6936607e5d5ad9e6d174384c10ffce15f41465010",
+        "fair_comparison/fair_gda/protocol.py": "7f3ea1cca04d076d468188952293b29452a206ae28a02c0c78edf7f0fe2e28b7"
+      }
+    },
+    {
+      "method": "hergepred",
+      "seed": 20261026,
+      "completion_sha256": "b7fd2e2ddb55514c6e24843142c66a19aa13b4da243511eae7a5b2cd5fd4c2db",
+      "predictions_sha256": "cd2bd79e91b46615807ad3e977c874c4c62363a89e15625382cfa9a80a301e23",
+      "runtime": {
+        "python": "3.10.11",
+        "numpy": "2.2.6",
+        "scipy": "1.15.3",
+        "scikit-learn": "1.7.2",
+        "joblib": "1.6.0",
+        "threadpoolctl": "3.6.0",
+        "gensim": "4.4.0"
+      },
+      "threads": 4,
+      "device": "cpu",
+      "source_sha256": {
+        "src/mfgh_gda/external_comparison.py": "1040e9d2edc355cad1b4539535cc47491dd324d72189f8bf5a1e3571c2fafd4d",
+        "src/mfgh_gda/external_comparison_runner.py": "28f2587ae4de1b3a742f8f6bfde6266b78f1fad68875173ba83255860b5f13af",
+        "src/mfgh_gda/external_training.py": "cf28bd4805307bd816281484b2caa8d2dabcc00969cd772658a6dd133ea5ea29",
+        "src/mfgh_gda/external_kdgene.py": "1f3162d1df6a5a5210e1ee6e88a1a7aa5f3dcfc2d38dcf665a549c7f0dc60079",
+        "src/mfgh_gda/rank256_sirer.py": "ec0c313ef3f76de19038cbe3b05d473958f93a7bf4e7eb49dd651d36159cf7e6",
+        "src/mfgh_gda/rank256_export.py": "26ddd1407a757b012451440628fa723719149c397be46f7ad9b37ca8790aa26b",
+        "src/mfgh_gda/experiments.py": "6703a7d624925f9489caf6528092890ed4e21bd1e74f3ac4d41c20a280a0cc30",
+        "src/mfgh_gda/splits.py": "a9d1d93194d63d20060d5fedba4f2f5d1ef7919c6b622fa791c941627aad21bd",
+        "src/mfgh_gda/final_sirer.py": "f14b1347a0283b2f7647afea054ff63c4e489ea7e22f3d9fb61c3fff8faf11d0",
+        "src/mfgh_gda/lore_features.py": "6f09533b6bf635291c8ddffd1d7a355b17c857ff08e858d5ec58c8bdd375844f",
+        "src/mfgh_gda/sirer_evidence_audit.py": "916275f563b567eb758d120bfb02866042f48a487e1df493085948b9bbe22efa",
+        "src/mfgh_gda/features.py": "5d851754046e2d55a813fc03a9523954dedb3b57c6251d6a8caa8755f62e836a",
+        "src/mfgh_gda/v5_features.py": "1994593787e55954bdf48ce9acd57e42211fa0b7098df97422c1102b3e941567",
+        "src/mfgh_gda/qrec_model.py": "846ffdfa5cfa897b11ca01111d899d778963d0af6f330b98a6d5fd3b7bda2c86",
+        "src/mfgh_gda/fusion.py": "5c8385d8b94a3dcbec37484ba64afda3aaf927afb92304fd8eac2be54ce7bbd6",
+        "src/mfgh_gda/rank256_external_validation.py": "867016e04a31ea88cc561e9496135e409736636c5b8780970ff1180800c53c0c",
+        "fair_comparison/fair_gda/__init__.py": "e8aa9599de70014acd010d6945b97576a931dbb2b9b3e5aa896393659224d9b6",
+        "fair_comparison/fair_gda/cli.py": "c09426a47a44734821792da40c75e866e1cb1876516eb978b0199d201a31ce6f",
+        "fair_comparison/fair_gda/evaluation.py": "0b4526bfccd0d6d921617a895cebe28cec4ad66e7a7cac952e1eae61c78e3e1e",
+        "fair_comparison/fair_gda/experiment.py": "62c151174fe320a5367b554c9c2297a4ac28a5caef27a363caac9e18bdf6bcd7",
+        "fair_comparison/fair_gda/io_utils.py": "4b7cc632d257685d6f5a985d886215c96ff7e91d0a2e38bddd6084792317b8cb",
+        "fair_comparison/fair_gda/kg_data.py": "2e5ecc4ecd30c0b608bf8ec411de8ac0b56e12d2801cf7388c8d58773a8f593b",
+        "fair_comparison/fair_gda/metrics.py": "7b6eb56f1a9601979fa8bfa90f8320c1e8375dc50e2f9cb788111b59a2499775",
+        "fair_comparison/fair_gda/models/__init__.py": "0efd5d7254e2e4c64f5577e9c295f6cdc499ea7003fab384bf33e17f19a15c07",
+        "fair_comparison/fair_gda/models/hergepred.py": "e4e032c68c0286f06b9568f5d089e1f7044304c12d98c6bd4426c29496a8ca5a",
+        "fair_comparison/fair_gda/models/kge.py": "3d72a162a246354c978944c72d380ff27a5868d096bbd969b3b5d886557a019e",
+        "fair_comparison/fair_gda/models/modulepred.py": "3b28460a35e0a0917fbcd680d7ead4e4cd220ee83e4d96a039daf16d0d445826",
+        "fair_comparison/fair_gda/models/nbfnet.py": "efdeeafb11834a369cb8f22fd6555f87423c9efea568bd2e5f0a43202e110fca",
+        "fair_comparison/fair_gda/models/pdgnet.py": "1d5994240c2908397874405ab321df7783cc6e5d89fb0554159e66e85e27ca42",
+        "fair_comparison/fair_gda/models/rotate.py": "3281d4be67aa4b931f12e807962045d82526a50e40e3fb435f172d4f40a3d92c",
+        "fair_comparison/fair_gda/models/simkgc.py": "e37c3d8e5af12b96597f8163968978dc7af3e9f349ae59cec81db2199e2a4292",
+        "fair_comparison/fair_gda/node2vec.py": "e7f08f9df948d483e076cb30b8d35b3f89317607eb2c7ecf1e99612e3fae6cb7",
+        "fair_comparison/fair_gda/paths.py": "05858058a06e9e51407f02f6936607e5d5ad9e6d174384c10ffce15f41465010",
+        "fair_comparison/fair_gda/protocol.py": "7f3ea1cca04d076d468188952293b29452a206ae28a02c0c78edf7f0fe2e28b7"
+      }
+    },
+    {
+      "method": "kdgene",
+      "seed": 20260826,
+      "completion_sha256": "63592044d67d928482d9857ee4a34712f63c8b052ca6c7cc397f77fb24b67e5a",
+      "predictions_sha256": "3a183ad10a35a588832e742708b757379a3bb546072a92630959720bcfb0afb2",
+      "runtime": {
+        "python": "3.10.11",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "scikit-learn": "1.7.2",
+        "joblib": "1.6.0",
+        "threadpoolctl": "3.6.0",
+        "gensim": "4.4.0",
+        "torch": "2.7.1+cu128"
+      },
+      "threads": 4,
+      "device": "cuda",
+      "source_sha256": {
+        "src/mfgh_gda/external_comparison.py": "1040e9d2edc355cad1b4539535cc47491dd324d72189f8bf5a1e3571c2fafd4d",
+        "src/mfgh_gda/external_comparison_runner.py": "28f2587ae4de1b3a742f8f6bfde6266b78f1fad68875173ba83255860b5f13af",
+        "src/mfgh_gda/external_training.py": "cf28bd4805307bd816281484b2caa8d2dabcc00969cd772658a6dd133ea5ea29",
+        "src/mfgh_gda/external_kdgene.py": "1f3162d1df6a5a5210e1ee6e88a1a7aa5f3dcfc2d38dcf665a549c7f0dc60079",
+        "src/mfgh_gda/rank256_sirer.py": "ec0c313ef3f76de19038cbe3b05d473958f93a7bf4e7eb49dd651d36159cf7e6",
+        "src/mfgh_gda/rank256_export.py": "26ddd1407a757b012451440628fa723719149c397be46f7ad9b37ca8790aa26b",
+        "src/mfgh_gda/experiments.py": "6703a7d624925f9489caf6528092890ed4e21bd1e74f3ac4d41c20a280a0cc30",
+        "src/mfgh_gda/splits.py": "a9d1d93194d63d20060d5fedba4f2f5d1ef7919c6b622fa791c941627aad21bd",
+        "src/mfgh_gda/final_sirer.py": "f14b1347a0283b2f7647afea054ff63c4e489ea7e22f3d9fb61c3fff8faf11d0",
+        "src/mfgh_gda/lore_features.py": "6f09533b6bf635291c8ddffd1d7a355b17c857ff08e858d5ec58c8bdd375844f",
+        "src/mfgh_gda/sirer_evidence_audit.py": "916275f563b567eb758d120bfb02866042f48a487e1df493085948b9bbe22efa",
+        "src/mfgh_gda/features.py": "5d851754046e2d55a813fc03a9523954dedb3b57c6251d6a8caa8755f62e836a",
+        "src/mfgh_gda/v5_features.py": "1994593787e55954bdf48ce9acd57e42211fa0b7098df97422c1102b3e941567",
+        "src/mfgh_gda/qrec_model.py": "846ffdfa5cfa897b11ca01111d899d778963d0af6f330b98a6d5fd3b7bda2c86",
+        "src/mfgh_gda/fusion.py": "5c8385d8b94a3dcbec37484ba64afda3aaf927afb92304fd8eac2be54ce7bbd6",
+        "src/mfgh_gda/rank256_external_validation.py": "867016e04a31ea88cc561e9496135e409736636c5b8780970ff1180800c53c0c",
+        "fair_comparison/fair_gda/__init__.py": "e8aa9599de70014acd010d6945b97576a931dbb2b9b3e5aa896393659224d9b6",
+        "fair_comparison/fair_gda/cli.py": "c09426a47a44734821792da40c75e866e1cb1876516eb978b0199d201a31ce6f",
+        "fair_comparison/fair_gda/evaluation.py": "0b4526bfccd0d6d921617a895cebe28cec4ad66e7a7cac952e1eae61c78e3e1e",
+        "fair_comparison/fair_gda/experiment.py": "62c151174fe320a5367b554c9c2297a4ac28a5caef27a363caac9e18bdf6bcd7",
+        "fair_comparison/fair_gda/io_utils.py": "4b7cc632d257685d6f5a985d886215c96ff7e91d0a2e38bddd6084792317b8cb",
+        "fair_comparison/fair_gda/kg_data.py": "2e5ecc4ecd30c0b608bf8ec411de8ac0b56e12d2801cf7388c8d58773a8f593b",
+        "fair_comparison/fair_gda/metrics.py": "7b6eb56f1a9601979fa8bfa90f8320c1e8375dc50e2f9cb788111b59a2499775",
+        "fair_comparison/fair_gda/models/__init__.py": "0efd5d7254e2e4c64f5577e9c295f6cdc499ea7003fab384bf33e17f19a15c07",
+        "fair_comparison/fair_gda/models/hergepred.py": "e4e032c68c0286f06b9568f5d089e1f7044304c12d98c6bd4426c29496a8ca5a",
+        "fair_comparison/fair_gda/models/kge.py": "3d72a162a246354c978944c72d380ff27a5868d096bbd969b3b5d886557a019e",
+        "fair_comparison/fair_gda/models/modulepred.py": "3b28460a35e0a0917fbcd680d7ead4e4cd220ee83e4d96a039daf16d0d445826",
+        "fair_comparison/fair_gda/models/nbfnet.py": "efdeeafb11834a369cb8f22fd6555f87423c9efea568bd2e5f0a43202e110fca",
+        "fair_comparison/fair_gda/models/pdgnet.py": "1d5994240c2908397874405ab321df7783cc6e5d89fb0554159e66e85e27ca42",
+        "fair_comparison/fair_gda/models/rotate.py": "3281d4be67aa4b931f12e807962045d82526a50e40e3fb435f172d4f40a3d92c",
+        "fair_comparison/fair_gda/models/simkgc.py": "e37c3d8e5af12b96597f8163968978dc7af3e9f349ae59cec81db2199e2a4292",
+        "fair_comparison/fair_gda/node2vec.py": "e7f08f9df948d483e076cb30b8d35b3f89317607eb2c7ecf1e99612e3fae6cb7",
+        "fair_comparison/fair_gda/paths.py": "05858058a06e9e51407f02f6936607e5d5ad9e6d174384c10ffce15f41465010",
+        "fair_comparison/fair_gda/protocol.py": "7f3ea1cca04d076d468188952293b29452a206ae28a02c0c78edf7f0fe2e28b7"
+      }
+    },
+    {
+      "method": "kdgene",
+      "seed": 20260926,
+      "completion_sha256": "07ecad7a884ab0a6af585252d98d0ff61f98f4aecf60908cff71c8efde449ed0",
+      "predictions_sha256": "063fcf0c3428db4bd3bb11f40d2a60573a9b50d70c4f7542e685115ed348420c",
+      "runtime": {
+        "python": "3.10.11",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "scikit-learn": "1.7.2",
+        "joblib": "1.6.0",
+        "threadpoolctl": "3.6.0",
+        "gensim": "4.4.0",
+        "torch": "2.7.1+cu128"
+      },
+      "threads": 4,
+      "device": "cuda",
+      "source_sha256": {
+        "src/mfgh_gda/external_comparison.py": "1040e9d2edc355cad1b4539535cc47491dd324d72189f8bf5a1e3571c2fafd4d",
+        "src/mfgh_gda/external_comparison_runner.py": "28f2587ae4de1b3a742f8f6bfde6266b78f1fad68875173ba83255860b5f13af",
+        "src/mfgh_gda/external_training.py": "cf28bd4805307bd816281484b2caa8d2dabcc00969cd772658a6dd133ea5ea29",
+        "src/mfgh_gda/external_kdgene.py": "1f3162d1df6a5a5210e1ee6e88a1a7aa5f3dcfc2d38dcf665a549c7f0dc60079",
+        "src/mfgh_gda/rank256_sirer.py": "ec0c313ef3f76de19038cbe3b05d473958f93a7bf4e7eb49dd651d36159cf7e6",
+        "src/mfgh_gda/rank256_export.py": "26ddd1407a757b012451440628fa723719149c397be46f7ad9b37ca8790aa26b",
+        "src/mfgh_gda/experiments.py": "6703a7d624925f9489caf6528092890ed4e21bd1e74f3ac4d41c20a280a0cc30",
+        "src/mfgh_gda/splits.py": "a9d1d93194d63d20060d5fedba4f2f5d1ef7919c6b622fa791c941627aad21bd",
+        "src/mfgh_gda/final_sirer.py": "f14b1347a0283b2f7647afea054ff63c4e489ea7e22f3d9fb61c3fff8faf11d0",
+        "src/mfgh_gda/lore_features.py": "6f09533b6bf635291c8ddffd1d7a355b17c857ff08e858d5ec58c8bdd375844f",
+        "src/mfgh_gda/sirer_evidence_audit.py": "916275f563b567eb758d120bfb02866042f48a487e1df493085948b9bbe22efa",
+        "src/mfgh_gda/features.py": "5d851754046e2d55a813fc03a9523954dedb3b57c6251d6a8caa8755f62e836a",
+        "src/mfgh_gda/v5_features.py": "1994593787e55954bdf48ce9acd57e42211fa0b7098df97422c1102b3e941567",
+        "src/mfgh_gda/qrec_model.py": "846ffdfa5cfa897b11ca01111d899d778963d0af6f330b98a6d5fd3b7bda2c86",
+        "src/mfgh_gda/fusion.py": "5c8385d8b94a3dcbec37484ba64afda3aaf927afb92304fd8eac2be54ce7bbd6",
+        "src/mfgh_gda/rank256_external_validation.py": "867016e04a31ea88cc561e9496135e409736636c5b8780970ff1180800c53c0c",
+        "fair_comparison/fair_gda/__init__.py": "e8aa9599de70014acd010d6945b97576a931dbb2b9b3e5aa896393659224d9b6",
+        "fair_comparison/fair_gda/cli.py": "c09426a47a44734821792da40c75e866e1cb1876516eb978b0199d201a31ce6f",
+        "fair_comparison/fair_gda/evaluation.py": "0b4526bfccd0d6d921617a895cebe28cec4ad66e7a7cac952e1eae61c78e3e1e",
+        "fair_comparison/fair_gda/experiment.py": "62c151174fe320a5367b554c9c2297a4ac28a5caef27a363caac9e18bdf6bcd7",
+        "fair_comparison/fair_gda/io_utils.py": "4b7cc632d257685d6f5a985d886215c96ff7e91d0a2e38bddd6084792317b8cb",
+        "fair_comparison/fair_gda/kg_data.py": "2e5ecc4ecd30c0b608bf8ec411de8ac0b56e12d2801cf7388c8d58773a8f593b",
+        "fair_comparison/fair_gda/metrics.py": "7b6eb56f1a9601979fa8bfa90f8320c1e8375dc50e2f9cb788111b59a2499775",
+        "fair_comparison/fair_gda/models/__init__.py": "0efd5d7254e2e4c64f5577e9c295f6cdc499ea7003fab384bf33e17f19a15c07",
+        "fair_comparison/fair_gda/models/hergepred.py": "e4e032c68c0286f06b9568f5d089e1f7044304c12d98c6bd4426c29496a8ca5a",
+        "fair_comparison/fair_gda/models/kge.py": "3d72a162a246354c978944c72d380ff27a5868d096bbd969b3b5d886557a019e",
+        "fair_comparison/fair_gda/models/modulepred.py": "3b28460a35e0a0917fbcd680d7ead4e4cd220ee83e4d96a039daf16d0d445826",
+        "fair_comparison/fair_gda/models/nbfnet.py": "efdeeafb11834a369cb8f22fd6555f87423c9efea568bd2e5f0a43202e110fca",
+        "fair_comparison/fair_gda/models/pdgnet.py": "1d5994240c2908397874405ab321df7783cc6e5d89fb0554159e66e85e27ca42",
+        "fair_comparison/fair_gda/models/rotate.py": "3281d4be67aa4b931f12e807962045d82526a50e40e3fb435f172d4f40a3d92c",
+        "fair_comparison/fair_gda/models/simkgc.py": "e37c3d8e5af12b96597f8163968978dc7af3e9f349ae59cec81db2199e2a4292",
+        "fair_comparison/fair_gda/node2vec.py": "e7f08f9df948d483e076cb30b8d35b3f89317607eb2c7ecf1e99612e3fae6cb7",
+        "fair_comparison/fair_gda/paths.py": "05858058a06e9e51407f02f6936607e5d5ad9e6d174384c10ffce15f41465010",
+        "fair_comparison/fair_gda/protocol.py": "7f3ea1cca04d076d468188952293b29452a206ae28a02c0c78edf7f0fe2e28b7"
+      }
+    },
+    {
+      "method": "kdgene",
+      "seed": 20261026,
+      "completion_sha256": "79c074accadf9b90afc5f78d10eaaacb7a24ab0a6a639dbc3addd498b922eb6d",
+      "predictions_sha256": "04b8c7602cea3039099dfc7042e88f80c6372c4618ec042c1e11c0fd3a541fdc",
+      "runtime": {
+        "python": "3.10.11",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "scikit-learn": "1.7.2",
+        "joblib": "1.6.0",
+        "threadpoolctl": "3.6.0",
+        "gensim": "4.4.0",
+        "torch": "2.7.1+cu128"
+      },
+      "threads": 4,
+      "device": "cuda",
+      "source_sha256": {
+        "src/mfgh_gda/external_comparison.py": "1040e9d2edc355cad1b4539535cc47491dd324d72189f8bf5a1e3571c2fafd4d",
+        "src/mfgh_gda/external_comparison_runner.py": "28f2587ae4de1b3a742f8f6bfde6266b78f1fad68875173ba83255860b5f13af",
+        "src/mfgh_gda/external_training.py": "cf28bd4805307bd816281484b2caa8d2dabcc00969cd772658a6dd133ea5ea29",
+        "src/mfgh_gda/external_kdgene.py": "1f3162d1df6a5a5210e1ee6e88a1a7aa5f3dcfc2d38dcf665a549c7f0dc60079",
+        "src/mfgh_gda/rank256_sirer.py": "ec0c313ef3f76de19038cbe3b05d473958f93a7bf4e7eb49dd651d36159cf7e6",
+        "src/mfgh_gda/rank256_export.py": "26ddd1407a757b012451440628fa723719149c397be46f7ad9b37ca8790aa26b",
+        "src/mfgh_gda/experiments.py": "6703a7d624925f9489caf6528092890ed4e21bd1e74f3ac4d41c20a280a0cc30",
+        "src/mfgh_gda/splits.py": "a9d1d93194d63d20060d5fedba4f2f5d1ef7919c6b622fa791c941627aad21bd",
+        "src/mfgh_gda/final_sirer.py": "f14b1347a0283b2f7647afea054ff63c4e489ea7e22f3d9fb61c3fff8faf11d0",
+        "src/mfgh_gda/lore_features.py": "6f09533b6bf635291c8ddffd1d7a355b17c857ff08e858d5ec58c8bdd375844f",
+        "src/mfgh_gda/sirer_evidence_audit.py": "916275f563b567eb758d120bfb02866042f48a487e1df493085948b9bbe22efa",
+        "src/mfgh_gda/features.py": "5d851754046e2d55a813fc03a9523954dedb3b57c6251d6a8caa8755f62e836a",
+        "src/mfgh_gda/v5_features.py": "1994593787e55954bdf48ce9acd57e42211fa0b7098df97422c1102b3e941567",
+        "src/mfgh_gda/qrec_model.py": "846ffdfa5cfa897b11ca01111d899d778963d0af6f330b98a6d5fd3b7bda2c86",
+        "src/mfgh_gda/fusion.py": "5c8385d8b94a3dcbec37484ba64afda3aaf927afb92304fd8eac2be54ce7bbd6",
+        "src/mfgh_gda/rank256_external_validation.py": "867016e04a31ea88cc561e9496135e409736636c5b8780970ff1180800c53c0c",
+        "fair_comparison/fair_gda/__init__.py": "e8aa9599de70014acd010d6945b97576a931dbb2b9b3e5aa896393659224d9b6",
+        "fair_comparison/fair_gda/cli.py": "c09426a47a44734821792da40c75e866e1cb1876516eb978b0199d201a31ce6f",
+        "fair_comparison/fair_gda/evaluation.py": "0b4526bfccd0d6d921617a895cebe28cec4ad66e7a7cac952e1eae61c78e3e1e",
+        "fair_comparison/fair_gda/experiment.py": "62c151174fe320a5367b554c9c2297a4ac28a5caef27a363caac9e18bdf6bcd7",
+        "fair_comparison/fair_gda/io_utils.py": "4b7cc632d257685d6f5a985d886215c96ff7e91d0a2e38bddd6084792317b8cb",
+        "fair_comparison/fair_gda/kg_data.py": "2e5ecc4ecd30c0b608bf8ec411de8ac0b56e12d2801cf7388c8d58773a8f593b",
+        "fair_comparison/fair_gda/metrics.py": "7b6eb56f1a9601979fa8bfa90f8320c1e8375dc50e2f9cb788111b59a2499775",
+        "fair_comparison/fair_gda/models/__init__.py": "0efd5d7254e2e4c64f5577e9c295f6cdc499ea7003fab384bf33e17f19a15c07",
+        "fair_comparison/fair_gda/models/hergepred.py": "e4e032c68c0286f06b9568f5d089e1f7044304c12d98c6bd4426c29496a8ca5a",
+        "fair_comparison/fair_gda/models/kge.py": "3d72a162a246354c978944c72d380ff27a5868d096bbd969b3b5d886557a019e",
+        "fair_comparison/fair_gda/models/modulepred.py": "3b28460a35e0a0917fbcd680d7ead4e4cd220ee83e4d96a039daf16d0d445826",
+        "fair_comparison/fair_gda/models/nbfnet.py": "efdeeafb11834a369cb8f22fd6555f87423c9efea568bd2e5f0a43202e110fca",
+        "fair_comparison/fair_gda/models/pdgnet.py": "1d5994240c2908397874405ab321df7783cc6e5d89fb0554159e66e85e27ca42",
+        "fair_comparison/fair_gda/models/rotate.py": "3281d4be67aa4b931f12e807962045d82526a50e40e3fb435f172d4f40a3d92c",
+        "fair_comparison/fair_gda/models/simkgc.py": "e37c3d8e5af12b96597f8163968978dc7af3e9f349ae59cec81db2199e2a4292",
+        "fair_comparison/fair_gda/node2vec.py": "e7f08f9df948d483e076cb30b8d35b3f89317607eb2c7ecf1e99612e3fae6cb7",
+        "fair_comparison/fair_gda/paths.py": "05858058a06e9e51407f02f6936607e5d5ad9e6d174384c10ffce15f41465010",
+        "fair_comparison/fair_gda/protocol.py": "7f3ea1cca04d076d468188952293b29452a206ae28a02c0c78edf7f0fe2e28b7"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2482 @@
+{
+  "version": "rank256-multiseed-fixed-model-v1",
+  "contract_sha256": "dc1283452893b8ea6a596ce62c72077bfeb666fae4fb5363f7a1ec18d97f5fac",
+  "status": "complete",
+  "smoke": false,
+  "requested_seeds": [
+    20260826,
+    20260926,
+    20261026
+  ],
+  "requested_folds_per_seed": 10,
+  "seed_folds_completed": 30,
+  "seed_folds_requested": 30,
+  "official_three_seed_tenfold_complete": true,
+  "per_seed": [
+    {
+      "seed": 20260826,
+      "setting": "full",
+      "metric": "AP",
+      "folds": 10,
+      "mean": 0.4427402112365302,
+      "fold_std": 0.00150301759462142
+    },
+    {
+      "seed": 20260826,
+      "setting": "full",
+      "metric": "NDCG@10",
+      "folds": 10,
+      "mean": 0.4922728191752681,
+      "fold_std": 0.0018626700077240379
+    },
+    {
+      "seed": 20260826,
+      "setting": "full",
+      "metric": "MRR",
+      "folds": 10,
+      "mean": 0.5516478655303076,
+      "fold_std": 0.003961223449960992
+    },
+    {
+      "seed": 20260826,
+      "setting": "full",
+      "metric": "P@1",
+      "folds": 10,
+      "mean": 0.47238183185214644,
+      "fold_std": 0.006017195360405006
+    },
+    {
+      "seed": 20260826,
+      "setting": "full",
+      "metric": "R@10",
+      "folds": 10,
+      "mean": 0.5449593856056748,
+      "fold_std": 0.004375920040021476
+    },
+    {
+      "seed": 20260826,
+      "setting": "full",
+      "metric": "HR@10",
+      "folds": 10,
+      "mean": 0.7034657089907618,
+      "fold_std": 0.0064049942478330325
+    },
+    {
+      "seed": 20260826,
+      "setting": "without_statements",
+      "metric": "AP",
+      "folds": 10,
+      "mean": 0.4408289185283396,
+      "fold_std": 0.0017885158642468636
+    },
+    {
+      "seed": 20260826,
+      "setting": "without_statements",
+      "metric": "NDCG@10",
+      "folds": 10,
+      "mean": 0.4902672669896742,
+      "fold_std": 0.0019027616133568453
+    },
+    {
+      "seed": 20260826,
+      "setting": "without_statements",
+      "metric": "MRR",
+      "folds": 10,
+      "mean": 0.5503605600385226,
+      "fold_std": 0.004035791640882929
+    },
+    {
+      "seed": 20260826,
+      "setting": "without_statements",
+      "metric": "P@1",
+      "folds": 10,
+      "mean": 0.4721440671411033,
+      "fold_std": 0.0049202923762240005
+    },
+    {
+      "seed": 20260826,
+      "setting": "without_statements",
+      "metric": "R@10",
+      "folds": 10,
+      "mean": 0.5421716679346589,
+      "fold_std": 0.0040855724684897635
+    },
+    {
+      "seed": 20260826,
+      "setting": "without_statements",
+      "metric": "HR@10",
+      "folds": 10,
+      "mean": 0.6997744288830229,
+      "fold_std": 0.0064787966950856845
+    },
+    {
+      "seed": 20260826,
+      "setting": "without_pca_keep_coverage",
+      "metric": "AP",
+      "folds": 10,
+      "mean": 0.43852295827032883,
+      "fold_std": 0.003003051106888149
+    },
+    {
+      "seed": 20260826,
+      "setting": "without_pca_keep_coverage",
+      "metric": "NDCG@10",
+      "folds": 10,
+      "mean": 0.48797346057900065,
+      "fold_std": 0.003875700631839988
+    },
+    {
+      "seed": 20260826,
+      "setting": "without_pca_keep_coverage",
+      "metric": "MRR",
+      "folds": 10,
+      "mean": 0.5483241511194692,
+      "fold_std": 0.006184106044684469
+    },
+    {
+      "seed": 20260826,
+      "setting": "without_pca_keep_coverage",
+      "metric": "P@1",
+      "folds": 10,
+      "mean": 0.47059769200199686,
+      "fold_std": 0.00882996141252391
+    },
+    {
+      "seed": 20260826,
+      "setting": "without_pca_keep_coverage",
+      "metric": "R@10",
+      "folds": 10,
+      "mean": 0.5391891467459242,
+      "fold_std": 0.005783871526968924
+    },
+    {
+      "seed": 20260826,
+      "setting": "without_pca_keep_coverage",
+      "metric": "HR@10",
+      "folds": 10,
+      "mean": 0.6980086145149031,
+      "fold_std": 0.007199275566146188
+    },
+    {
+      "seed": 20260926,
+      "setting": "full",
+      "metric": "AP",
+      "folds": 10,
+      "mean": 0.4418984930611362,
+      "fold_std": 0.006264970824435436
+    },
+    {
+      "seed": 20260926,
+      "setting": "full",
+      "metric": "NDCG@10",
+      "folds": 10,
+      "mean": 0.49146567063594776,
+      "fold_std": 0.00559406693406977
+    },
+    {
+      "seed": 20260926,
+      "setting": "full",
+      "metric": "MRR",
+      "folds": 10,
+      "mean": 0.5501605093760994,
+      "fold_std": 0.007652002711704168
+    },
+    {
+      "seed": 20260926,
+      "setting": "full",
+      "metric": "P@1",
+      "folds": 10,
+      "mean": 0.46887457400086363,
+      "fold_std": 0.011168749231966832
+    },
+    {
+      "seed": 20260926,
+      "setting": "full",
+      "metric": "R@10",
+      "folds": 10,
+      "mean": 0.5446521060225259,
+      "fold_std": 0.005018622615230869
+    },
+    {
+      "seed": 20260926,
+      "setting": "full",
+      "metric": "HR@10",
+      "folds": 10,
+      "mean": 0.7044688386484435,
+      "fold_std": 0.007429247906256872
+    },
+    {
+      "seed": 20260926,
+      "setting": "without_statements",
+      "metric": "AP",
+      "folds": 10,
+      "mean": 0.4401081809174811,
+      "fold_std": 0.005940333295931087
+    },
+    {
+      "seed": 20260926,
+      "setting": "without_statements",
+      "metric": "NDCG@10",
+      "folds": 10,
+      "mean": 0.489947293991976,
+      "fold_std": 0.005781740895440796
+    },
+    {
+      "seed": 20260926,
+      "setting": "without_statements",
+      "metric": "MRR",
+      "folds": 10,
+      "mean": 0.5477907077479369,
+      "fold_std": 0.0069346650516728696
+    },
+    {
+      "seed": 20260926,
+      "setting": "without_statements",
+      "metric": "P@1",
+      "folds": 10,
+      "mean": 0.4668514107693845,
+      "fold_std": 0.008488621998470126
+    },
+    {
+      "seed": 20260926,
+      "setting": "without_statements",
+      "metric": "R@10",
+      "folds": 10,
+      "mean": 0.5440144463120573,
+      "fold_std": 0.005448051451509668
+    },
+    {
+      "seed": 20260926,
+      "setting": "without_statements",
+      "metric": "HR@10",
+      "folds": 10,
+      "mean": 0.7034357563221325,
+      "fold_std": 0.007526962757384976
+    },
+    {
+      "seed": 20260926,
+      "setting": "without_pca_keep_coverage",
+      "metric": "AP",
+      "folds": 10,
+      "mean": 0.4376827265531465,
+      "fold_std": 0.008994375411809499
+    },
+    {
+      "seed": 20260926,
+      "setting": "without_pca_keep_coverage",
+      "metric": "NDCG@10",
+      "folds": 10,
+      "mean": 0.48726768503382156,
+      "fold_std": 0.008462372071447026
+    },
+    {
+      "seed": 20260926,
+      "setting": "without_pca_keep_coverage",
+      "metric": "MRR",
+      "folds": 10,
+      "mean": 0.5464655473541306,
+      "fold_std": 0.009433533948859754
+    },
+    {
+      "seed": 20260926,
+      "setting": "without_pca_keep_coverage",
+      "metric": "P@1",
+      "folds": 10,
+      "mean": 0.46678668799669965,
+      "fold_std": 0.012274644590415605
+    },
+    {
+      "seed": 20260926,
+      "setting": "without_pca_keep_coverage",
+      "metric": "R@10",
+      "folds": 10,
+      "mean": 0.5398665341565405,
+      "fold_std": 0.006668223534841232
+    },
+    {
+      "seed": 20260926,
+      "setting": "without_pca_keep_coverage",
+      "metric": "HR@10",
+      "folds": 10,
+      "mean": 0.6995778719023478,
+      "fold_std": 0.008206859895449165
+    },
+    {
+      "seed": 20261026,
+      "setting": "full",
+      "metric": "AP",
+      "folds": 10,
+      "mean": 0.44042740318301915,
+      "fold_std": 0.0038319862669565106
+    },
+    {
+      "seed": 20261026,
+      "setting": "full",
+      "metric": "NDCG@10",
+      "folds": 10,
+      "mean": 0.4901673293550342,
+      "fold_std": 0.004217245881282531
+    },
+    {
+      "seed": 20261026,
+      "setting": "full",
+      "metric": "MRR",
+      "folds": 10,
+      "mean": 0.5488504100440252,
+      "fold_std": 0.006294421777181153
+    },
+    {
+      "seed": 20261026,
+      "setting": "full",
+      "metric": "P@1",
+      "folds": 10,
+      "mean": 0.4686274846294858,
+      "fold_std": 0.008623858304771024
+    },
+    {
+      "seed": 20261026,
+      "setting": "full",
+      "metric": "R@10",
+      "folds": 10,
+      "mean": 0.5437818606398296,
+      "fold_std": 0.005577927935982976
+    },
+    {
+      "seed": 20261026,
+      "setting": "full",
+      "metric": "HR@10",
+      "folds": 10,
+      "mean": 0.7040940625936758,
+      "fold_std": 0.008305570339600108
+    },
+    {
+      "seed": 20261026,
+      "setting": "without_statements",
+      "metric": "AP",
+      "folds": 10,
+      "mean": 0.43857974153920676,
+      "fold_std": 0.004210008856938873
+    },
+    {
+      "seed": 20261026,
+      "setting": "without_statements",
+      "metric": "NDCG@10",
+      "folds": 10,
+      "mean": 0.4880679806921493,
+      "fold_std": 0.004415895581551837
+    },
+    {
+      "seed": 20261026,
+      "setting": "without_statements",
+      "metric": "MRR",
+      "folds": 10,
+      "mean": 0.5469756901963669,
+      "fold_std": 0.005838204924858626
+    },
+    {
+      "seed": 20261026,
+      "setting": "without_statements",
+      "metric": "P@1",
+      "folds": 10,
+      "mean": 0.4676378545191702,
+      "fold_std": 0.008509840557038621
+    },
+    {
+      "seed": 20261026,
+      "setting": "without_statements",
+      "metric": "R@10",
+      "folds": 10,
+      "mean": 0.5408806487751753,
+      "fold_std": 0.005985272710834515
+    },
+    {
+      "seed": 20261026,
+      "setting": "without_statements",
+      "metric": "HR@10",
+      "folds": 10,
+      "mean": 0.6998057586776972,
+      "fold_std": 0.008080771519839589
+    },
+    {
+      "seed": 20261026,
+      "setting": "without_pca_keep_coverage",
+      "metric": "AP",
+      "folds": 10,
+      "mean": 0.4367484053361139,
+      "fold_std": 0.005601071382625038
+    },
+    {
+      "seed": 20261026,
+      "setting": "without_pca_keep_coverage",
+      "metric": "NDCG@10",
+      "folds": 10,
+      "mean": 0.4859407552571972,
+      "fold_std": 0.005671002302673621
+    },
+    {
+      "seed": 20261026,
+      "setting": "without_pca_keep_coverage",
+      "metric": "MRR",
+      "folds": 10,
+      "mean": 0.5467333215057079,
+      "fold_std": 0.007691901681521375
+    },
+    {
+      "seed": 20261026,
+      "setting": "without_pca_keep_coverage",
+      "metric": "P@1",
+      "folds": 10,
+      "mean": 0.46886809563479404,
+      "fold_std": 0.008873997100869786
+    },
+    {
+      "seed": 20261026,
+      "setting": "without_pca_keep_coverage",
+      "metric": "R@10",
+      "folds": 10,
+      "mean": 0.537054579361605,
+      "fold_std": 0.004909320506967961
+    },
+    {
+      "seed": 20261026,
+      "setting": "without_pca_keep_coverage",
+      "metric": "HR@10",
+      "folds": 10,
+      "mean": 0.6971524244747958,
+      "fold_std": 0.006904456105898841
+    }
+  ],
+  "seed_stability": [
+    {
+      "setting": "full",
+      "metric": "AP",
+      "mean_across_seed_means": 0.44168870249356185,
+      "seed_std": 0.0011705893108937687,
+      "seed_means": [
+        0.4427402112365302,
+        0.4418984930611362,
+        0.44042740318301915
+      ]
+    },
+    {
+      "setting": "full",
+      "metric": "NDCG@10",
+      "mean_across_seed_means": 0.49130193972208336,
+      "seed_std": 0.0010622512437711222,
+      "seed_means": [
+        0.4922728191752681,
+        0.49146567063594776,
+        0.4901673293550342
+      ]
+    },
+    {
+      "setting": "full",
+      "metric": "MRR",
+      "mean_across_seed_means": 0.5502195949834774,
+      "seed_std": 0.0013996633992436568,
+      "seed_means": [
+        0.5516478655303076,
+        0.5501605093760994,
+        0.5488504100440252
+      ]
+    },
+    {
+      "setting": "full",
+      "metric": "P@1",
+      "mean_across_seed_means": 0.4699612968274986,
+      "seed_std": 0.0020998822927778835,
+      "seed_means": [
+        0.47238183185214644,
+        0.46887457400086363,
+        0.4686274846294858
+      ]
+    },
+    {
+      "setting": "full",
+      "metric": "R@10",
+      "mean_across_seed_means": 0.5444644507560101,
+      "seed_std": 0.0006107799403922291,
+      "seed_means": [
+        0.5449593856056748,
+        0.5446521060225259,
+        0.5437818606398296
+      ]
+    },
+    {
+      "setting": "full",
+      "metric": "HR@10",
+      "mean_across_seed_means": 0.7040095367442937,
+      "seed_std": 0.0005068784291528564,
+      "seed_means": [
+        0.7034657089907618,
+        0.7044688386484435,
+        0.7040940625936758
+      ]
+    },
+    {
+      "setting": "without_statements",
+      "metric": "AP",
+      "mean_across_seed_means": 0.43983894699500914,
+      "seed_std": 0.001148505315994838,
+      "seed_means": [
+        0.4408289185283396,
+        0.4401081809174811,
+        0.43857974153920676
+      ]
+    },
+    {
+      "setting": "without_statements",
+      "metric": "NDCG@10",
+      "mean_across_seed_means": 0.4894275138912665,
+      "seed_std": 0.0011882102378958023,
+      "seed_means": [
+        0.4902672669896742,
+        0.489947293991976,
+        0.4880679806921493
+      ]
+    },
+    {
+      "setting": "without_statements",
+      "metric": "MRR",
+      "mean_across_seed_means": 0.5483756526609421,
+      "seed_std": 0.0017666228730325564,
+      "seed_means": [
+        0.5503605600385226,
+        0.5477907077479369,
+        0.5469756901963669
+      ]
+    },
+    {
+      "setting": "without_statements",
+      "metric": "P@1",
+      "mean_across_seed_means": 0.4688777774765527,
+      "seed_std": 0.0028558903292067914,
+      "seed_means": [
+        0.4721440671411033,
+        0.4668514107693845,
+        0.4676378545191702
+      ]
+    },
+    {
+      "setting": "without_statements",
+      "metric": "R@10",
+      "mean_across_seed_means": 0.5423555876739639,
+      "seed_std": 0.0015749735246731842,
+      "seed_means": [
+        0.5421716679346589,
+        0.5440144463120573,
+        0.5408806487751753
+      ]
+    },
+    {
+      "setting": "without_statements",
+      "metric": "HR@10",
+      "mean_across_seed_means": 0.7010053146276175,
+      "seed_std": 0.00210488254110204,
+      "seed_means": [
+        0.6997744288830229,
+        0.7034357563221325,
+        0.6998057586776972
+      ]
+    },
+    {
+      "setting": "without_pca_keep_coverage",
+      "metric": "AP",
+      "mean_across_seed_means": 0.43765136338652977,
+      "seed_std": 0.0008876921004762075,
+      "seed_means": [
+        0.43852295827032883,
+        0.4376827265531465,
+        0.4367484053361139
+      ]
+    },
+    {
+      "setting": "without_pca_keep_coverage",
+      "metric": "NDCG@10",
+      "mean_across_seed_means": 0.4870606336233398,
+      "seed_std": 0.0010320491491488525,
+      "seed_means": [
+        0.48797346057900065,
+        0.48726768503382156,
+        0.4859407552571972
+      ]
+    },
+    {
+      "setting": "without_pca_keep_coverage",
+      "metric": "MRR",
+      "mean_across_seed_means": 0.5471743399931025,
+      "seed_std": 0.0010047263153718327,
+      "seed_means": [
+        0.5483241511194692,
+        0.5464655473541306,
+        0.5467333215057079
+      ]
+    },
+    {
+      "setting": "without_pca_keep_coverage",
+      "metric": "P@1",
+      "mean_across_seed_means": 0.4687508252111635,
+      "seed_std": 0.001908206526110765,
+      "seed_means": [
+        0.47059769200199686,
+        0.46678668799669965,
+        0.46886809563479404
+      ]
+    },
+    {
+      "setting": "without_pca_keep_coverage",
+      "metric": "R@10",
+      "mean_across_seed_means": 0.5387034200880232,
+      "seed_std": 0.0014675558700904827,
+      "seed_means": [
+        0.5391891467459242,
+        0.5398665341565405,
+        0.537054579361605
+      ]
+    },
+    {
+      "setting": "without_pca_keep_coverage",
+      "metric": "HR@10",
+      "mean_across_seed_means": 0.6982463036306822,
+      "seed_std": 0.0012300694666459108,
+      "seed_means": [
+        0.6980086145149031,
+        0.6995778719023478,
+        0.6971524244747958
+      ]
+    }
+  ],
+  "contrasts": [
+    {
+      "control": "without_statements",
+      "metric": "AP",
+      "full_minus_control": 0.001849755498552704,
+      "per_seed_delta": [
+        0.0019112927081905927,
+        0.001790312143655126,
+        0.0018476616438123927
+      ],
+      "seed_averaged_fold_differences": [
+        0.00197396900032761,
+        0.00181715795386674,
+        0.00019661759261319078,
+        0.0018845489251905028,
+        0.001002583829434726,
+        0.00023593208600745466,
+        0.0007731855083820682,
+        0.0036252751279014506,
+        0.0023256237048684403,
+        0.0046626612569348564
+      ],
+      "positive_seed_means": 3
+    },
+    {
+      "control": "without_statements",
+      "metric": "NDCG@10",
+      "full_minus_control": 0.001874425830816869,
+      "per_seed_delta": [
+        0.0020055521855938895,
+        0.0015183766439717638,
+        0.0020993486628849535
+      ],
+      "seed_averaged_fold_differences": [
+        0.0024885449768425696,
+        0.001746528910703667,
+        -2.47617646597272e-05,
+        0.0014480731025746096,
+        0.002062804515636637,
+        9.897929791180538e-05,
+        0.001108191273068641,
+        0.0030106934140355,
+        0.002624078966501168,
+        0.00418112561555382
+      ],
+      "positive_seed_means": 3
+    },
+    {
+      "control": "without_statements",
+      "metric": "MRR",
+      "full_minus_control": 0.0018439423225352673,
+      "per_seed_delta": [
+        0.001287305491785007,
+        0.00236980162816246,
+        0.001874719847658335
+      ],
+      "seed_averaged_fold_differences": [
+        0.0018902772649217099,
+        0.002278760938303962,
+        0.00025701362631299257,
+        0.00056456323857527,
+        0.0015845288231287242,
+        0.0005831680938575371,
+        0.00030833069119425477,
+        0.0036898575204582875,
+        0.0024613408069529643,
+        0.0048215822216469695
+      ],
+      "positive_seed_means": 3
+    },
+    {
+      "control": "without_statements",
+      "metric": "P@1",
+      "full_minus_control": 0.0010835193509459273,
+      "per_seed_delta": [
+        0.00023776471104309805,
+        0.0020231632314790917,
+        0.0009896301103155924
+      ],
+      "seed_averaged_fold_differences": [
+        -0.0009938382031405475,
+        0.0017873100983020567,
+        -0.00039482775639126944,
+        -0.0008774495466510693,
+        -9.894132779262692e-05,
+        0.00019470404984424836,
+        -0.0015769761482357831,
+        0.0037156546396792853,
+        0.002732240437158473,
+        0.006347317266686507
+      ],
+      "positive_seed_means": 3
+    },
+    {
+      "control": "without_statements",
+      "metric": "R@10",
+      "full_minus_control": 0.0021088630820462863,
+      "per_seed_delta": [
+        0.002787717671015921,
+        0.0006376597104686188,
+        0.0029012118646543185
+      ],
+      "seed_averaged_fold_differences": [
+        0.0041566111344888785,
+        0.0010795912145004454,
+        -0.00028495187636938074,
+        0.0016577436475286127,
+        0.004897888126445908,
+        -4.8994968635233484e-05,
+        0.0016242998800980828,
+        0.002419662891141409,
+        0.0029948900094438624,
+        0.0025918907618202778
+      ],
+      "positive_seed_means": 3
+    },
+    {
+      "control": "without_statements",
+      "metric": "HR@10",
+      "full_minus_control": 0.0030042221166761917,
+      "per_seed_delta": [
+        0.00369128010773897,
+        0.0010330823263110078,
+        0.004288303915978597
+      ],
+      "seed_averaged_fold_differences": [
+        0.00486980719538858,
+        0.0011915400655347168,
+        9.870693909782198e-05,
+        0.0032173150043872667,
+        0.0061343623231423505,
+        0.00038940809968842266,
+        0.0028582692686773084,
+        0.004106776180698139,
+        0.0039032006245120674,
+        0.003272835465635245
+      ],
+      "positive_seed_means": 3
+    },
+    {
+      "control": "without_pca_keep_coverage",
+      "metric": "AP",
+      "full_minus_control": 0.0040373391070321046,
+      "per_seed_delta": [
+        0.004217252966201329,
+        0.004215766507989732,
+        0.003678997846905252
+      ],
+      "seed_averaged_fold_differences": [
+        -0.0004679146971874511,
+        0.003952292022229871,
+        0.0027997511085981843,
+        0.004961846895583377,
+        0.005153665594933428,
+        0.0042739988025596864,
+        0.0030115136218121044,
+        0.0057019098524937655,
+        0.006577539368264995,
+        0.0044087885010330825
+      ],
+      "positive_seed_means": 3
+    },
+    {
+      "control": "without_pca_keep_coverage",
+      "metric": "NDCG@10",
+      "full_minus_control": 0.00424130609874356,
+      "per_seed_delta": [
+        0.00429935859626746,
+        0.004197985602126225,
+        0.004226574097836994
+      ],
+      "seed_averaged_fold_differences": [
+        -0.0004744830887836911,
+        0.004254962071522576,
+        0.0035380312193297367,
+        0.005510399020437133,
+        0.005449782689251614,
+        0.004258527054224655,
+        0.004153477972169066,
+        0.005316270790296136,
+        0.006341782616895201,
+        0.004064310642093172
+      ],
+      "positive_seed_means": 3
+    },
+    {
+      "control": "without_pca_keep_coverage",
+      "metric": "MRR",
+      "full_minus_control": 0.003045254990374898,
+      "per_seed_delta": [
+        0.0033237144108384407,
+        0.003694962021968873,
+        0.00211708853831738
+      ],
+      "seed_averaged_fold_differences": [
+        -0.0025639366670963857,
+        0.0029152935931748467,
+        0.002407207284185864,
+        0.002899042869415817,
+        0.005033290027629682,
+        0.0028205545186654746,
+        0.0027976849075525,
+        0.004588779901581834,
+        0.006058697760743896,
+        0.0034959357078954514
+      ],
+      "positive_seed_means": 3
+    },
+    {
+      "control": "without_pca_keep_coverage",
+      "metric": "P@1",
+      "full_minus_control": 0.0012104716163351202,
+      "per_seed_delta": [
+        0.0017841398501495576,
+        0.0020878860041640248,
+        -0.0002406110053082222
+      ],
+      "seed_averaged_fold_differences": [
+        -0.008248857086066394,
+        0.0008936550491510283,
+        0.0010857763300760048,
+        -0.0016574046992297957,
+        0.005243890373008801,
+        0.0009735202492211862,
+        -0.00019712201852946828,
+        0.0038134350249339755,
+        0.007123341139734581,
+        0.00307448180105128
+      ],
+      "positive_seed_means": 2
+    },
+    {
+      "control": "without_pca_keep_coverage",
+      "metric": "R@10",
+      "full_minus_control": 0.005761030667986866,
+      "per_seed_delta": [
+        0.005770238859750532,
+        0.00478557186598545,
+        0.006727281278224617
+      ],
+      "seed_averaged_fold_differences": [
+        0.002532593954991872,
+        0.006269699000186739,
+        0.006603847467508232,
+        0.007997469748006783,
+        0.006650985700273966,
+        0.005151343280554999,
+        0.006985239356137485,
+        0.004925730027551552,
+        0.005831643537499283,
+        0.004661754607157749
+      ],
+      "positive_seed_means": 3
+    },
+    {
+      "control": "without_pca_keep_coverage",
+      "metric": "HR@10",
+      "full_minus_control": 0.005763233113611469,
+      "per_seed_delta": [
+        0.005457094475858615,
+        0.004890966746095659,
+        0.006941638118880133
+      ],
+      "seed_averaged_fold_differences": [
+        0.004770423375074532,
+        0.0048654552676000344,
+        0.005132760833086558,
+        0.00926196743687239,
+        0.006925892945483292,
+        0.005549065420560699,
+        0.007490636704119831,
+        0.006551285812066099,
+        0.003415300546448082,
+        0.0036695427948031747
+      ],
+      "positive_seed_means": 3
+    }
+  ],
+  "fold_reports": [
+    {
+      "version": "rank256-multiseed-fixed-model-v1",
+      "status": "complete",
+      "contract_sha256": "dc1283452893b8ea6a596ce62c72077bfeb666fae4fb5363f7a1ec18d97f5fac",
+      "seed": 20260826,
+      "fold": 1,
+      "mode": "imported_original_frozen_ranks",
+      "training_performed": false,
+      "evaluated_diseases": 3354,
+      "macro": {
+        "full": {
+          "AP": 0.4407335961326716,
+          "NDCG@10": 0.4920541920487673,
+          "MRR": 0.5502021936655804,
+          "P@1": 0.46720333929636254,
+          "R@10": 0.548019367924984,
+          "HR@10": 0.7081097197376267
+        },
+        "without_statements": {
+          "AP": 0.43772313564772997,
+          "NDCG@10": 0.4896362853633781,
+          "MRR": 0.5481937016637707,
+          "P@1": 0.4677996422182469,
+          "R@10": 0.5450654601469481,
+          "HR@10": 0.7057245080500895
+        },
+        "without_pca_keep_coverage": {
+          "AP": 0.44236158746428667,
+          "NDCG@10": 0.49456859555407934,
+          "MRR": 0.5543734799385386,
+          "P@1": 0.4776386404293381,
+          "R@10": 0.5480560178528856,
+          "HR@10": 0.7078115682766846
+        }
+      },
+      "artifact_sha256": {
+        "disease_ranks.jsonl": "b9a8a75ab7077d376b580e17e1883f72aabf9f2dc56d4a9d84b415621ebea146"
+      },
+      "source_results": {
+        "D:\\基因方向\\新\\HGB-LORE-GDA\\results\\rank256_sparsity_study\\fold_01\\retain_100\\result.json": "3b94c61373f3ef27bace1c34a57b306876991c5af787ad04ddb5f365d388409f",
+        "D:\\基因方向\\新\\HGB-LORE-GDA\\results\\rank256_pca_coverage_control\\fold_01\\result.json": "52e47a4507c399cc17b50bc26b4f96a954261e3d02b94e7ca4a0da108e51d761"
+      }
+    },
+    {
+      "version": "rank256-multiseed-fixed-model-v1",
+      "status": "complete",
+      "contract_sha256": "dc1283452893b8ea6a596ce62c72077bfeb666fae4fb5363f7a1ec18d97f5fac",
+      "seed": 20260826,
+      "fold": 2,
+      "mode": "imported_original_frozen_ranks",
+      "training_performed": false,
+      "evaluated_diseases": 3357,
+      "macro": {
+        "full": {
+          "AP": 0.44327174010614895,
+          "NDCG@10": 0.49363560217761976,
+          "MRR": 0.5452827078128359,
+          "P@1": 0.46023235031277926,
+          "R@10": 0.5526177518093623,
+          "HR@10": 0.709562109025916
+        },
+        "without_statements": {
+          "AP": 0.44263495342801384,
+          "NDCG@10": 0.4917324356466672,
+          "MRR": 0.5447874474309228,
+          "P@1": 0.463211200476616,
+          "R@10": 0.5483170995564897,
+          "HR@10": 0.7039022937146262
+        },
+        "without_pca_keep_coverage": {
+          "AP": 0.43661425675595883,
+          "NDCG@10": 0.4870612046975392,
+          "MRR": 0.5382490112784757,
+          "P@1": 0.4539767649687221,
+          "R@10": 0.5462214551717318,
+          "HR@10": 0.7039022937146262
+        }
+      },
+      "artifact_sha256": {
+        "disease_ranks.jsonl": "77d036077a70f2bd3158b8ddc74ecdeba0d23ac9c9d8348c3e137e81b7c11260"
+      },
+      "source_results": {
+        "D:\\基因方向\\新\\HGB-LORE-GDA\\results\\rank256_sparsity_study\\fold_02\\retain_100\\result.json": "5328e88101a2cc2d9932f6f3743eccb2948f3e4203f99f50e2b5264328f47a9d",
+        "D:\\基因方向\\新\\HGB-LORE-GDA\\results\\rank256_pca_coverage_control\\fold_02\\result.json": "883db409e39db487dca48f81a4a341445f4e9e4400513a397d1f3335da69569b"
+      }
+    },
+    {
+      "version": "rank256-multiseed-fixed-model-v1",
+      "status": "complete",
+      "contract_sha256": "dc1283452893b8ea6a596ce62c72077bfeb666fae4fb5363f7a1ec18d97f5fac",
+      "seed": 20260826,
+      "fold": 3,
+      "mode": "imported_original_frozen_ranks",
+      "training_performed": false,
+      "evaluated_diseases": 3377,
+      "macro": {
+        "full": {
+          "AP": 0.4426665547442068,
+          "NDCG@10": 0.4913831217102566,
+          "MRR": 0.5529417456573663,
+          "P@1": 0.4723127035830619,
+          "R@10": 0.5413461321279844,
+          "HR@10": 0.699141249629849
+        },
+        "without_statements": {
+          "AP": 0.44060277095252814,
+          "NDCG@10": 0.489507281672449,
+          "MRR": 0.5500563903905699,
+          "P@1": 0.46994373704471426,
+          "R@10": 0.5410044047960196,
+          "HR@10": 0.699141249629849
+        },
+        "without_pca_keep_coverage": {
+          "AP": 0.4373544630110735,
+          "NDCG@10": 0.4848881565761396,
+          "MRR": 0.5488769606627373,
+          "P@1": 0.4702398578620077,
+          "R@10": 0.5303956548834053,
+          "HR@10": 0.6923304708320995
+        }
+      },
+      "artifact_sha256": {
+        "disease_ranks.jsonl": "1557a074d9263c092ff8ef40d1f000e85318f43b6cb0d899d3a4b84b554e437d"
+      },
+      "source_results": {
+        "D:\\基因方向\\新\\HGB-LORE-GDA\\results\\rank256_sparsity_study\\fold_03\\retain_100\\result.json": "26293fc0acdc6d3b721dd2b189926c012dfabeaa41bb2abb0b087c330e6b1a8b",
+        "D:\\基因方向\\新\\HGB-LORE-GDA\\results\\rank256_pca_coverage_control\\fold_03\\result.json": "dd0f8a7c42f8011c134ec59296e007d17afbfb1cbb2964779604e38cea4a26b2"
+      }
+    },
+    {
+      "version": "rank256-multiseed-fixed-model-v1",
+      "status": "complete",
+      "contract_sha256": "dc1283452893b8ea6a596ce62c72077bfeb666fae4fb5363f7a1ec18d97f5fac",
+      "seed": 20260826,
+      "fold": 4,
+      "mode": "imported_original_frozen_ranks",
+      "training_performed": false,
+      "evaluated_diseases": 3419,
+      "macro": {
+        "full": {
+          "AP": 0.44507939188145196,
+          "NDCG@10": 0.4936327851286962,
+          "MRR": 0.5521516446270615,
+          "P@1": 0.47587013746709567,
+          "R@10": 0.545907483023829,
+          "HR@10": 0.7002047382275519
+        },
+        "without_statements": {
+          "AP": 0.4417641684179424,
+          "NDCG@10": 0.49063029819936327,
+          "MRR": 0.5495774407177281,
+          "P@1": 0.4749926879204446,
+          "R@10": 0.5429887244020554,
+          "HR@10": 0.6946475577654285
+        },
+        "without_pca_keep_coverage": {
+          "AP": 0.4368413311707216,
+          "NDCG@10": 0.48584603184960756,
+          "MRR": 0.546069811605358,
+          "P@1": 0.4717753729160573,
+          "R@10": 0.5377244734711835,
+          "HR@10": 0.6902603100321731
+        }
+      },
+      "artifact_sha256": {
+        "disease_ranks.jsonl": "bed0e39b509bfba030a238b9b172fc293c289d2129b2216076f3e133f99e03b3"
+      },
+      "source_results": {
+        "D:\\基因方向\\新\\HGB-LORE-GDA\\results\\rank256_sparsity_study\\fold_04\\retain_100\\result.json": "5d7708865e3ad99ffc6616181172972b02bcbee48a7ffa599787d8cbe8228cd7",
+        "D:\\基因方向\\新\\HGB-LORE-GDA\\results\\rank256_pca_coverage_control\\fold_04\\result.json": "b5e03b8c9279502762543bf757f80ad126c4ff856d11f81abaee48cd4d981bbd"
+      }
+    },
+    {
+      "version": "rank256-multiseed-fixed-model-v1",
+      "status": "complete",
+      "contract_sha256": "dc1283452893b8ea6a596ce62c72077bfeb666fae4fb5363f7a1ec18d97f5fac",
+      "seed": 20260826,
+      "fold": 5,
+      "mode": "imported_original_frozen_ranks",
+      "training_performed": false,
+      "evaluated_diseases": 3369,
+      "macro": {
+        "full": {
+          "AP": 0.4407200236273147,
+          "NDCG@10": 0.49162361449006,
+          "MRR": 0.5522593293004825,
+          "P@1": 0.4725437815375482,
+          "R@10": 0.5464929183408476,
+          "HR@10": 0.7102997922232116
+        },
+        "without_statements": {
+          "AP": 0.43953308856176293,
+          "NDCG@10": 0.4892212401217954,
+          "MRR": 0.552540155507771,
+          "P@1": 0.47373107747105964,
+          "R@10": 0.540203031978868,
+          "HR@10": 0.703472840605521
+        },
+        "without_pca_keep_coverage": {
+          "AP": 0.4381461072644619,
+          "NDCG@10": 0.48814679925371607,
+          "MRR": 0.5504308839687191,
+          "P@1": 0.4707628376372811,
+          "R@10": 0.5391987587260866,
+          "HR@10": 0.7046601365390324
+        }
+      },
+      "artifact_sha256": {
+        "disease_ranks.jsonl": "f9f22acb3618cac61321de9dada91ac8e47d91b5fb0cdde2bc7cac6fc641a244"
+      },
+      "source_results": {
+        "D:\\基因方向\\新\\HGB-LORE-GDA\\results\\rank256_sparsity_study\\fold_05\\retain_100\\result.json": "5c6b3c6fa3af104c03830dfd30a76654b0b5121a75286d7b5fbc13f7e8f4518c",
+        "D:\\基因方向\\新\\HGB-LORE-GDA\\results\\rank256_pca_coverage_control\\fold_05\\result.json": "751114ac736552e7e043a64291206dba77639ac8a1eabcb4f9e519d3577dc54f"
+      }
+    },
+    {
+      "version": "rank256-multiseed-fixed-model-v1",
+      "status": "complete",
+      "contract_sha256": "dc1283452893b8ea6a596ce62c72077bfeb666fae4fb5363f7a1ec18d97f5fac",
+      "seed": 20260826,
+      "fold": 6,
+      "mode": "imported_original_frozen_ranks",
+      "training_performed": false,
+      "evaluated_diseases": 3424,
+      "macro": {
+        "full": {
+          "AP": 0.4421672942952019,
+          "NDCG@10": 0.4918973831856789,
+          "MRR": 0.5518085963854478,
+          "P@1": 0.472838785046729,
+          "R@10": 0.545610896569412,
+          "HR@10": 0.7044392523364486
+        },
+        "without_statements": {
+          "AP": 0.44393594124225266,
+          "NDCG@10": 0.4926326004567664,
+          "MRR": 0.55474814429831,
+          "P@1": 0.4775116822429907,
+          "R@10": 0.5421953660206345,
+          "HR@10": 0.7023948598130841
+        },
+        "without_pca_keep_coverage": {
+          "AP": 0.4365829136654487,
+          "NDCG@10": 0.4876953816144027,
+          "MRR": 0.5481062187227834,
+          "P@1": 0.4696261682242991,
+          "R@10": 0.5431859844753139,
+          "HR@10": 0.7018107476635514
+        }
+      },
+      "artifact_sha256": {
+        "disease_ranks.jsonl": "0d010fe103bdc3aa88c6b3f77d4a50fa564b7257314edf6b92b7bd110fdc5989"
+      },
+      "source_results": {
+        "D:\\基因方向\\新\\HGB-LORE-GDA\\results\\rank256_sparsity_study\\fold_06\\retain_100\\result.json": "459d70c843ff6412d1df431914ded6a3e8841c8b9911160e3ed7c91922d512f5",
+        "D:\\基因方向\\新\\HGB-LORE-GDA\\results\\rank256_pca_coverage_control\\fold_06\\result.json": "e9e49ce7a66321b05d874a760bccb4d3fe3b19d0554d47b7bdf54bd7c96812ab"
+      }
+    },
+    {
+      "version": "rank256-multiseed-fixed-model-v1",
+      "status": "complete",
+      "contract_sha256": "dc1283452893b8ea6a596ce62c72077bfeb666fae4fb5363f7a1ec18d97f5fac",
+      "seed": 20260826,
+      "fold": 7,
+      "mode": "imported_original_frozen_ranks",
+      "training_performed": false,
+      "evaluated_diseases": 3382,
+      "macro": {
+        "full": {
+          "AP": 0.44395445540096085,
+          "NDCG@10": 0.49427120041841754,
+          "MRR": 0.5556454094037134,
+          "P@1": 0.47338852749852156,
+          "R@10": 0.5465323616126696,
+          "HR@10": 0.7075694855115316
+        },
+        "without_statements": {
+          "AP": 0.44145436071678334,
+          "NDCG@10": 0.49235007423894406,
+          "MRR": 0.5535516467372278,
+          "P@1": 0.47250147841513895,
+          "R@10": 0.5464892430866171,
+          "HR@10": 0.7060910703725606
+        },
+        "without_pca_keep_coverage": {
+          "AP": 0.43622685860895105,
+          "NDCG@10": 0.4850109464975788,
+          "MRR": 0.546739906439478,
+          "P@1": 0.46510940272028384,
+          "R@10": 0.535430817479409,
+          "HR@10": 0.6954464813719693
+        }
+      },
+      "artifact_sha256": {
+        "disease_ranks.jsonl": "827f1281ddf892ccea33d300551f460b9d5dd76f911ae8020c4a3579c09ba4c7"
+      },
+      "source_results": {
+        "D:\\基因方向\\新\\HGB-LORE-GDA\\results\\rank256_sparsity_study\\fold_07\\retain_100\\result.json": "23a730a3cd23712ea7d33355b781ddf7ca2721f7c4788fa78d4ffac504daa564",
+        "D:\\基因方向\\新\\HGB-LORE-GDA\\results\\rank256_pca_coverage_control\\fold_07\\result.json": "0ac7d31577cc03baf577adbe94a6e74ce3291984b1a4b245bfce18a031342991"
+      }
+    },
+    {
+      "version": "rank256-multiseed-fixed-model-v1",
+      "status": "complete",
+      "contract_sha256": "dc1283452893b8ea6a596ce62c72077bfeb666fae4fb5363f7a1ec18d97f5fac",
+      "seed": 20260826,
+      "fold": 8,
+      "mode": "imported_original_frozen_ranks",
+      "training_performed": false,
+      "evaluated_diseases": 3409,
+      "macro": {
+        "full": {
+          "AP": 0.443805824780438,
+          "NDCG@10": 0.4923323644914792,
+          "MRR": 0.5499796945328773,
+          "P@1": 0.4719859196245233,
+          "R@10": 0.5450010430499064,
+          "HR@10": 0.702258726899384
+        },
+        "without_statements": {
+          "AP": 0.44125154774604186,
+          "NDCG@10": 0.4903071773773424,
+          "MRR": 0.5475429536302594,
+          "P@1": 0.46905250806688176,
+          "R@10": 0.5431571803138818,
+          "HR@10": 0.6981519507186859
+        },
+        "without_pca_keep_coverage": {
+          "AP": 0.4377980263072691,
+          "NDCG@10": 0.48655713924801086,
+          "MRR": 0.5439418233947872,
+          "P@1": 0.46553241419771196,
+          "R@10": 0.5410226005582309,
+          "HR@10": 0.6966852449398651
+        }
+      },
+      "artifact_sha256": {
+        "disease_ranks.jsonl": "59685df4b80a64c2d150b78d2eec34c61b8d0a3ff9b834faebc8011e98ba6e56"
+      },
+      "source_results": {
+        "D:\\基因方向\\新\\HGB-LORE-GDA\\results\\rank256_sparsity_study\\fold_08\\retain_100\\result.json": "5be476e9848dccc078b5c7cf63a01d4d6e2b240eb107feef042ee7cc1af2f5d6",
+        "D:\\基因方向\\新\\HGB-LORE-GDA\\results\\rank256_pca_coverage_control\\fold_08\\result.json": "9116c6631042652d6eab6847bc724614093721b2d4c221bf5ee9457fe07ac671"
+      }
+    },
+    {
+      "version": "rank256-multiseed-fixed-model-v1",
+      "status": "complete",
+      "contract_sha256": "dc1283452893b8ea6a596ce62c72077bfeb666fae4fb5363f7a1ec18d97f5fac",
+      "seed": 20260826,
+      "fold": 9,
+      "mode": "imported_original_frozen_ranks",
+      "training_performed": false,
+      "evaluated_diseases": 3416,
+      "macro": {
+        "full": {
+          "AP": 0.441195443820506,
+          "NDCG@10": 0.48789813344351896,
+          "MRR": 0.5470502830924059,
+          "P@1": 0.4733606557377049,
+          "R@10": 0.5363060391233805,
+          "HR@10": 0.6888173302107728
+        },
+        "without_statements": {
+          "AP": 0.43920484261852255,
+          "NDCG@10": 0.4860062898883553,
+          "MRR": 0.5455495237597613,
+          "P@1": 0.4724824355971897,
+          "R@10": 0.5344159210412809,
+          "HR@10": 0.6844262295081968
+        },
+        "without_pca_keep_coverage": {
+          "AP": 0.4378239686519504,
+          "NDCG@10": 0.48460091921224063,
+          "MRR": 0.5452760008345429,
+          "P@1": 0.47306791569086654,
+          "R@10": 0.5314386100209116,
+          "HR@10": 0.685304449648712
+        }
+      },
+      "artifact_sha256": {
+        "disease_ranks.jsonl": "ed6453bdc137a498dbc8b63439d11fb8cf2894c19e2fd295520c4124c30fe9a1"
+      },
+      "source_results": {
+        "D:\\基因方向\\新\\HGB-LORE-GDA\\results\\rank256_sparsity_study\\fold_09\\retain_100\\result.json": "f1a25828b9d1290b43a67adb7bb306d10deeb08ebef38822bf7be7edcbfb43f4",
+        "D:\\基因方向\\新\\HGB-LORE-GDA\\results\\rank256_pca_coverage_control\\fold_09\\result.json": "1867fd5cae80dcb5b98117e6e12ba27d3771cb4a43b5bdaa51d538ea7420a75d"
+      }
+    },
+    {
+      "version": "rank256-multiseed-fixed-model-v1",
+      "status": "complete",
+      "contract_sha256": "dc1283452893b8ea6a596ce62c72077bfeb666fae4fb5363f7a1ec18d97f5fac",
+      "seed": 20260826,
+      "fold": 10,
+      "mode": "imported_original_frozen_ranks",
+      "training_performed": false,
+      "evaluated_diseases": 3361,
+      "macro": {
+        "full": {
+          "AP": 0.44380778757640105,
+          "NDCG@10": 0.4939997946581865,
+          "MRR": 0.5591570508253051,
+          "P@1": 0.4840821184171378,
+          "R@10": 0.5417598624743721,
+          "HR@10": 0.7042546861053258
+        },
+        "without_statements": {
+          "AP": 0.4401843759518182,
+          "NDCG@10": 0.4906489869316809,
+          "MRR": 0.5570581962489052,
+          "P@1": 0.48021422195775065,
+          "R@10": 0.5378802480037936,
+          "HR@10": 0.6997917286521869
+        },
+        "without_pca_keep_coverage": {
+          "AP": 0.4454800698031668,
+          "NDCG@10": 0.4953594312866916,
+          "MRR": 0.5611774143492716,
+          "P@1": 0.48824754537340076,
+          "R@10": 0.5392170948200843,
+          "HR@10": 0.7018744421303184
+        }
+      },
+      "artifact_sha256": {
+        "disease_ranks.jsonl": "71275f5da30699e32f57436a360dbb00b5913a4847f77296f9fd1798232703ce"
+      },
+      "source_results": {
+        "D:\\基因方向\\新\\HGB-LORE-GDA\\results\\rank256_sparsity_study\\fold_10\\retain_100\\result.json": "24d2a575ef3c0205c26863a7d5e39d85ad187b02d44056a1a5cf5d67f0299ffb",
+        "D:\\基因方向\\新\\HGB-LORE-GDA\\results\\rank256_pca_coverage_control\\fold_10\\result.json": "634482476fd55f0a2e5e2114115ef1c8d8be6725ab36027a8ba976c88ef0f986"
+      }
+    },
+    {
+      "version": "rank256-multiseed-fixed-model-v1",
+      "status": "complete",
+      "contract_sha256": "dc1283452893b8ea6a596ce62c72077bfeb666fae4fb5363f7a1ec18d97f5fac",
+      "seed": 20260926,
+      "fold": 1,
+      "mode": "new_seed_all_stochastic_stages",
+      "training_performed": true,
+      "seed_schedule": {
+        "split": 20260926,
+        "structural_svd": 20260926,
+        "pca": 20260926,
+        "sampler": 20261926,
+        "model": 20263927,
+        "balance": 20264024
+      },
+      "evaluated_diseases": 3354,
+      "candidate_pairs": 28750818,
+      "macro": {
+        "full": {
+          "AP": 0.4385726673497151,
+          "NDCG@10": 0.4907538501782374,
+          "MRR": 0.5448597249987651,
+          "P@1": 0.45706618962432916,
+          "R@10": 0.5490818352025758,
+          "HR@10": 0.7101967799642218
+        },
+        "without_statements": {
+          "AP": 0.4404933115419034,
+          "NDCG@10": 0.4920170034889832,
+          "MRR": 0.5482721366368549,
+          "P@1": 0.4669051878354204,
+          "R@10": 0.5475634474760005,
+          "HR@10": 0.708706022659511
+        },
+        "without_pca_keep_coverage": {
+          "AP": 0.4433704494959833,
+          "NDCG@10": 0.49556539801375055,
+          "MRR": 0.5518860002953925,
+          "P@1": 0.47346451997614786,
+          "R@10": 0.5504340445458298,
+          "HR@10": 0.708706022659511
+        }
+      },
+      "artifact_sha256": {
+        "pca.joblib": "bbcd3516c5507a64d4fe6833e2f9dd0b6fb79589471007774ce645090bb1cd00",
+        "calibration_inputs.npz": "ee4b10f19da62e1977a10291500085afed89c7808a30c41e910fa65c67e796cb",
+        "training_state.json": "e2ee4353904ef56ac681380ea7e57679cf763aea5cbe29f5b76e3d2418047787",
+        "disease_ranks.jsonl": "011add5964792ee7a5422806f55711db4f7e9489ddfc47de47a9214df1064b49",
+        "evaluation.partial.json": "83b2e9d96945ac4311266d36404118ba9882ec8f42f61ce2f69613b807503f7b",
+        "full.joblib": "e646faeaf52b60b70e92e5cd27f8010dfc7c2acc708e281d97f1906a84dd7930",
+        "without_statements.joblib": "009a75ef5bd47312937dedac284df0392c7542528dae0324ae09de26dfaeddd7",
+        "without_pca_keep_coverage.joblib": "3f2bf89964c08b4ce05d2f1cf6ac7bc38baf906d12cd1421d3082a4ef0181603"
+      },
+      "elapsed_seconds": 874.6253397000255
+    },
+    {
+      "version": "rank256-multiseed-fixed-model-v1",
+      "status": "complete",
+      "contract_sha256": "dc1283452893b8ea6a596ce62c72077bfeb666fae4fb5363f7a1ec18d97f5fac",
+      "seed": 20260926,
+      "fold": 2,
+      "mode": "new_seed_all_stochastic_stages",
+      "training_performed": true,
+      "seed_schedule": {
+        "split": 20260927,
+        "structural_svd": 20260927,
+        "pca": 20260927,
+        "sampler": 20261927,
+        "model": 20263928,
+        "balance": 20264025
+      },
+      "evaluated_diseases": 3357,
+      "candidate_pairs": 28729658,
+      "macro": {
+        "full": {
+          "AP": 0.4561399780550367,
+          "NDCG@10": 0.5029968594880923,
+          "MRR": 0.5643550062829139,
+          "P@1": 0.4873398868036938,
+          "R@10": 0.5490900231190107,
+          "HR@10": 0.7071790288948466
+        },
+        "without_statements": {
+          "AP": 0.45147685971172935,
+          "NDCG@10": 0.4999285615116263,
+          "MRR": 0.5583268058885411,
+          "P@1": 0.48019064641048553,
+          "R@10": 0.550818100126478,
+          "HR@10": 0.7086684539767649
+        },
+        "without_pca_keep_coverage": {
+          "AP": 0.45478230724931973,
+          "NDCG@10": 0.5015401682460364,
+          "MRR": 0.5635788232975257,
+          "P@1": 0.49002085195114686,
+          "R@10": 0.5460153989139055,
+          "HR@10": 0.7056896038129282
+        }
+      },
+      "artifact_sha256": {
+        "pca.joblib": "87ed0cf1ce5ba17de47198357e28437439d4a69c0269cea3ca2821dd53faf89a",
+        "calibration_inputs.npz": "b00e0ceb9cd56895ec99fbb56b3570a415809ed553da2a68649614d2a2ddbecc",
+        "training_state.json": "3566b53fac39bd3f50121f854e0825325b8c1c1cd0c0b3fec2f3df2a24741633",
+        "disease_ranks.jsonl": "8b9c0227b75382c8938314d7ad2ac719a1757c6d0b9381577dfc262e5a3e119d",
+        "evaluation.partial.json": "84b15587c13347b24484f97274ae882ece6b963adf45a670d66aa955f35daa92",
+        "full.joblib": "ceaedc92d6fde9d55d24110b8645c4d16422dbda458a4262a7c58173c03783ca",
+        "without_statements.joblib": "200c914b47c9e716805ca9e083e807acf828191a30563ef118bb0f1e607793a2",
+        "without_pca_keep_coverage.joblib": "528e92b01b9418e2b983023cca153250051a1aad29efdaa48f387f6bbc5e4da6"
+      },
+      "elapsed_seconds": 969.9344746000133
+    },
+    {
+      "version": "rank256-multiseed-fixed-model-v1",
+      "status": "complete",
+      "contract_sha256": "dc1283452893b8ea6a596ce62c72077bfeb666fae4fb5363f7a1ec18d97f5fac",
+      "seed": 20260926,
+      "fold": 3,
+      "mode": "new_seed_all_stochastic_stages",
+      "training_performed": true,
+      "seed_schedule": {
+        "split": 20260928,
+        "structural_svd": 20260928,
+        "pca": 20260928,
+        "sampler": 20261928,
+        "model": 20263929,
+        "balance": 20264026
+      },
+      "evaluated_diseases": 3377,
+      "candidate_pairs": 28941432,
+      "macro": {
+        "full": {
+          "AP": 0.4470855613431216,
+          "NDCG@10": 0.49694625841171003,
+          "MRR": 0.5574295440513627,
+          "P@1": 0.4797157240153983,
+          "R@10": 0.549604047254346,
+          "HR@10": 0.7074326325140657
+        },
+        "without_statements": {
+          "AP": 0.445126168995223,
+          "NDCG@10": 0.4955956120251663,
+          "MRR": 0.5555083027115844,
+          "P@1": 0.47468167012140955,
+          "R@10": 0.5490898634582972,
+          "HR@10": 0.7089132366005331
+        },
+        "without_pca_keep_coverage": {
+          "AP": 0.4443216561789569,
+          "NDCG@10": 0.49353764467508954,
+          "MRR": 0.554868347238402,
+          "P@1": 0.47734675747705063,
+          "R@10": 0.5429316908657229,
+          "HR@10": 0.7018063369854901
+        }
+      },
+      "artifact_sha256": {
+        "pca.joblib": "d14ce405e6e49a743745175c7996a3c428092586a9a63fae179d8012084f9a11",
+        "calibration_inputs.npz": "cf360a5c0841176e8b1aa2da8f336ba712a7347f4e5be5f8592bc4cc0d11007c",
+        "training_state.json": "d037bf79cc54a8b897a267eb5c0651059e99b326b8c194f902f3cccc953c32b1",
+        "disease_ranks.jsonl": "221239d3e95f0867a72b1fc75c6b9ccc6a31987d796e84eb8aed3c1d9ffede75",
+        "evaluation.partial.json": "dbeed69bda528333468c431946d4715ac7849d9103cc366def0fbced0321161c",
+        "full.joblib": "207bbc89b4ad05d91add31189f83f912771e52397d4ea87af5f4e54166dcc1e5",
+        "without_statements.joblib": "7a32fad9f76812d7e5004be37ecbf55782cf042da7d270e5a780165c99c0f2a5",
+        "without_pca_keep_coverage.joblib": "8d8e4ea97034b9250709c25fb5f169ee5c729e1d1c49923bb4a23ace3fae3429"
+      },
+      "elapsed_seconds": 972.83891089994
+    },
+    {
+      "version": "rank256-multiseed-fixed-model-v1",
+      "status": "complete",
+      "contract_sha256": "dc1283452893b8ea6a596ce62c72077bfeb666fae4fb5363f7a1ec18d97f5fac",
+      "seed": 20260926,
+      "fold": 4,
+      "mode": "new_seed_all_stochastic_stages",
+      "training_performed": true,
+      "seed_schedule": {
+        "split": 20260929,
+        "structural_svd": 20260929,
+        "pca": 20260929,
+        "sampler": 20261929,
+        "model": 20263930,
+        "balance": 20264027
+      },
+      "evaluated_diseases": 3419,
+      "candidate_pairs": 29237604,
+      "macro": {
+        "full": {
+          "AP": 0.4330762026509879,
+          "NDCG@10": 0.4829190786128242,
+          "MRR": 0.53633472220613,
+          "P@1": 0.45100906697864873,
+          "R@10": 0.5420531891691623,
+          "HR@10": 0.6972799064053817
+        },
+        "without_statements": {
+          "AP": 0.43168562380341036,
+          "NDCG@10": 0.481861917006154,
+          "MRR": 0.5349697271783318,
+          "P@1": 0.44954665106756364,
+          "R@10": 0.5415404252935421,
+          "HR@10": 0.6958174904942965
+        },
+        "without_pca_keep_coverage": {
+          "AP": 0.4272765691450335,
+          "NDCG@10": 0.4762723374011964,
+          "MRR": 0.5305007270751697,
+          "P@1": 0.44954665106756364,
+          "R@10": 0.5340866206100777,
+          "HR@10": 0.6876279613922199
+        }
+      },
+      "artifact_sha256": {
+        "pca.joblib": "ac765381a937453a57e90c32af51609ecf509cba6dd22d6b07591736963119c6",
+        "calibration_inputs.npz": "b10c29ff26caa0cd3d0d779e802270a1353d8d03bc434ea2fcec4aec5361adda",
+        "training_state.json": "7a932907fdff7dfc3caeab2eaef106668f9db270b708253b549833c98cc4adc7",
+        "disease_ranks.jsonl": "c15ad2440a0d827a3d51875781e5d78e14b4bec0b51d4a84395051b3e3e1a3cc",
+        "evaluation.partial.json": "0443c2f04b8236c2cac88f2871ffb9c522bc90f5566452c87fc516a0c38651e5",
+        "full.joblib": "103308c5133f8147b3e8f68db3f588df7c060866cf69d89b7f6af0b3e01c496c",
+        "without_statements.joblib": "a5aa6244ef2dd62e5063397727fbd3b5638455ee294faab4aea6017b84f83498",
+        "without_pca_keep_coverage.joblib": "8fc9d7c8b1eb2083ecb9fd76c66c46568c45cf72e3fab7ab3e316d6b7086995f"
+      },
+      "elapsed_seconds": 947.4942961999914
+    },
+    {
+      "version": "rank256-multiseed-fixed-model-v1",
+      "status": "complete",
+      "contract_sha256": "dc1283452893b8ea6a596ce62c72077bfeb666fae4fb5363f7a1ec18d97f5fac",
+      "seed": 20260926,
+      "fold": 5,
+      "mode": "new_seed_all_stochastic_stages",
+      "training_performed": true,
+      "seed_schedule": {
+        "split": 20260930,
+        "structural_svd": 20260930,
+        "pca": 20260930,
+        "sampler": 20261930,
+        "model": 20263931,
+        "balance": 20264028
+      },
+      "evaluated_diseases": 3369,
+      "candidate_pairs": 28913028,
+      "macro": {
+        "full": {
+          "AP": 0.441681882035259,
+          "NDCG@10": 0.492102284104974,
+          "MRR": 0.5542631977754332,
+          "P@1": 0.4719501335707925,
+          "R@10": 0.5444057208864853,
+          "HR@10": 0.7132680320569902
+        },
+        "without_statements": {
+          "AP": 0.4405019776241995,
+          "NDCG@10": 0.489359249766829,
+          "MRR": 0.5502024797661091,
+          "P@1": 0.4701691896705254,
+          "R@10": 0.539528924493747,
+          "HR@10": 0.7079252003561888
+        },
+        "without_pca_keep_coverage": {
+          "AP": 0.4302100708577472,
+          "NDCG@10": 0.4808091246117954,
+          "MRR": 0.5396481072539071,
+          "P@1": 0.45295339863460965,
+          "R@10": 0.5365971186149522,
+          "HR@10": 0.7037696645888988
+        }
+      },
+      "artifact_sha256": {
+        "pca.joblib": "9ac6645cc5917292fae3df99290a47b561c76c0eb50c69e5dff5ad0963d33986",
+        "calibration_inputs.npz": "d7b8a9b34fe1b88ead5784a8e0496dd5ddfe7637614845918b1fc81cf1b2f0bb",
+        "training_state.json": "89cc59b7c865384bb928ad0eceabc1fff67c0a02ff0586a680753d78f9883c75",
+        "disease_ranks.jsonl": "3be6279066282930c6bf484b9982dc6aad24f60dc32e7be7bfbb08169c799349",
+        "evaluation.partial.json": "c206745fb3f0a7fb20fee529db8c4b83afa314dd69024b6266913a8c2885b9d1",
+        "full.joblib": "0ef557b09d1677f478c0e9324ed8e95bbd09da839996141f50151156db93bc27",
+        "without_statements.joblib": "23acafad2b0fd36994f554b4ad12b5dd59adb78aaad12919d0eb274ce8e6c7fc",
+        "without_pca_keep_coverage.joblib": "0ed9dd565e9310da378576e8639cd7be7f61ac92e325622d31c22559b7c5bb56"
+      },
+      "elapsed_seconds": 918.8021540000336
+    },
+    {
+      "version": "rank256-multiseed-fixed-model-v1",
+      "status": "complete",
+      "contract_sha256": "dc1283452893b8ea6a596ce62c72077bfeb666fae4fb5363f7a1ec18d97f5fac",
+      "seed": 20260926,
+      "fold": 6,
+      "mode": "new_seed_all_stochastic_stages",
+      "training_performed": true,
+      "seed_schedule": {
+        "split": 20260931,
+        "structural_svd": 20260931,
+        "pca": 20260931,
+        "sampler": 20261931,
+        "model": 20263932,
+        "balance": 20264029
+      },
+      "evaluated_diseases": 3424,
+      "candidate_pairs": 29420827,
+      "macro": {
+        "full": {
+          "AP": 0.44113874426113675,
+          "NDCG@10": 0.4906002839955863,
+          "MRR": 0.5468970329337548,
+          "P@1": 0.46524532710280375,
+          "R@10": 0.5459807773591975,
+          "HR@10": 0.7044392523364486
+        },
+        "without_statements": {
+          "AP": 0.4380444331622419,
+          "NDCG@10": 0.48868048739032055,
+          "MRR": 0.5421140243239092,
+          "P@1": 0.45852803738317754,
+          "R@10": 0.5471275546540647,
+          "HR@10": 0.7044392523364486
+        },
+        "without_pca_keep_coverage": {
+          "AP": 0.436371567204064,
+          "NDCG@10": 0.4852605306192529,
+          "MRR": 0.5429272385446422,
+          "P@1": 0.463785046728972,
+          "R@10": 0.5382271922742007,
+          "HR@10": 0.696553738317757
+        }
+      },
+      "artifact_sha256": {
+        "pca.joblib": "aff0cb34e4678c493ba4ba9dd15339a34895dba0a6f2dcfae936efbb499154ee",
+        "calibration_inputs.npz": "3e13cb2cd9d71bbafdb4b405428adb08b6c9451e0754171f1e40dafb31158d69",
+        "training_state.json": "a0591cdf712b575520ddafbe4507f1e5af94989727365d4ca3490c1358442452",
+        "disease_ranks.jsonl": "0ac1fc3ebfbf3d86cde0a2911dba8c83289c4f8a3531f442f8e4b11d8f1f18e7",
+        "evaluation.partial.json": "4f2ca57c0a4c9c2dd6691e1ab2a60604bd92b27ae2e078be568cbf2d30700bf9",
+        "full.joblib": "62be215ea1dd21b91944eff03de92020bf25f0716aceb61ddb8aa0d373111866",
+        "without_statements.joblib": "5814ea74071b1d09dd644b7f496f96e672c0a11a7fffc91fa9d0a26fbd101c73",
+        "without_pca_keep_coverage.joblib": "d5da27573f4afd34273a16aee8445cfa966d5e72c47d17cb05a68e10ec376688"
+      },
+      "elapsed_seconds": 935.5591595000587
+    },
+    {
+      "version": "rank256-multiseed-fixed-model-v1",
+      "status": "complete",
+      "contract_sha256": "dc1283452893b8ea6a596ce62c72077bfeb666fae4fb5363f7a1ec18d97f5fac",
+      "seed": 20260926,
+      "fold": 7,
+      "mode": "new_seed_all_stochastic_stages",
+      "training_performed": true,
+      "seed_schedule": {
+        "split": 20260932,
+        "structural_svd": 20260932,
+        "pca": 20260932,
+        "sampler": 20261932,
+        "model": 20263933,
+        "balance": 20264030
+      },
+      "evaluated_diseases": 3382,
+      "candidate_pairs": 28933720,
+      "macro": {
+        "full": {
+          "AP": 0.4398942782813115,
+          "NDCG@10": 0.4903484734706972,
+          "MRR": 0.5464228384608628,
+          "P@1": 0.4574216439976345,
+          "R@10": 0.5461414528471316,
+          "HR@10": 0.7099349497338853
+        },
+        "without_statements": {
+          "AP": 0.4427962505418467,
+          "NDCG@10": 0.4929628220743667,
+          "MRR": 0.5516971879004423,
+          "P@1": 0.4674748669426375,
+          "R@10": 0.5466788262268681,
+          "HR@10": 0.7105263157894737
+        },
+        "without_pca_keep_coverage": {
+          "AP": 0.44097906767472783,
+          "NDCG@10": 0.49139965702599314,
+          "MRR": 0.5517168271886737,
+          "P@1": 0.47131874630396214,
+          "R@10": 0.5442835239386457,
+          "HR@10": 0.7099349497338853
+        }
+      },
+      "artifact_sha256": {
+        "pca.joblib": "132655410f91125b009ac344707be7581b34d505f3d065dbb4c1a94f19b5770e",
+        "calibration_inputs.npz": "2636cdf280136395896c927ff091249eefce8cce6d2a3ed49e53187808e76e5f",
+        "training_state.json": "f8fcc645931254442e54ba07f10098b398eb5ad6c971e049b4ad2a512c8d98b2",
+        "disease_ranks.jsonl": "e48b920bbd825fa45a9560b35a80faa6e60739687eca13e5659276afd4f2c031",
+        "evaluation.partial.json": "abc92d58611b35c28508d975dcfec6c6eb9d9de6e6e1deac5f36f1506ff4ebeb",
+        "full.joblib": "caeac5b34da8c4fae009e808eb3f91a9d035edbe548b4818961ed1245b1f9ffc",
+        "without_statements.joblib": "37be4d58a86755b091bbd94865988bfccfacce6806b0a8167ef5ba37efda5b49",
+        "without_pca_keep_coverage.joblib": "b0ad62398ecf39da85e8f7f982a10369438980a64aeb924d2cfd546d4e939f51"
+      },
+      "elapsed_seconds": 935.7018150000367
+    },
+    {
+      "version": "rank256-multiseed-fixed-model-v1",
+      "status": "complete",
+      "contract_sha256": "dc1283452893b8ea6a596ce62c72077bfeb666fae4fb5363f7a1ec18d97f5fac",
+      "seed": 20260926,
+      "fold": 8,
+      "mode": "new_seed_all_stochastic_stages",
+      "training_performed": true,
+      "seed_schedule": {
+        "split": 20260933,
+        "structural_svd": 20260933,
+        "pca": 20260933,
+        "sampler": 20261933,
+        "model": 20263934,
+        "balance": 20264031
+      },
+      "evaluated_diseases": 3409,
+      "candidate_pairs": 29107686,
+      "macro": {
+        "full": {
+          "AP": 0.4442550606773434,
+          "NDCG@10": 0.4937260992831848,
+          "MRR": 0.5514163183891582,
+          "P@1": 0.4728659430918158,
+          "R@10": 0.5476432240798813,
+          "HR@10": 0.7075388677031388
+        },
+        "without_statements": {
+          "AP": 0.44194797581319295,
+          "NDCG@10": 0.4920067755540144,
+          "MRR": 0.5497589213047326,
+          "P@1": 0.471399237312995,
+          "R@10": 0.5461325847353572,
+          "HR@10": 0.7048987973012614
+        },
+        "without_pca_keep_coverage": {
+          "AP": 0.43901472426216226,
+          "NDCG@10": 0.48921036553542907,
+          "MRR": 0.5471377807772474,
+          "P@1": 0.4678791434438252,
+          "R@10": 0.5438689226697841,
+          "HR@10": 0.7013787034320915
+        }
+      },
+      "artifact_sha256": {
+        "pca.joblib": "6136326c02653d64c177bbdbd5b737591eeafcdf5902adab003fff25ef5027b2",
+        "calibration_inputs.npz": "9c6ce521f587b97f9acab6a65a5a06213d618d991a90c26892b4ad0d56623642",
+        "training_state.json": "998d4186aa81712636cc6269fed9b97b22828a9cfa57f84691ee7aec71b19226",
+        "disease_ranks.jsonl": "10acce0cf64a7a54a6ec91cf5accbb8f49427083d94457eb722e737361f9d5ad",
+        "evaluation.partial.json": "4f4adc4f2d07a10b491993094b906e9f4a78d7c873638cc9ede52e6987ca3c02",
+        "full.joblib": "74fed2616179ab2b6925136af8cf62c34223fb6eefec5b39c85f7246ea550f09",
+        "without_statements.joblib": "8e7c0001361ef10d5fd2d9aa89061353905927d405919a8f8524abde07e68d53",
+        "without_pca_keep_coverage.joblib": "dd33dc4c68a9c2edc02a722a82c5872e6650052d98d0596914a5079cca199cbc"
+      },
+      "elapsed_seconds": 941.3400364000117
+    },
+    {
+      "version": "rank256-multiseed-fixed-model-v1",
+      "status": "complete",
+      "contract_sha256": "dc1283452893b8ea6a596ce62c72077bfeb666fae4fb5363f7a1ec18d97f5fac",
+      "seed": 20260926,
+      "fold": 9,
+      "mode": "new_seed_all_stochastic_stages",
+      "training_performed": true,
+      "seed_schedule": {
+        "split": 20260934,
+        "structural_svd": 20260934,
+        "pca": 20260934,
+        "sampler": 20261934,
+        "model": 20263935,
+        "balance": 20264032
+      },
+      "evaluated_diseases": 3416,
+      "candidate_pairs": 29300250,
+      "macro": {
+        "full": {
+          "AP": 0.4396381684888888,
+          "NDCG@10": 0.4871979805495418,
+          "MRR": 0.5475623110090424,
+          "P@1": 0.47365339578454335,
+          "R@10": 0.5373217198177894,
+          "HR@10": 0.6888173302107728
+        },
+        "without_statements": {
+          "AP": 0.4371737179098176,
+          "NDCG@10": 0.48453730573150106,
+          "MRR": 0.5420931635611014,
+          "P@1": 0.4645784543325527,
+          "R@10": 0.5365658693011738,
+          "HR@10": 0.6876463700234192
+        },
+        "without_pca_keep_coverage": {
+          "AP": 0.4361792455289637,
+          "NDCG@10": 0.4831284148078353,
+          "MRR": 0.5435013269905162,
+          "P@1": 0.46662763466042156,
+          "R@10": 0.5327924896547375,
+          "HR@10": 0.686768149882904
+        }
+      },
+      "artifact_sha256": {
+        "pca.joblib": "c27ef3d6f7369a15ba10f3143d3de20dcd8779443cc406dd2a1445f35aa2e7ea",
+        "calibration_inputs.npz": "47f51302933f092009c2b0ce3dea4fdbf75655eb98676c12f474503e75b25cee",
+        "training_state.json": "e47aa30aca2282a85685cf4ac156b6dff8f1411da4bd1b0b268c676f3ba1f017",
+        "disease_ranks.jsonl": "e720f6e7c928ac2d6f5f76020fc2e6b4f1c837bc157a27958a595c9b39c24006",
+        "evaluation.partial.json": "a57b9ceeefe61fb8b17994116e76c52276154de3ef6072447b3534c22ed8ac79",
+        "full.joblib": "bc12d0defdb301dee413486518e8f56a21fcf5a92fadc68d3685e3b26dc5471e",
+        "without_statements.joblib": "dcbe91cbaf09e4cfac7dcc361f99c9ac5c1ec79f49b2fb21c6f79a3582d2953e",
+        "without_pca_keep_coverage.joblib": "60d023df985b8acdde03a0134137d2247e73414a037a98ec1141994e44ddc9dd"
+      },
+      "elapsed_seconds": 940.5204062999692
+    },
+    {
+      "version": "rank256-multiseed-fixed-model-v1",
+      "status": "complete",
+      "contract_sha256": "dc1283452893b8ea6a596ce62c72077bfeb666fae4fb5363f7a1ec18d97f5fac",
+      "seed": 20260926,
+      "fold": 10,
+      "mode": "new_seed_all_stochastic_stages",
+      "training_performed": true,
+      "seed_schedule": {
+        "split": 20260935,
+        "structural_svd": 20260935,
+        "pca": 20260935,
+        "sampler": 20261935,
+        "model": 20263936,
+        "balance": 20264033
+      },
+      "evaluated_diseases": 3361,
+      "candidate_pairs": 28763802,
+      "macro": {
+        "full": {
+          "AP": 0.43750238746856146,
+          "NDCG@10": 0.4870655382646297,
+          "MRR": 0.552064397653571,
+          "P@1": 0.4724784290389765,
+          "R@10": 0.5351990704896793,
+          "HR@10": 0.6986016066646832
+        },
+        "without_statements": {
+          "AP": 0.43183549007124616,
+          "NDCG@10": 0.48252320537079857,
+          "MRR": 0.5449643282077626,
+          "P@1": 0.46504016661707825,
+          "R@10": 0.5350988673550443,
+          "HR@10": 0.6968164236834276
+        },
+        "without_pca_keep_coverage": {
+          "AP": 0.42432160793450646,
+          "NDCG@10": 0.47595320940183666,
+          "MRR": 0.5388902948798289,
+          "P@1": 0.45492412972329666,
+          "R@10": 0.5294283394775486,
+          "HR@10": 0.6935435882177923
+        }
+      },
+      "artifact_sha256": {
+        "pca.joblib": "4eadb8f78b0c6acdf4f076bf38a57b02e2e41996934c32b9173adcbdbda6e0ab",
+        "calibration_inputs.npz": "eae8543e57b8123aba155ac3cbf756b823bdb6d6b251b1d9f3644339ef0f4795",
+        "training_state.json": "462b4dc25cb40d33a7cb98428f497d090f83253c88057f16cf2588577bb5bef6",
+        "disease_ranks.jsonl": "e0cc7738690a4de0489479664aaf8473b49c717274042a8d63dd6ea88d69654f",
+        "evaluation.partial.json": "6a93a4005167e303c1027429e55f08a7efb629f15a0d8c8b38a6f8b2e1f99ca8",
+        "full.joblib": "7c10259915aec84315519b207653a778ed2b07952e268264e50cda97ca8bd249",
+        "without_statements.joblib": "02e3c42ed92a24ad412a8643e666077bb38ee680bd9e456a1c15beb2cfed3a01",
+        "without_pca_keep_coverage.joblib": "57588797ffc39f1c0b5fd25a8f6fa13ca4f5a92e43d8f9f966914c1e7ac677c5"
+      },
+      "elapsed_seconds": 903.1654942999594
+    },
+    {
+      "version": "rank256-multiseed-fixed-model-v1",
+      "status": "complete",
+      "contract_sha256": "dc1283452893b8ea6a596ce62c72077bfeb666fae4fb5363f7a1ec18d97f5fac",
+      "seed": 20261026,
+      "fold": 1,
+      "mode": "new_seed_all_stochastic_stages",
+      "training_performed": true,
+      "seed_schedule": {
+        "split": 20261026,
+        "structural_svd": 20261026,
+        "pca": 20261026,
+        "sampler": 20262026,
+        "model": 20264027,
+        "balance": 20264124
+      },
+      "evaluated_diseases": 3354,
+      "candidate_pairs": 28750818,
+      "macro": {
+        "full": {
+          "AP": 0.44017190078032126,
+          "NDCG@10": 0.4919557311546997,
+          "MRR": 0.5481468823943594,
+          "P@1": 0.46422182468694095,
+          "R@10": 0.5496262849951917,
+          "HR@10": 0.7125819916517591
+        },
+        "without_statements": {
+          "AP": 0.43533981007209177,
+          "NDCG@10": 0.48564484959881543,
+          "MRR": 0.5410721309633142,
+          "P@1": 0.456768038163387,
+          "R@10": 0.5416287470963362,
+          "HR@10": 0.7018485390578414
+        },
+        "without_pca_keep_coverage": {
+          "AP": 0.43514987139400035,
+          "NDCG@10": 0.48605322908022563,
+          "MRR": 0.544641130826063,
+          "P@1": 0.46213476446034585,
+          "R@10": 0.5406396438590605,
+          "HR@10": 0.7000596302921884
+        }
+      },
+      "artifact_sha256": {
+        "pca.joblib": "20885ddc2e212f8f87ba6bc75cd8518fe285a8e77adc42a85b243bae49390c33",
+        "calibration_inputs.npz": "e880c69b79e7f36e9a0888f6ccbe19344f7ba8c1c510777a4db36d2051b721d6",
+        "training_state.json": "dc62d10c8d3b54474d04479ca9a147970951957a99aa44543514098f55d16d0c",
+        "disease_ranks.jsonl": "598279164fc6bfeaa5256d19c9ca546ad6b89166c5d5674e64cf57c99d3292aa",
+        "evaluation.partial.json": "fcfab2741c9b0cf60bc88e005b4cbfce171f8020ff583048dd36b86b5f31110f",
+        "full.joblib": "ae5357bbb1e189cd59e019cbb950ad0ee9eca928180cada33f87d6e5008c9362",
+        "without_statements.joblib": "163d230341708b4cdfab3a995fe17bcfe68f64541ab48ef2addc65b7e932a882",
+        "without_pca_keep_coverage.joblib": "e00c550a1e8b31dbcfe878575e230397d70f1954c241e84b67ee7fb0c4014899"
+      },
+      "elapsed_seconds": 907.0078052000608
+    },
+    {
+      "version": "rank256-multiseed-fixed-model-v1",
+      "status": "complete",
+      "contract_sha256": "dc1283452893b8ea6a596ce62c72077bfeb666fae4fb5363f7a1ec18d97f5fac",
+      "seed": 20261026,
+      "fold": 2,
+      "mode": "new_seed_all_stochastic_stages",
+      "training_performed": true,
+      "seed_schedule": {
+        "split": 20261027,
+        "structural_svd": 20261027,
+        "pca": 20261027,
+        "sampler": 20262027,
+        "model": 20264028,
+        "balance": 20264125
+      },
+      "evaluated_diseases": 3357,
+      "candidate_pairs": 28729658,
+      "macro": {
+        "full": {
+          "AP": 0.4430238229006702,
+          "NDCG@10": 0.4925270654271388,
+          "MRR": 0.5463924245255318,
+          "P@1": 0.46559428060768543,
+          "R@10": 0.5499391176014201,
+          "HR@10": 0.7098599940422997
+        },
+        "without_statements": {
+          "AP": 0.44287225406051245,
+          "NDCG@10": 0.49225894320244634,
+          "MRR": 0.5460796024869059,
+          "P@1": 0.46440274054215075,
+          "R@10": 0.5492729192033241,
+          "HR@10": 0.710455764075067
+        },
+        "without_pca_keep_coverage": {
+          "AP": 0.4391821009898877,
+          "NDCG@10": 0.48779326793470745,
+          "MRR": 0.5454564232657557,
+          "P@1": 0.46648793565683644,
+          "R@10": 0.5406009414435956,
+          "HR@10": 0.7024128686327078
+        }
+      },
+      "artifact_sha256": {
+        "pca.joblib": "f48002449587704074706962333f8250415e3eb13786d8a4fea9579a999ba498",
+        "calibration_inputs.npz": "dbd4b8c85546389e3019cb1130de9ac6d2673a2c603448fa65457dc9e647e5e5",
+        "training_state.json": "ab82cfd0de390bb8f069845b32e7d026f476981b488806b5d86aa152aa1155dc",
+        "disease_ranks.jsonl": "12e7326fa9be647bcc29813af8e5e69f49997acae06b46b25bdfd894bd4e5f55",
+        "evaluation.partial.json": "4f08c993d19be2f3debebe74ee8b28ba4ca3068aa8069b2743908b58a3e54108",
+        "full.joblib": "dc408bfaa9a59a0aa726f9c8553a1931700d9a5913a085993bb422c287cb01aa",
+        "without_statements.joblib": "d9ba885024ec0459f1232b5334c898ec0dff5fae14ca49b15d087567909b589c",
+        "without_pca_keep_coverage.joblib": "a2696480f1f274bc1f55092c8f7690a7962bb2acafcc89fca148e3e6f2cf6c74"
+      },
+      "elapsed_seconds": 917.0635000999318
+    },
+    {
+      "version": "rank256-multiseed-fixed-model-v1",
+      "status": "complete",
+      "contract_sha256": "dc1283452893b8ea6a596ce62c72077bfeb666fae4fb5363f7a1ec18d97f5fac",
+      "seed": 20261026,
+      "fold": 3,
+      "mode": "new_seed_all_stochastic_stages",
+      "training_performed": true,
+      "seed_schedule": {
+        "split": 20261028,
+        "structural_svd": 20261028,
+        "pca": 20261028,
+        "sampler": 20262028,
+        "model": 20264029,
+        "balance": 20264126
+      },
+      "evaluated_diseases": 3377,
+      "candidate_pairs": 28941432,
+      "macro": {
+        "full": {
+          "AP": 0.44232944419930614,
+          "NDCG@10": 0.4909866232499144,
+          "MRR": 0.5519076229448812,
+          "P@1": 0.471720461948475,
+          "R@10": 0.5406044543042398,
+          "HR@10": 0.7018063369854901
+        },
+        "without_statements": {
+          "AP": 0.4457627675610438,
+          "NDCG@10": 0.4942873949682449,
+          "MRR": 0.555943178672517,
+          "P@1": 0.4803079656499852,
+          "R@10": 0.5423152210613614,
+          "HR@10": 0.7000296120817293
+        },
+        "without_pca_keep_coverage": {
+          "AP": 0.4420061877708096,
+          "NDCG@10": 0.4902761084626627,
+          "MRR": 0.5513119828999133,
+          "P@1": 0.4729049452176488,
+          "R@10": 0.5384157455349172,
+          "HR@10": 0.6988451288125556
+        }
+      },
+      "artifact_sha256": {
+        "pca.joblib": "8573c2a34770904e8b9c50047047fd57e4d4f992c20ddf96ccc6c69146a010eb",
+        "calibration_inputs.npz": "20ac2795259f476f79ec2942b83a6a991475cff8722265f9a7e6be9e4da35cb0",
+        "training_state.json": "d1c517d0025d1e7bc8c62ad4e18919868fa9407d27360dd736a64bb36a24e6e4",
+        "disease_ranks.jsonl": "913cc92c3bc04206344c251d433c5a887de862e8df9da172906627564a399e0e",
+        "evaluation.partial.json": "7aa633400f0a9ad97f9b535d7c153348193dbcfbd61585083a410f69a3d2032b",
+        "full.joblib": "e0ceecc2f16a7de392f08ca4cbf836d8e8d0a80455fccfd4887d31f64f7b87a9",
+        "without_statements.joblib": "90d931c3358f770f73b5fda116f4fe60b4cc312a6bf563cdaed569def1907f03",
+        "without_pca_keep_coverage.joblib": "ed454aa2cd13782edc16c9858669c0e1df8778ecaea475edc404b4b00b346e38"
+      },
+      "elapsed_seconds": 935.7792330000084
+    },
+    {
+      "version": "rank256-multiseed-fixed-model-v1",
+      "status": "complete",
+      "contract_sha256": "dc1283452893b8ea6a596ce62c72077bfeb666fae4fb5363f7a1ec18d97f5fac",
+      "seed": 20261026,
+      "fold": 4,
+      "mode": "new_seed_all_stochastic_stages",
+      "training_performed": true,
+      "seed_schedule": {
+        "split": 20261029,
+        "structural_svd": 20261029,
+        "pca": 20261029,
+        "sampler": 20262029,
+        "model": 20264030,
+        "balance": 20264127
+      },
+      "evaluated_diseases": 3419,
+      "candidate_pairs": 29237604,
+      "macro": {
+        "full": {
+          "AP": 0.4336314980653895,
+          "NDCG@10": 0.4833819662614905,
+          "MRR": 0.5356927020637366,
+          "P@1": 0.44779175197426146,
+          "R@10": 0.5432589729402729,
+          "HR@10": 0.6987423223164668
+        },
+        "without_statements": {
+          "AP": 0.43268365360090505,
+          "NDCG@10": 0.48309739548976977,
+          "MRR": 0.5379382112851424,
+          "P@1": 0.45276396607195085,
+          "R@10": 0.541717264495081,
+          "HR@10": 0.6961099736765136
+        },
+        "without_pca_keep_coverage": {
+          "AP": 0.4327836515953241,
+          "NDCG@10": 0.4812842636908955,
+          "MRR": 0.538911401608153,
+          "P@1": 0.4583211465340743,
+          "R@10": 0.5354161418079827,
+          "HR@10": 0.6905527932143902
+        }
+      },
+      "artifact_sha256": {
+        "pca.joblib": "146fae17e9f58c235a84696b746a7b2c89f71fa71f0a7f48ee49737dd475c950",
+        "calibration_inputs.npz": "0216d64c162464cc8981a58102aabb26bc38f4610d6adef1258bba4e8b278390",
+        "training_state.json": "c37f34f22e3e7895bb9c0790c3b63691140d3804ccaacd705959547befbf7f45",
+        "disease_ranks.jsonl": "67a019729fb914f3fe44a8d897d0ed21335b0ed83fbe5c4532490b54b75d17e4",
+        "evaluation.partial.json": "75ca6228448e035ecdf558f4d0767f648798cbbfa8c19ed3bf0cfcf899ae58e4",
+        "full.joblib": "02e5e533fe0f6e27cd35210570da86b255b36de93e75872376a3e3377073e6f1",
+        "without_statements.joblib": "7cbfbe9300fe096b335ade7935e4875e64f53a83a022b9db8bf307efe61f3576",
+        "without_pca_keep_coverage.joblib": "ea175c5302e5b1b2d626a65d2f28f689a07a8cd31b58a87a8ecb490ccb3307dc"
+      },
+      "elapsed_seconds": 930.6830240000272
+    },
+    {
+      "version": "rank256-multiseed-fixed-model-v1",
+      "status": "complete",
+      "contract_sha256": "dc1283452893b8ea6a596ce62c72077bfeb666fae4fb5363f7a1ec18d97f5fac",
+      "seed": 20261026,
+      "fold": 5,
+      "mode": "new_seed_all_stochastic_stages",
+      "training_performed": true,
+      "seed_schedule": {
+        "split": 20261030,
+        "structural_svd": 20261030,
+        "pca": 20261030,
+        "sampler": 20262030,
+        "model": 20264031,
+        "balance": 20264128
+      },
+      "evaluated_diseases": 3369,
+      "candidate_pairs": 28913028,
+      "macro": {
+        "full": {
+          "AP": 0.43813008140931925,
+          "NDCG@10": 0.4889067396050146,
+          "MRR": 0.5515684168732224,
+          "P@1": 0.4713564856040368,
+          "R@10": 0.5426455200437901,
+          "HR@10": 0.7111902641733452
+        },
+        "without_statements": {
+          "AP": 0.43748916939762633,
+          "NDCG@10": 0.4878637347645142,
+          "MRR": 0.5505947222058718,
+          "P@1": 0.4722469575541704,
+          "R@10": 0.5391185384191702,
+          "HR@10": 0.7049569605224102
+        },
+        "without_pca_keep_coverage": {
+          "AP": 0.43671481216488356,
+          "NDCG@10": 0.4873273662667822,
+          "MRR": 0.5529120826436229,
+          "P@1": 0.4764024933214604,
+          "R@10": 0.5377953248292623,
+          "HR@10": 0.705550608489166
+        }
+      },
+      "artifact_sha256": {
+        "pca.joblib": "5ff1bfe8fc7aa78bd8e18c71a39f2d6a0c8f2ff38286a9e7ec3200af85256642",
+        "calibration_inputs.npz": "a48792f860e9f08310f0e09027205bee7b66fd0214f391b1a91d50f0c238581f",
+        "training_state.json": "37d1e927e8a63e96afc18e50f3d586f6dc03320c8c646c6d2fd1d6f84ba89a0e",
+        "disease_ranks.jsonl": "12e0fb48223305d765887132e75290ea1c739a92a08af8494a3c6f6d5c3d7f17",
+        "evaluation.partial.json": "d5b99c2b3f910430421be06dd9c8011115d6ef7a12c713f050f3c036f1a723f3",
+        "full.joblib": "85aa6f286e92db3eb09988bfc3818c051cf881936a1be848f032daefd1d3c0c3",
+        "without_statements.joblib": "83d13e41119511074fd3108e1b296b18da63670b9a5dc2694ed780115f7b24b7",
+        "without_pca_keep_coverage.joblib": "77a1bcebe33387ea8636aceea3dffa2d897253162ab937f2b2d9278561e9e473"
+      },
+      "elapsed_seconds": 901.3136469000019
+    },
+    {
+      "version": "rank256-multiseed-fixed-model-v1",
+      "status": "complete",
+      "contract_sha256": "dc1283452893b8ea6a596ce62c72077bfeb666fae4fb5363f7a1ec18d97f5fac",
+      "seed": 20261026,
+      "fold": 6,
+      "mode": "new_seed_all_stochastic_stages",
+      "training_performed": true,
+      "seed_schedule": {
+        "split": 20261031,
+        "structural_svd": 20261031,
+        "pca": 20261031,
+        "sampler": 20262031,
+        "model": 20264032,
+        "balance": 20264129
+      },
+      "evaluated_diseases": 3424,
+      "candidate_pairs": 29420827,
+      "macro": {
+        "full": {
+          "AP": 0.439062454131729,
+          "NDCG@10": 0.4887658763641027,
+          "MRR": 0.5511711391674508,
+          "P@1": 0.4745911214953271,
+          "R@10": 0.5413355658075872,
+          "HR@10": 0.7012266355140186
+        },
+        "without_statements": {
+          "AP": 0.43968032202555074,
+          "NDCG@10": 0.4896535178045455,
+          "MRR": 0.5512650955828615,
+          "P@1": 0.4760514018691589,
+          "R@10": 0.5437513039674032,
+          "HR@10": 0.7021028037383178
+        },
+        "without_pca_keep_coverage": {
+          "AP": 0.4365920154108759,
+          "NDCG@10": 0.48553205014903833,
+          "MRR": 0.5503816476632313,
+          "P@1": 0.47634345794392524,
+          "R@10": 0.5360600331450172,
+          "HR@10": 0.6950934579439252
+        }
+      },
+      "artifact_sha256": {
+        "pca.joblib": "130573cf8682dfe1d516486656be65f94755257c9deab9714cab72aee84b2139",
+        "calibration_inputs.npz": "18b8b61489e5f828aece6307eb353d7d9001b63616d03f7826b95943ee6555e6",
+        "training_state.json": "52f47e19dcde65c093673958df5a613379f05ac04a55896f3a52235c87c3e870",
+        "disease_ranks.jsonl": "be364820819bd7176f2c03cdd8cdd5ac1f40f174c7c73fa67bf6ad503a2ef59c",
+        "evaluation.partial.json": "8ec7f2e2ddb1525761d107e886997aa14936d8367a251fbf2d29b9f9110cac8f",
+        "full.joblib": "c8a5c56f8d0fe9dca2a8c23924282d4f346115b91a25a0b862b7263788bbb3d5",
+        "without_statements.joblib": "3a95c29974590953d7d7bd552f46ef773d38cb29dc6448006d02024302199abc",
+        "without_pca_keep_coverage.joblib": "15c7e2096928b89fa531d1d3eaf3a005d7285926c2d6f1631e056be05b6d955d"
+      },
+      "elapsed_seconds": 968.3734125999035
+    },
+    {
+      "version": "rank256-multiseed-fixed-model-v1",
+      "status": "complete",
+      "contract_sha256": "dc1283452893b8ea6a596ce62c72077bfeb666fae4fb5363f7a1ec18d97f5fac",
+      "seed": 20261026,
+      "fold": 7,
+      "mode": "new_seed_all_stochastic_stages",
+      "training_performed": true,
+      "seed_schedule": {
+        "split": 20261032,
+        "structural_svd": 20261032,
+        "pca": 20261032,
+        "sampler": 20262032,
+        "model": 20264033,
+        "balance": 20264130
+      },
+      "evaluated_diseases": 3382,
+      "candidate_pairs": 28933720,
+      "macro": {
+        "full": {
+          "AP": 0.44446693754753197,
+          "NDCG@10": 0.49674262222864596,
+          "MRR": 0.557354154064486,
+          "P@1": 0.47871082199881726,
+          "R@10": 0.5524013850009897,
+          "HR@10": 0.7146658781785925
+        },
+        "without_statements": {
+          "AP": 0.4417455034460281,
+          "NDCG@10": 0.49272482598524403,
+          "MRR": 0.5532485752178093,
+          "P@1": 0.4742755765819042,
+          "R@10": 0.5470342305070114,
+          "HR@10": 0.7069781194559432
+        },
+        "without_pca_keep_coverage": {
+          "AP": 0.4420752040806891,
+          "NDCG@10": 0.49249125867768156,
+          "MRR": 0.552572613578253,
+          "P@1": 0.47368421052631576,
+          "R@10": 0.5444051399743237,
+          "HR@10": 0.7043169722057954
+        }
+      },
+      "artifact_sha256": {
+        "pca.joblib": "627069650a733f7c1ae4f467ae874d35b1677ae923b8b864851b77aeee58b5c7",
+        "calibration_inputs.npz": "094824715d5565996adfb202197c126fb0ee60266df86e80643c45b3e0405765",
+        "training_state.json": "6cc4d3be0de78b0571c50bca906ceab09060d436be8c0206918a4be08585d2d1",
+        "disease_ranks.jsonl": "025cfe2e793aa1a5767eee1c3f6cfcbbffafb75851c60c1f47441704ce30822c",
+        "evaluation.partial.json": "dfe100551c7e4bd1aae71e00b981f3dd92e991f1e5713dff11c46ea7bf340db8",
+        "full.joblib": "86345088c21b343f4853de4fcb064dcacf46b466ff63216670dc0c746994d08a",
+        "without_statements.joblib": "1546a4fb044f75df74babef5176a607569e774bf03863f2cae252708fb591645",
+        "without_pca_keep_coverage.joblib": "56bc785ecc08b4a0279a8c2b0ba345a4687cac66e70b63dd080c6dacf6628c3e"
+      },
+      "elapsed_seconds": 982.0683192999568
+    },
+    {
+      "version": "rank256-multiseed-fixed-model-v1",
+      "status": "complete",
+      "contract_sha256": "dc1283452893b8ea6a596ce62c72077bfeb666fae4fb5363f7a1ec18d97f5fac",
+      "seed": 20261026,
+      "fold": 8,
+      "mode": "new_seed_all_stochastic_stages",
+      "training_performed": true,
+      "seed_schedule": {
+        "split": 20261033,
+        "structural_svd": 20261033,
+        "pca": 20261033,
+        "sampler": 20262033,
+        "model": 20264034,
+        "balance": 20264131
+      },
+      "evaluated_diseases": 3409,
+      "candidate_pairs": 29107686,
+      "macro": {
+        "full": {
+          "AP": 0.4462025779560135,
+          "NDCG@10": 0.494371263186033,
+          "MRR": 0.552667557476506,
+          "P@1": 0.4725726019360516,
+          "R@10": 0.54514553183124,
+          "HR@10": 0.704312114989733
+        },
+        "without_statements": {
+          "AP": 0.4401881144708557,
+          "NDCG@10": 0.4890836937872337,
+          "MRR": 0.5456921229021746,
+          "P@1": 0.4658257553534761,
+          "R@10": 0.5412410452383645,
+          "HR@10": 0.6987386330302141
+        },
+        "without_pca_keep_coverage": {
+          "AP": 0.4403449832868822,
+          "NDCG@10": 0.4887134098063687,
+          "MRR": 0.5492176265217613,
+          "P@1": 0.4725726019360516,
+          "R@10": 0.538121085650358,
+          "HR@10": 0.6963919037841009
+        }
+      },
+      "artifact_sha256": {
+        "pca.joblib": "085469fcd9301031415a324cab1aaf5f617366ad96298d6fc23ccd94e6bc9ec1",
+        "calibration_inputs.npz": "fed5a3cbdadc7a8a563037406e57fe1b6ad75dce970fbfc0d76de5e944c69b5a",
+        "training_state.json": "88b3a01cb0227a29cb544c13059a0ebadb75e3684b061ad9e6c1f36f8a1ad803",
+        "disease_ranks.jsonl": "cc4e9c84a5f510c7440f4865d87477616fefefbc24aa7b65bece2d224d147f4e",
+        "evaluation.partial.json": "190a916848017b1134ab5941e2d9f0c68cbfb7b1a161625056d7393e44bc3ef8",
+        "full.joblib": "0b125609fdcd2eb19954235007f3c7c06e9d9ca7199575d388be911f3ca36565",
+        "without_statements.joblib": "8ed452e4117733915c015411e2fde1139f50aa86c353acf36afc9d8980d51efd",
+        "without_pca_keep_coverage.joblib": "aafa4c91d0e8a6ca9b4dea843752d05ca4e4535444d7398a533e87612f675492"
+      },
+      "elapsed_seconds": 999.9536161000142
+    },
+    {
+      "version": "rank256-multiseed-fixed-model-v1",
+      "status": "complete",
+      "contract_sha256": "dc1283452893b8ea6a596ce62c72077bfeb666fae4fb5363f7a1ec18d97f5fac",
+      "seed": 20261026,
+      "fold": 9,
+      "mode": "new_seed_all_stochastic_stages",
+      "training_performed": true,
+      "seed_schedule": {
+        "split": 20261034,
+        "structural_svd": 20261034,
+        "pca": 20261034,
+        "sampler": 20262034,
+        "model": 20264035,
+        "balance": 20264132
+      },
+      "evaluated_diseases": 3416,
+      "candidate_pairs": 29300250,
+      "macro": {
+        "full": {
+          "AP": 0.4361518867198239,
+          "NDCG@10": 0.48383286784777835,
+          "MRR": 0.5413464940249131,
+          "P@1": 0.4657494145199063,
+          "R@10": 0.5346878963783449,
+          "HR@10": 0.6870608899297423
+        },
+        "without_statements": {
+          "AP": 0.43363006738627324,
+          "NDCG@10": 0.4805131493214792,
+          "MRR": 0.5409323783846398,
+          "P@1": 0.46750585480093676,
+          "R@10": 0.5283491949487286,
+          "HR@10": 0.6809133489461359
+        },
+        "without_pca_keep_coverage": {
+          "AP": 0.42324966674350967,
+          "NDCG@10": 0.47217429997007754,
+          "MRR": 0.5290056670190706,
+          "P@1": 0.45169789227166274,
+          "R@10": 0.5265896250313679,
+          "HR@10": 0.6823770491803278
+        }
+      },
+      "artifact_sha256": {
+        "pca.joblib": "d2550a6dd1b9d949c64e3f434b48b6dad9b170769bd4388c5a07089910601f16",
+        "calibration_inputs.npz": "0f3beadfb232e29ed3593c9016611cc1c4a055bde9e947f35dd804b71e5cf7c7",
+        "training_state.json": "01b43ae69fcbc2639f49ed65bf8654bff677ed5d232809c9683e534d9dd89c6e",
+        "disease_ranks.jsonl": "36e72e08f2070055e8f989c9b9da48511610f6ce0d622dd95193875f0a6edc9c",
+        "evaluation.partial.json": "541ec650b98c0d37c48e282c38c3df17e9a11e36ef240ddbfff9cefa633b4ab9",
+        "full.joblib": "7844113811b928a3e6cf8cb17127107588339e032eff92e69b3c5dddaff17c19",
+        "without_statements.joblib": "25b2639561c19d3a5b0fdedaf676936328c9511f55eb4f33392188cb4b13d356",
+        "without_pca_keep_coverage.joblib": "f965bd06d6bcf66843d6d174c5ef8b92e3eab1a23d07dd2793e66dd0352c49f2"
+      },
+      "elapsed_seconds": 1019.5479995000642
+    },
+    {
+      "version": "rank256-multiseed-fixed-model-v1",
+      "status": "complete",
+      "contract_sha256": "dc1283452893b8ea6a596ce62c72077bfeb666fae4fb5363f7a1ec18d97f5fac",
+      "seed": 20261026,
+      "fold": 10,
+      "mode": "new_seed_all_stochastic_stages",
+      "training_performed": true,
+      "seed_schedule": {
+        "split": 20261035,
+        "structural_svd": 20261035,
+        "pca": 20261035,
+        "sampler": 20262035,
+        "model": 20264036,
+        "balance": 20264133
+      },
+      "evaluated_diseases": 3361,
+      "candidate_pairs": 28763802,
+      "macro": {
+        "full": {
+          "AP": 0.441103428120087,
+          "NDCG@10": 0.49020253822552423,
+          "MRR": 0.5522567069051652,
+          "P@1": 0.4739660815233561,
+          "R@10": 0.538173877495219,
+          "HR@10": 0.6994941981553109
+        },
+        "without_statements": {
+          "AP": 0.4364057533711806,
+          "NDCG@10": 0.4855523019991995,
+          "MRR": 0.5469908842624325,
+          "P@1": 0.466230288604582,
+          "R@10": 0.5343780228149717,
+          "HR@10": 0.6959238321927997
+        },
+        "without_pca_keep_coverage": {
+          "AP": 0.439385559924277,
+          "NDCG@10": 0.4877622985335327,
+          "MRR": 0.5529226390312544,
+          "P@1": 0.47813150847961916,
+          "R@10": 0.5325021123401643,
+          "HR@10": 0.6959238321927997
+        }
+      },
+      "artifact_sha256": {
+        "pca.joblib": "6b9de818914752705bf4f892ce054a9c9c0be692eef49cd5039cd945399c9094",
+        "calibration_inputs.npz": "297bc837ef0a2e9e122a6a605859063ffce13e0c3cc8b55e8bff398fd0dde063",
+        "training_state.json": "dfe586388cbb1987d8d14a5263aad686c5b26e1fc8e262b867f24822b118a911",
+        "disease_ranks.jsonl": "b53274894742c2d9d32b5184e7b037d70a8052ae7bb95afed78c95cf68687318",
+        "evaluation.partial.json": "07cb0008c88f0c2e704e3609158cdbf214d1104d9aa3e57c06ef612017ae3bd4",
+        "full.joblib": "16386e4f6252d6019045426fefdbaf23eade2d9d5e901db176184095bc7d4c21",
+        "without_statements.joblib": "22a6864577ca850bcced6dcba7c04edd56840488480f55f98396e6f1f54a5973",
+        "without_pca_keep_coverage.joblib": "bed34c27f7659f172b556122f4cc9ec0d67522e4bfa252687a74707c90c59625"
+      },
+      "elapsed_seconds": 973.3186717999633
+    }
+  ],
+  "estimator": "Mean diseases within fold, equal folds within seed, then equal seeds; no seed selection",
+  "original_main_table_replaced": false,
+  "seed_fold_pairs_are_not_independent_replicates": true
+}

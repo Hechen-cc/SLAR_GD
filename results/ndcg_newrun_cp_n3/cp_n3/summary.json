@@ -1,0 +1,2418 @@
+{
+  "version": "ndcg-supplement-v1",
+  "contract_sha256": "9e776f85fbab3c7a7f5eed94b05f1be003d2146c905b99dba030757c5a7b51aa",
+  "run_kind": "NEW_TRAINING_NDCG_ONLY_DO_NOT_MERGE_WITH_OLD_AP",
+  "status": "complete",
+  "publication_ready": true,
+  "folds_completed": 10,
+  "requested_folds": 10,
+  "std_ddof": 1,
+  "summary": {
+    "cp_n3": {
+      "NDCG@10": {
+        "mean": 0.3150620772598545,
+        "std": 0.0056607370677676655,
+        "fold_values": [
+          0.31201202619001006,
+          0.3224907908714213,
+          0.32068010046094425,
+          0.31018410503425864,
+          0.31231175955162227,
+          0.3171290424311448,
+          0.3147163802603812,
+          0.3237302880270591,
+          0.308876066428893,
+          0.3084902133428107
+        ]
+      }
+    }
+  },
+  "fold_reports": [
+    {
+      "identity": {
+        "contract_sha256": "9e776f85fbab3c7a7f5eed94b05f1be003d2146c905b99dba030757c5a7b51aa",
+        "model": "cp_n3",
+        "fold": 1,
+        "query_signature": "5ccffdbc3c93f35ece665100c420cc372f7ef33224d2c1347c4e480eb15e36d2",
+        "source": {
+          "kind": "new_training_run",
+          "path": "/root/rivermind-data/results/ndcg_newrun_cp_n3/cp_n3/fold_01/trained_model.pt",
+          "sha256": "8229b4a6977c288655a97c1be13d9d0fa95eb566b1b4b889bae1a0f68c041cd6",
+          "original_run": false,
+          "pair_with_original_metrics": false
+        }
+      },
+      "status": "complete",
+      "fold": 1,
+      "evaluated_diseases": 3354,
+      "candidate_pairs": 28750818,
+      "macro": {
+        "cp_n3": {
+          "NDCG@10": 0.31201202619001006
+        }
+      },
+      "original_metrics_recalculated": false,
+      "training_started": true,
+      "source": {
+        "kind": "new_training_run",
+        "path": "/root/rivermind-data/results/ndcg_newrun_cp_n3/cp_n3/fold_01/trained_model.pt",
+        "sha256": "8229b4a6977c288655a97c1be13d9d0fa95eb566b1b4b889bae1a0f68c041cd6",
+        "original_run": false,
+        "pair_with_original_metrics": false
+      },
+      "ranks_sha256": "7cf6b722ff20b5ef12462e22446f13b81849883504a077d55330c573c45b64a6",
+      "training_performed_this_invocation": true,
+      "training": {
+        "model": "cp_n3",
+        "entity_dim": 2000,
+        "relation_dim": 2000,
+        "epochs": 200,
+        "batch_size": 1024,
+        "learning_rate": 0.05,
+        "regularization": 0.1,
+        "validate_every": 5,
+        "patience": 4,
+        "validation_ratio": 0.1,
+        "refit": true,
+        "tucker_input_dropout": 0.3,
+        "tucker_hidden_dropout1": 0.4,
+        "tucker_hidden_dropout2": 0.5,
+        "tucker_label_smoothing": 0.1,
+        "optimizer": "Adagrad",
+        "device": "cuda",
+        "seed": 20260826,
+        "fit_label_edges": 103963,
+        "validation_label_edges": 13775,
+        "refit_label_edges": 117738,
+        "selected_epoch": 200,
+        "selection_validation": [
+          {
+            "epoch": 5,
+            "macro_AP": 0.025358265514342903
+          },
+          {
+            "epoch": 10,
+            "macro_AP": 0.03915088873882848
+          },
+          {
+            "epoch": 15,
+            "macro_AP": 0.058438040893045565
+          },
+          {
+            "epoch": 20,
+            "macro_AP": 0.07562853002277616
+          },
+          {
+            "epoch": 25,
+            "macro_AP": 0.08819321477951347
+          },
+          {
+            "epoch": 30,
+            "macro_AP": 0.10285823613416839
+          },
+          {
+            "epoch": 35,
+            "macro_AP": 0.11431379433687797
+          },
+          {
+            "epoch": 40,
+            "macro_AP": 0.1280657230837865
+          },
+          {
+            "epoch": 45,
+            "macro_AP": 0.13783083308282362
+          },
+          {
+            "epoch": 50,
+            "macro_AP": 0.1468357042412882
+          },
+          {
+            "epoch": 55,
+            "macro_AP": 0.15529709504415282
+          },
+          {
+            "epoch": 60,
+            "macro_AP": 0.16083031680425025
+          },
+          {
+            "epoch": 65,
+            "macro_AP": 0.16619630533871876
+          },
+          {
+            "epoch": 70,
+            "macro_AP": 0.17078338244103128
+          },
+          {
+            "epoch": 75,
+            "macro_AP": 0.17489051542544606
+          },
+          {
+            "epoch": 80,
+            "macro_AP": 0.17984452818104937
+          },
+          {
+            "epoch": 85,
+            "macro_AP": 0.18444196013851363
+          },
+          {
+            "epoch": 90,
+            "macro_AP": 0.18746000060866877
+          },
+          {
+            "epoch": 95,
+            "macro_AP": 0.19040637839957714
+          },
+          {
+            "epoch": 100,
+            "macro_AP": 0.19326781317980235
+          },
+          {
+            "epoch": 105,
+            "macro_AP": 0.1960319199868255
+          },
+          {
+            "epoch": 110,
+            "macro_AP": 0.19831979321024604
+          },
+          {
+            "epoch": 115,
+            "macro_AP": 0.2014114789836655
+          },
+          {
+            "epoch": 120,
+            "macro_AP": 0.2027792298508721
+          },
+          {
+            "epoch": 125,
+            "macro_AP": 0.2054019089909362
+          },
+          {
+            "epoch": 130,
+            "macro_AP": 0.20624905438188132
+          },
+          {
+            "epoch": 135,
+            "macro_AP": 0.20790652140979615
+          },
+          {
+            "epoch": 140,
+            "macro_AP": 0.20938281739856818
+          },
+          {
+            "epoch": 145,
+            "macro_AP": 0.21073837958846078
+          },
+          {
+            "epoch": 150,
+            "macro_AP": 0.21099956829036853
+          },
+          {
+            "epoch": 155,
+            "macro_AP": 0.21318550955732612
+          },
+          {
+            "epoch": 160,
+            "macro_AP": 0.21516168888014328
+          },
+          {
+            "epoch": 165,
+            "macro_AP": 0.21620777718673698
+          },
+          {
+            "epoch": 170,
+            "macro_AP": 0.2170274178749713
+          },
+          {
+            "epoch": 175,
+            "macro_AP": 0.21806875130579118
+          },
+          {
+            "epoch": 180,
+            "macro_AP": 0.21898195387368677
+          },
+          {
+            "epoch": 185,
+            "macro_AP": 0.22047398907622467
+          },
+          {
+            "epoch": 190,
+            "macro_AP": 0.22104760955816918
+          },
+          {
+            "epoch": 195,
+            "macro_AP": 0.22135176265062503
+          },
+          {
+            "epoch": 200,
+            "macro_AP": 0.22251449445449598
+          }
+        ],
+        "selection_final_loss": 8.319647272498207,
+        "refit_final_loss": 8.33362574827449,
+        "entities": 33628,
+        "forward_relations": 2,
+        "training_triples_with_reciprocals": 605138,
+        "extra_relation_sources": [
+          {
+            "logical_name": "disease-symptom",
+            "file": "/root/rivermind-data/对比试验/KDGene/KDGene-master/src_data/disease-symptom.txt",
+            "triples": 184831,
+            "sha256": "5965f6e7249cd4bb3bf2eab92cc07517628991fd061b66fc6ace3c6e1a0354e5"
+          }
+        ],
+        "test_selection_forbidden": true,
+        "label_split_contract": "only disease_gene labels are folded; every declared extra relation is fixed external KG context and is recorded separately"
+      },
+      "run_kind": "NEW_TRAINING_NDCG_ONLY",
+      "pair_with_original_metrics": false
+    },
+    {
+      "identity": {
+        "contract_sha256": "9e776f85fbab3c7a7f5eed94b05f1be003d2146c905b99dba030757c5a7b51aa",
+        "model": "cp_n3",
+        "fold": 2,
+        "query_signature": "f75c293ef73dacede1b709f32896c9beac6850cb5ea2eae624c123094683006c",
+        "source": {
+          "kind": "new_training_run",
+          "path": "/root/rivermind-data/results/ndcg_newrun_cp_n3/cp_n3/fold_02/trained_model.pt",
+          "sha256": "2412f8b0fe2e0b015002f950ed8e006a48c56ba5076401845b4de69731b955ae",
+          "original_run": false,
+          "pair_with_original_metrics": false
+        }
+      },
+      "status": "complete",
+      "fold": 2,
+      "evaluated_diseases": 3357,
+      "candidate_pairs": 28729658,
+      "macro": {
+        "cp_n3": {
+          "NDCG@10": 0.3224907908714213
+        }
+      },
+      "original_metrics_recalculated": false,
+      "training_started": true,
+      "source": {
+        "kind": "new_training_run",
+        "path": "/root/rivermind-data/results/ndcg_newrun_cp_n3/cp_n3/fold_02/trained_model.pt",
+        "sha256": "2412f8b0fe2e0b015002f950ed8e006a48c56ba5076401845b4de69731b955ae",
+        "original_run": false,
+        "pair_with_original_metrics": false
+      },
+      "ranks_sha256": "de41eef49aede42fb59328b6914bec1be169023f57ef0a3261a4751fe9488413",
+      "training_performed_this_invocation": true,
+      "training": {
+        "model": "cp_n3",
+        "entity_dim": 2000,
+        "relation_dim": 2000,
+        "epochs": 200,
+        "batch_size": 1024,
+        "learning_rate": 0.05,
+        "regularization": 0.1,
+        "validate_every": 5,
+        "patience": 4,
+        "validation_ratio": 0.1,
+        "refit": true,
+        "tucker_input_dropout": 0.3,
+        "tucker_hidden_dropout1": 0.4,
+        "tucker_hidden_dropout2": 0.5,
+        "tucker_label_smoothing": 0.1,
+        "optimizer": "Adagrad",
+        "device": "cuda",
+        "seed": 20260827,
+        "fit_label_edges": 103958,
+        "validation_label_edges": 13780,
+        "refit_label_edges": 117738,
+        "selected_epoch": 200,
+        "selection_validation": [
+          {
+            "epoch": 5,
+            "macro_AP": 0.02927415537837887
+          },
+          {
+            "epoch": 10,
+            "macro_AP": 0.040845086842204156
+          },
+          {
+            "epoch": 15,
+            "macro_AP": 0.05908563925703571
+          },
+          {
+            "epoch": 20,
+            "macro_AP": 0.07839203449452879
+          },
+          {
+            "epoch": 25,
+            "macro_AP": 0.09608641927860449
+          },
+          {
+            "epoch": 30,
+            "macro_AP": 0.11085466889747124
+          },
+          {
+            "epoch": 35,
+            "macro_AP": 0.12657034178043064
+          },
+          {
+            "epoch": 40,
+            "macro_AP": 0.13711141371555957
+          },
+          {
+            "epoch": 45,
+            "macro_AP": 0.14587105245823093
+          },
+          {
+            "epoch": 50,
+            "macro_AP": 0.1529139850415083
+          },
+          {
+            "epoch": 55,
+            "macro_AP": 0.15936302470538916
+          },
+          {
+            "epoch": 60,
+            "macro_AP": 0.16456286169072584
+          },
+          {
+            "epoch": 65,
+            "macro_AP": 0.17016887263347438
+          },
+          {
+            "epoch": 70,
+            "macro_AP": 0.17483057029701068
+          },
+          {
+            "epoch": 75,
+            "macro_AP": 0.17887569875760992
+          },
+          {
+            "epoch": 80,
+            "macro_AP": 0.18303995159118558
+          },
+          {
+            "epoch": 85,
+            "macro_AP": 0.1865528399778627
+          },
+          {
+            "epoch": 90,
+            "macro_AP": 0.18869243612453362
+          },
+          {
+            "epoch": 95,
+            "macro_AP": 0.19297069437204845
+          },
+          {
+            "epoch": 100,
+            "macro_AP": 0.19536245001607627
+          },
+          {
+            "epoch": 105,
+            "macro_AP": 0.19882828676285408
+          },
+          {
+            "epoch": 110,
+            "macro_AP": 0.19972167942538488
+          },
+          {
+            "epoch": 115,
+            "macro_AP": 0.20196609219734565
+          },
+          {
+            "epoch": 120,
+            "macro_AP": 0.20404291191438878
+          },
+          {
+            "epoch": 125,
+            "macro_AP": 0.20557216177797796
+          },
+          {
+            "epoch": 130,
+            "macro_AP": 0.2075254442949385
+          },
+          {
+            "epoch": 135,
+            "macro_AP": 0.20880061706757738
+          },
+          {
+            "epoch": 140,
+            "macro_AP": 0.21048963756322217
+          },
+          {
+            "epoch": 145,
+            "macro_AP": 0.21137604160556306
+          },
+          {
+            "epoch": 150,
+            "macro_AP": 0.21224105995556639
+          },
+          {
+            "epoch": 155,
+            "macro_AP": 0.21362065800646846
+          },
+          {
+            "epoch": 160,
+            "macro_AP": 0.21524417535974844
+          },
+          {
+            "epoch": 165,
+            "macro_AP": 0.21652260921296831
+          },
+          {
+            "epoch": 170,
+            "macro_AP": 0.21715948627907977
+          },
+          {
+            "epoch": 175,
+            "macro_AP": 0.21843924105723006
+          },
+          {
+            "epoch": 180,
+            "macro_AP": 0.2196834680482636
+          },
+          {
+            "epoch": 185,
+            "macro_AP": 0.2204633510170869
+          },
+          {
+            "epoch": 190,
+            "macro_AP": 0.22195870595648726
+          },
+          {
+            "epoch": 195,
+            "macro_AP": 0.22219229757450185
+          },
+          {
+            "epoch": 200,
+            "macro_AP": 0.22300668405147192
+          }
+        ],
+        "selection_final_loss": 8.314332729103292,
+        "refit_final_loss": 8.342171180066723,
+        "entities": 33628,
+        "forward_relations": 2,
+        "training_triples_with_reciprocals": 605138,
+        "extra_relation_sources": [
+          {
+            "logical_name": "disease-symptom",
+            "file": "/root/rivermind-data/对比试验/KDGene/KDGene-master/src_data/disease-symptom.txt",
+            "triples": 184831,
+            "sha256": "5965f6e7249cd4bb3bf2eab92cc07517628991fd061b66fc6ace3c6e1a0354e5"
+          }
+        ],
+        "test_selection_forbidden": true,
+        "label_split_contract": "only disease_gene labels are folded; every declared extra relation is fixed external KG context and is recorded separately"
+      },
+      "run_kind": "NEW_TRAINING_NDCG_ONLY",
+      "pair_with_original_metrics": false
+    },
+    {
+      "identity": {
+        "contract_sha256": "9e776f85fbab3c7a7f5eed94b05f1be003d2146c905b99dba030757c5a7b51aa",
+        "model": "cp_n3",
+        "fold": 3,
+        "query_signature": "2c2061e4b221d12c579a3f9c3e822c8b634cd0682f85f5f087fa952fe1e9a506",
+        "source": {
+          "kind": "new_training_run",
+          "path": "/root/rivermind-data/results/ndcg_newrun_cp_n3/cp_n3/fold_03/trained_model.pt",
+          "sha256": "b3cc04634c0415049929da0b2bafe11e5015a5124efa3d9cb878a52b2bbb3080",
+          "original_run": false,
+          "pair_with_original_metrics": false
+        }
+      },
+      "status": "complete",
+      "fold": 3,
+      "evaluated_diseases": 3377,
+      "candidate_pairs": 28941432,
+      "macro": {
+        "cp_n3": {
+          "NDCG@10": 0.32068010046094425
+        }
+      },
+      "original_metrics_recalculated": false,
+      "training_started": true,
+      "source": {
+        "kind": "new_training_run",
+        "path": "/root/rivermind-data/results/ndcg_newrun_cp_n3/cp_n3/fold_03/trained_model.pt",
+        "sha256": "b3cc04634c0415049929da0b2bafe11e5015a5124efa3d9cb878a52b2bbb3080",
+        "original_run": false,
+        "pair_with_original_metrics": false
+      },
+      "ranks_sha256": "ba9baa301ce76f51d717f51438fb1beb6eb30b65cb97069c4577a90d3d1b13a7",
+      "training_performed_this_invocation": true,
+      "training": {
+        "model": "cp_n3",
+        "entity_dim": 2000,
+        "relation_dim": 2000,
+        "epochs": 200,
+        "batch_size": 1024,
+        "learning_rate": 0.05,
+        "regularization": 0.1,
+        "validate_every": 5,
+        "patience": 4,
+        "validation_ratio": 0.1,
+        "refit": true,
+        "tucker_input_dropout": 0.3,
+        "tucker_hidden_dropout1": 0.4,
+        "tucker_hidden_dropout2": 0.5,
+        "tucker_label_smoothing": 0.1,
+        "optimizer": "Adagrad",
+        "device": "cuda",
+        "seed": 20260828,
+        "fit_label_edges": 103968,
+        "validation_label_edges": 13770,
+        "refit_label_edges": 117738,
+        "selected_epoch": 195,
+        "selection_validation": [
+          {
+            "epoch": 5,
+            "macro_AP": 0.024393827644178145
+          },
+          {
+            "epoch": 10,
+            "macro_AP": 0.036804386825628206
+          },
+          {
+            "epoch": 15,
+            "macro_AP": 0.05749399235431581
+          },
+          {
+            "epoch": 20,
+            "macro_AP": 0.07761720682677081
+          },
+          {
+            "epoch": 25,
+            "macro_AP": 0.09781242992398231
+          },
+          {
+            "epoch": 30,
+            "macro_AP": 0.11453839980089818
+          },
+          {
+            "epoch": 35,
+            "macro_AP": 0.12921061889211807
+          },
+          {
+            "epoch": 40,
+            "macro_AP": 0.1400120786527946
+          },
+          {
+            "epoch": 45,
+            "macro_AP": 0.14916626775965938
+          },
+          {
+            "epoch": 50,
+            "macro_AP": 0.15747266427728301
+          },
+          {
+            "epoch": 55,
+            "macro_AP": 0.1645212989795923
+          },
+          {
+            "epoch": 60,
+            "macro_AP": 0.17182479798725633
+          },
+          {
+            "epoch": 65,
+            "macro_AP": 0.1773828155361079
+          },
+          {
+            "epoch": 70,
+            "macro_AP": 0.18196354264652526
+          },
+          {
+            "epoch": 75,
+            "macro_AP": 0.186356239482637
+          },
+          {
+            "epoch": 80,
+            "macro_AP": 0.18993220167084032
+          },
+          {
+            "epoch": 85,
+            "macro_AP": 0.19302884492284214
+          },
+          {
+            "epoch": 90,
+            "macro_AP": 0.19533199200090315
+          },
+          {
+            "epoch": 95,
+            "macro_AP": 0.19784114098455824
+          },
+          {
+            "epoch": 100,
+            "macro_AP": 0.1996349452583086
+          },
+          {
+            "epoch": 105,
+            "macro_AP": 0.2025670763127743
+          },
+          {
+            "epoch": 110,
+            "macro_AP": 0.2047840654270844
+          },
+          {
+            "epoch": 115,
+            "macro_AP": 0.20758469361516937
+          },
+          {
+            "epoch": 120,
+            "macro_AP": 0.20922225969374794
+          },
+          {
+            "epoch": 125,
+            "macro_AP": 0.21074167848221306
+          },
+          {
+            "epoch": 130,
+            "macro_AP": 0.21236020694440266
+          },
+          {
+            "epoch": 135,
+            "macro_AP": 0.21342799455269953
+          },
+          {
+            "epoch": 140,
+            "macro_AP": 0.2148634042551165
+          },
+          {
+            "epoch": 145,
+            "macro_AP": 0.21683511342042866
+          },
+          {
+            "epoch": 150,
+            "macro_AP": 0.21721140406568729
+          },
+          {
+            "epoch": 155,
+            "macro_AP": 0.2184462774876362
+          },
+          {
+            "epoch": 160,
+            "macro_AP": 0.2195847552410881
+          },
+          {
+            "epoch": 165,
+            "macro_AP": 0.22083647322389893
+          },
+          {
+            "epoch": 170,
+            "macro_AP": 0.2214794645803672
+          },
+          {
+            "epoch": 175,
+            "macro_AP": 0.2224799527742769
+          },
+          {
+            "epoch": 180,
+            "macro_AP": 0.22420280673765014
+          },
+          {
+            "epoch": 185,
+            "macro_AP": 0.22462889567493605
+          },
+          {
+            "epoch": 190,
+            "macro_AP": 0.2250268035618436
+          },
+          {
+            "epoch": 195,
+            "macro_AP": 0.22673443514289388
+          },
+          {
+            "epoch": 200,
+            "macro_AP": 0.22665623088535716
+          }
+        ],
+        "selection_final_loss": 8.334958776963495,
+        "refit_final_loss": 8.333584177110804,
+        "entities": 33628,
+        "forward_relations": 2,
+        "training_triples_with_reciprocals": 605138,
+        "extra_relation_sources": [
+          {
+            "logical_name": "disease-symptom",
+            "file": "/root/rivermind-data/对比试验/KDGene/KDGene-master/src_data/disease-symptom.txt",
+            "triples": 184831,
+            "sha256": "5965f6e7249cd4bb3bf2eab92cc07517628991fd061b66fc6ace3c6e1a0354e5"
+          }
+        ],
+        "test_selection_forbidden": true,
+        "label_split_contract": "only disease_gene labels are folded; every declared extra relation is fixed external KG context and is recorded separately"
+      },
+      "run_kind": "NEW_TRAINING_NDCG_ONLY",
+      "pair_with_original_metrics": false
+    },
+    {
+      "identity": {
+        "contract_sha256": "9e776f85fbab3c7a7f5eed94b05f1be003d2146c905b99dba030757c5a7b51aa",
+        "model": "cp_n3",
+        "fold": 4,
+        "query_signature": "5707632180babed4245fd0072e7fc603ea9a6b2305b0882d76c5a6a5dafb8bb4",
+        "source": {
+          "kind": "new_training_run",
+          "path": "/root/rivermind-data/results/ndcg_newrun_cp_n3/cp_n3/fold_04/trained_model.pt",
+          "sha256": "f9140329d0c83cb14b7592947ec815fc06e7955847757bfc05b3b7000cf23c48",
+          "original_run": false,
+          "pair_with_original_metrics": false
+        }
+      },
+      "status": "complete",
+      "fold": 4,
+      "evaluated_diseases": 3419,
+      "candidate_pairs": 29237604,
+      "macro": {
+        "cp_n3": {
+          "NDCG@10": 0.31018410503425864
+        }
+      },
+      "original_metrics_recalculated": false,
+      "training_started": true,
+      "source": {
+        "kind": "new_training_run",
+        "path": "/root/rivermind-data/results/ndcg_newrun_cp_n3/cp_n3/fold_04/trained_model.pt",
+        "sha256": "f9140329d0c83cb14b7592947ec815fc06e7955847757bfc05b3b7000cf23c48",
+        "original_run": false,
+        "pair_with_original_metrics": false
+      },
+      "ranks_sha256": "c1f918248f94acca0862e20dadc4f7b92c11159ba0fc6045ef3af5974ea49f28",
+      "training_performed_this_invocation": true,
+      "training": {
+        "model": "cp_n3",
+        "entity_dim": 2000,
+        "relation_dim": 2000,
+        "epochs": 200,
+        "batch_size": 1024,
+        "learning_rate": 0.05,
+        "regularization": 0.1,
+        "validate_every": 5,
+        "patience": 4,
+        "validation_ratio": 0.1,
+        "refit": true,
+        "tucker_input_dropout": 0.3,
+        "tucker_hidden_dropout1": 0.4,
+        "tucker_hidden_dropout2": 0.5,
+        "tucker_label_smoothing": 0.1,
+        "optimizer": "Adagrad",
+        "device": "cuda",
+        "seed": 20260829,
+        "fit_label_edges": 103958,
+        "validation_label_edges": 13780,
+        "refit_label_edges": 117738,
+        "selected_epoch": 200,
+        "selection_validation": [
+          {
+            "epoch": 5,
+            "macro_AP": 0.025817255495416767
+          },
+          {
+            "epoch": 10,
+            "macro_AP": 0.04290506540155017
+          },
+          {
+            "epoch": 15,
+            "macro_AP": 0.06318661039316698
+          },
+          {
+            "epoch": 20,
+            "macro_AP": 0.08061092397948053
+          },
+          {
+            "epoch": 25,
+            "macro_AP": 0.09979055388504394
+          },
+          {
+            "epoch": 30,
+            "macro_AP": 0.1143231776609021
+          },
+          {
+            "epoch": 35,
+            "macro_AP": 0.12683674891692479
+          },
+          {
+            "epoch": 40,
+            "macro_AP": 0.13764236594237195
+          },
+          {
+            "epoch": 45,
+            "macro_AP": 0.14495812024338375
+          },
+          {
+            "epoch": 50,
+            "macro_AP": 0.15238771689461117
+          },
+          {
+            "epoch": 55,
+            "macro_AP": 0.15875660691913435
+          },
+          {
+            "epoch": 60,
+            "macro_AP": 0.1656111008864913
+          },
+          {
+            "epoch": 65,
+            "macro_AP": 0.17007565927574309
+          },
+          {
+            "epoch": 70,
+            "macro_AP": 0.17648355481416092
+          },
+          {
+            "epoch": 75,
+            "macro_AP": 0.1812572288243897
+          },
+          {
+            "epoch": 80,
+            "macro_AP": 0.1861235246924201
+          },
+          {
+            "epoch": 85,
+            "macro_AP": 0.18890343131367424
+          },
+          {
+            "epoch": 90,
+            "macro_AP": 0.19211605165604564
+          },
+          {
+            "epoch": 95,
+            "macro_AP": 0.19562465390179298
+          },
+          {
+            "epoch": 100,
+            "macro_AP": 0.19749670332498867
+          },
+          {
+            "epoch": 105,
+            "macro_AP": 0.19997942210084316
+          },
+          {
+            "epoch": 110,
+            "macro_AP": 0.20183968723531454
+          },
+          {
+            "epoch": 115,
+            "macro_AP": 0.2042380530837211
+          },
+          {
+            "epoch": 120,
+            "macro_AP": 0.20696825481301406
+          },
+          {
+            "epoch": 125,
+            "macro_AP": 0.20864857516114338
+          },
+          {
+            "epoch": 130,
+            "macro_AP": 0.21111623426303835
+          },
+          {
+            "epoch": 135,
+            "macro_AP": 0.21251843532281534
+          },
+          {
+            "epoch": 140,
+            "macro_AP": 0.21438206951479108
+          },
+          {
+            "epoch": 145,
+            "macro_AP": 0.21464641808387724
+          },
+          {
+            "epoch": 150,
+            "macro_AP": 0.21723241737248034
+          },
+          {
+            "epoch": 155,
+            "macro_AP": 0.21821194738579316
+          },
+          {
+            "epoch": 160,
+            "macro_AP": 0.21896460614743565
+          },
+          {
+            "epoch": 165,
+            "macro_AP": 0.2203255209212235
+          },
+          {
+            "epoch": 170,
+            "macro_AP": 0.22183797035369698
+          },
+          {
+            "epoch": 175,
+            "macro_AP": 0.22283026128453134
+          },
+          {
+            "epoch": 180,
+            "macro_AP": 0.22340503596644973
+          },
+          {
+            "epoch": 185,
+            "macro_AP": 0.22405906302135453
+          },
+          {
+            "epoch": 190,
+            "macro_AP": 0.22471625310489368
+          },
+          {
+            "epoch": 195,
+            "macro_AP": 0.22582583118383284
+          },
+          {
+            "epoch": 200,
+            "macro_AP": 0.22661477407563166
+          }
+        ],
+        "selection_final_loss": 8.316820073760717,
+        "refit_final_loss": 8.337730774016146,
+        "entities": 33628,
+        "forward_relations": 2,
+        "training_triples_with_reciprocals": 605138,
+        "extra_relation_sources": [
+          {
+            "logical_name": "disease-symptom",
+            "file": "/root/rivermind-data/对比试验/KDGene/KDGene-master/src_data/disease-symptom.txt",
+            "triples": 184831,
+            "sha256": "5965f6e7249cd4bb3bf2eab92cc07517628991fd061b66fc6ace3c6e1a0354e5"
+          }
+        ],
+        "test_selection_forbidden": true,
+        "label_split_contract": "only disease_gene labels are folded; every declared extra relation is fixed external KG context and is recorded separately"
+      },
+      "run_kind": "NEW_TRAINING_NDCG_ONLY",
+      "pair_with_original_metrics": false
+    },
+    {
+      "identity": {
+        "contract_sha256": "9e776f85fbab3c7a7f5eed94b05f1be003d2146c905b99dba030757c5a7b51aa",
+        "model": "cp_n3",
+        "fold": 5,
+        "query_signature": "fb80664fbb145d459b929d4266fc10806596d890a97a0fdf6e2e602c40f45a19",
+        "source": {
+          "kind": "new_training_run",
+          "path": "/root/rivermind-data/results/ndcg_newrun_cp_n3/cp_n3/fold_05/trained_model.pt",
+          "sha256": "ff42901974022a9bf3f0eecfeeb1fe7c48e83558dbd89aaa05941b945b2ae32c",
+          "original_run": false,
+          "pair_with_original_metrics": false
+        }
+      },
+      "status": "complete",
+      "fold": 5,
+      "evaluated_diseases": 3369,
+      "candidate_pairs": 28913028,
+      "macro": {
+        "cp_n3": {
+          "NDCG@10": 0.31231175955162227
+        }
+      },
+      "original_metrics_recalculated": false,
+      "training_started": true,
+      "source": {
+        "kind": "new_training_run",
+        "path": "/root/rivermind-data/results/ndcg_newrun_cp_n3/cp_n3/fold_05/trained_model.pt",
+        "sha256": "ff42901974022a9bf3f0eecfeeb1fe7c48e83558dbd89aaa05941b945b2ae32c",
+        "original_run": false,
+        "pair_with_original_metrics": false
+      },
+      "ranks_sha256": "b1b931471953074c204db7f3440c8044568d9a36589d739cf62c6b479fe1bdcd",
+      "training_performed_this_invocation": true,
+      "training": {
+        "model": "cp_n3",
+        "entity_dim": 2000,
+        "relation_dim": 2000,
+        "epochs": 200,
+        "batch_size": 1024,
+        "learning_rate": 0.05,
+        "regularization": 0.1,
+        "validate_every": 5,
+        "patience": 4,
+        "validation_ratio": 0.1,
+        "refit": true,
+        "tucker_input_dropout": 0.3,
+        "tucker_hidden_dropout1": 0.4,
+        "tucker_hidden_dropout2": 0.5,
+        "tucker_label_smoothing": 0.1,
+        "optimizer": "Adagrad",
+        "device": "cuda",
+        "seed": 20260830,
+        "fit_label_edges": 103978,
+        "validation_label_edges": 13760,
+        "refit_label_edges": 117738,
+        "selected_epoch": 200,
+        "selection_validation": [
+          {
+            "epoch": 5,
+            "macro_AP": 0.027268148472544468
+          },
+          {
+            "epoch": 10,
+            "macro_AP": 0.03690977806329912
+          },
+          {
+            "epoch": 15,
+            "macro_AP": 0.05576306617307806
+          },
+          {
+            "epoch": 20,
+            "macro_AP": 0.07229882453222307
+          },
+          {
+            "epoch": 25,
+            "macro_AP": 0.09008702953691504
+          },
+          {
+            "epoch": 30,
+            "macro_AP": 0.10199405353875016
+          },
+          {
+            "epoch": 35,
+            "macro_AP": 0.11750093714914926
+          },
+          {
+            "epoch": 40,
+            "macro_AP": 0.12864386353595705
+          },
+          {
+            "epoch": 45,
+            "macro_AP": 0.13924918519896856
+          },
+          {
+            "epoch": 50,
+            "macro_AP": 0.1486896349430302
+          },
+          {
+            "epoch": 55,
+            "macro_AP": 0.15630307956714234
+          },
+          {
+            "epoch": 60,
+            "macro_AP": 0.16308506382759141
+          },
+          {
+            "epoch": 65,
+            "macro_AP": 0.1684229168198895
+          },
+          {
+            "epoch": 70,
+            "macro_AP": 0.17348549858156403
+          },
+          {
+            "epoch": 75,
+            "macro_AP": 0.17856288322233377
+          },
+          {
+            "epoch": 80,
+            "macro_AP": 0.1825081973673965
+          },
+          {
+            "epoch": 85,
+            "macro_AP": 0.18608371277562713
+          },
+          {
+            "epoch": 90,
+            "macro_AP": 0.18819247395037997
+          },
+          {
+            "epoch": 95,
+            "macro_AP": 0.19224108685524424
+          },
+          {
+            "epoch": 100,
+            "macro_AP": 0.19407949092968815
+          },
+          {
+            "epoch": 105,
+            "macro_AP": 0.19658724567548927
+          },
+          {
+            "epoch": 110,
+            "macro_AP": 0.19962123562948636
+          },
+          {
+            "epoch": 115,
+            "macro_AP": 0.20146037968514022
+          },
+          {
+            "epoch": 120,
+            "macro_AP": 0.20414517050602707
+          },
+          {
+            "epoch": 125,
+            "macro_AP": 0.20541942751989942
+          },
+          {
+            "epoch": 130,
+            "macro_AP": 0.2079320302000883
+          },
+          {
+            "epoch": 135,
+            "macro_AP": 0.20946532156207262
+          },
+          {
+            "epoch": 140,
+            "macro_AP": 0.2116636094890227
+          },
+          {
+            "epoch": 145,
+            "macro_AP": 0.21303082838646348
+          },
+          {
+            "epoch": 150,
+            "macro_AP": 0.21420305893549127
+          },
+          {
+            "epoch": 155,
+            "macro_AP": 0.21604755511120408
+          },
+          {
+            "epoch": 160,
+            "macro_AP": 0.21732741457028576
+          },
+          {
+            "epoch": 165,
+            "macro_AP": 0.21772178533037442
+          },
+          {
+            "epoch": 170,
+            "macro_AP": 0.218867051894822
+          },
+          {
+            "epoch": 175,
+            "macro_AP": 0.22077016405131067
+          },
+          {
+            "epoch": 180,
+            "macro_AP": 0.2219730825758189
+          },
+          {
+            "epoch": 185,
+            "macro_AP": 0.22278428964135752
+          },
+          {
+            "epoch": 190,
+            "macro_AP": 0.2241528816427499
+          },
+          {
+            "epoch": 195,
+            "macro_AP": 0.22382855296194445
+          },
+          {
+            "epoch": 200,
+            "macro_AP": 0.22489004809365923
+          }
+        ],
+        "selection_final_loss": 8.316268154583145,
+        "refit_final_loss": 8.346201544889137,
+        "entities": 33628,
+        "forward_relations": 2,
+        "training_triples_with_reciprocals": 605138,
+        "extra_relation_sources": [
+          {
+            "logical_name": "disease-symptom",
+            "file": "/root/rivermind-data/对比试验/KDGene/KDGene-master/src_data/disease-symptom.txt",
+            "triples": 184831,
+            "sha256": "5965f6e7249cd4bb3bf2eab92cc07517628991fd061b66fc6ace3c6e1a0354e5"
+          }
+        ],
+        "test_selection_forbidden": true,
+        "label_split_contract": "only disease_gene labels are folded; every declared extra relation is fixed external KG context and is recorded separately"
+      },
+      "run_kind": "NEW_TRAINING_NDCG_ONLY",
+      "pair_with_original_metrics": false
+    },
+    {
+      "identity": {
+        "contract_sha256": "9e776f85fbab3c7a7f5eed94b05f1be003d2146c905b99dba030757c5a7b51aa",
+        "model": "cp_n3",
+        "fold": 6,
+        "query_signature": "da50f89da12bd0d24351be7a469d9ba611330d339f43a3e33705d89cfe0da842",
+        "source": {
+          "kind": "new_training_run",
+          "path": "/root/rivermind-data/results/ndcg_newrun_cp_n3/cp_n3/fold_06/trained_model.pt",
+          "sha256": "fd48c06cb543e816ec1b4ab8ce55e3e803850e892a10f7132f28056bf2840adc",
+          "original_run": false,
+          "pair_with_original_metrics": false
+        }
+      },
+      "status": "complete",
+      "fold": 6,
+      "evaluated_diseases": 3424,
+      "candidate_pairs": 29420827,
+      "macro": {
+        "cp_n3": {
+          "NDCG@10": 0.3171290424311448
+        }
+      },
+      "original_metrics_recalculated": false,
+      "training_started": true,
+      "source": {
+        "kind": "new_training_run",
+        "path": "/root/rivermind-data/results/ndcg_newrun_cp_n3/cp_n3/fold_06/trained_model.pt",
+        "sha256": "fd48c06cb543e816ec1b4ab8ce55e3e803850e892a10f7132f28056bf2840adc",
+        "original_run": false,
+        "pair_with_original_metrics": false
+      },
+      "ranks_sha256": "07d27b8d05961d04d42db92f62091aa55a37a46b7ff2932d32ca21d25deb5c5e",
+      "training_performed_this_invocation": true,
+      "training": {
+        "model": "cp_n3",
+        "entity_dim": 2000,
+        "relation_dim": 2000,
+        "epochs": 200,
+        "batch_size": 1024,
+        "learning_rate": 0.05,
+        "regularization": 0.1,
+        "validate_every": 5,
+        "patience": 4,
+        "validation_ratio": 0.1,
+        "refit": true,
+        "tucker_input_dropout": 0.3,
+        "tucker_hidden_dropout1": 0.4,
+        "tucker_hidden_dropout2": 0.5,
+        "tucker_label_smoothing": 0.1,
+        "optimizer": "Adagrad",
+        "device": "cuda",
+        "seed": 20260831,
+        "fit_label_edges": 103984,
+        "validation_label_edges": 13754,
+        "refit_label_edges": 117738,
+        "selected_epoch": 200,
+        "selection_validation": [
+          {
+            "epoch": 5,
+            "macro_AP": 0.02545591813577507
+          },
+          {
+            "epoch": 10,
+            "macro_AP": 0.03989609261629323
+          },
+          {
+            "epoch": 15,
+            "macro_AP": 0.057541144585962954
+          },
+          {
+            "epoch": 20,
+            "macro_AP": 0.07797420701853641
+          },
+          {
+            "epoch": 25,
+            "macro_AP": 0.09710220359921883
+          },
+          {
+            "epoch": 30,
+            "macro_AP": 0.11194539132745354
+          },
+          {
+            "epoch": 35,
+            "macro_AP": 0.1245345333176502
+          },
+          {
+            "epoch": 40,
+            "macro_AP": 0.13493213269306537
+          },
+          {
+            "epoch": 45,
+            "macro_AP": 0.14290950238527333
+          },
+          {
+            "epoch": 50,
+            "macro_AP": 0.15052630531992772
+          },
+          {
+            "epoch": 55,
+            "macro_AP": 0.15802358573116804
+          },
+          {
+            "epoch": 60,
+            "macro_AP": 0.1642732242143917
+          },
+          {
+            "epoch": 65,
+            "macro_AP": 0.169479821229505
+          },
+          {
+            "epoch": 70,
+            "macro_AP": 0.17466587557835625
+          },
+          {
+            "epoch": 75,
+            "macro_AP": 0.17934891659265498
+          },
+          {
+            "epoch": 80,
+            "macro_AP": 0.18382755669130918
+          },
+          {
+            "epoch": 85,
+            "macro_AP": 0.18673375157252742
+          },
+          {
+            "epoch": 90,
+            "macro_AP": 0.190321236496024
+          },
+          {
+            "epoch": 95,
+            "macro_AP": 0.19378965475521903
+          },
+          {
+            "epoch": 100,
+            "macro_AP": 0.1981995834002461
+          },
+          {
+            "epoch": 105,
+            "macro_AP": 0.2001011966306272
+          },
+          {
+            "epoch": 110,
+            "macro_AP": 0.20258158120440287
+          },
+          {
+            "epoch": 115,
+            "macro_AP": 0.20457897366022812
+          },
+          {
+            "epoch": 120,
+            "macro_AP": 0.20627499655289605
+          },
+          {
+            "epoch": 125,
+            "macro_AP": 0.20764763156965527
+          },
+          {
+            "epoch": 130,
+            "macro_AP": 0.20851726794473924
+          },
+          {
+            "epoch": 135,
+            "macro_AP": 0.21109276562072163
+          },
+          {
+            "epoch": 140,
+            "macro_AP": 0.21276198926666307
+          },
+          {
+            "epoch": 145,
+            "macro_AP": 0.21387179883623367
+          },
+          {
+            "epoch": 150,
+            "macro_AP": 0.21485998104954557
+          },
+          {
+            "epoch": 155,
+            "macro_AP": 0.2165339641445523
+          },
+          {
+            "epoch": 160,
+            "macro_AP": 0.21752618992100156
+          },
+          {
+            "epoch": 165,
+            "macro_AP": 0.21879847569631525
+          },
+          {
+            "epoch": 170,
+            "macro_AP": 0.22015740282952453
+          },
+          {
+            "epoch": 175,
+            "macro_AP": 0.22106434265285055
+          },
+          {
+            "epoch": 180,
+            "macro_AP": 0.2211726522135986
+          },
+          {
+            "epoch": 185,
+            "macro_AP": 0.2231256915056145
+          },
+          {
+            "epoch": 190,
+            "macro_AP": 0.2241875473981551
+          },
+          {
+            "epoch": 195,
+            "macro_AP": 0.22473163057429624
+          },
+          {
+            "epoch": 200,
+            "macro_AP": 0.22568612939835395
+          }
+        ],
+        "selection_final_loss": 8.30857736368095,
+        "refit_final_loss": 8.326853769886513,
+        "entities": 33628,
+        "forward_relations": 2,
+        "training_triples_with_reciprocals": 605138,
+        "extra_relation_sources": [
+          {
+            "logical_name": "disease-symptom",
+            "file": "/root/rivermind-data/对比试验/KDGene/KDGene-master/src_data/disease-symptom.txt",
+            "triples": 184831,
+            "sha256": "5965f6e7249cd4bb3bf2eab92cc07517628991fd061b66fc6ace3c6e1a0354e5"
+          }
+        ],
+        "test_selection_forbidden": true,
+        "label_split_contract": "only disease_gene labels are folded; every declared extra relation is fixed external KG context and is recorded separately"
+      },
+      "run_kind": "NEW_TRAINING_NDCG_ONLY",
+      "pair_with_original_metrics": false
+    },
+    {
+      "identity": {
+        "contract_sha256": "9e776f85fbab3c7a7f5eed94b05f1be003d2146c905b99dba030757c5a7b51aa",
+        "model": "cp_n3",
+        "fold": 7,
+        "query_signature": "39ba6f96d54cb30b68c9d19366cc46cb9d53b1cae47397afe90d4563d002b958",
+        "source": {
+          "kind": "new_training_run",
+          "path": "/root/rivermind-data/results/ndcg_newrun_cp_n3/cp_n3/fold_07/trained_model.pt",
+          "sha256": "fc0d8130627ffcb8cb47763f72aee8301ac359d3bea3c4f4c8cb72a934457411",
+          "original_run": false,
+          "pair_with_original_metrics": false
+        }
+      },
+      "status": "complete",
+      "fold": 7,
+      "evaluated_diseases": 3382,
+      "candidate_pairs": 28933720,
+      "macro": {
+        "cp_n3": {
+          "NDCG@10": 0.3147163802603812
+        }
+      },
+      "original_metrics_recalculated": false,
+      "training_started": true,
+      "source": {
+        "kind": "new_training_run",
+        "path": "/root/rivermind-data/results/ndcg_newrun_cp_n3/cp_n3/fold_07/trained_model.pt",
+        "sha256": "fc0d8130627ffcb8cb47763f72aee8301ac359d3bea3c4f4c8cb72a934457411",
+        "original_run": false,
+        "pair_with_original_metrics": false
+      },
+      "ranks_sha256": "268ef36160eb283613a02809ebffec5208c6ab34c8865cff5bef0ad5045602d7",
+      "training_performed_this_invocation": true,
+      "training": {
+        "model": "cp_n3",
+        "entity_dim": 2000,
+        "relation_dim": 2000,
+        "epochs": 200,
+        "batch_size": 1024,
+        "learning_rate": 0.05,
+        "regularization": 0.1,
+        "validate_every": 5,
+        "patience": 4,
+        "validation_ratio": 0.1,
+        "refit": true,
+        "tucker_input_dropout": 0.3,
+        "tucker_hidden_dropout1": 0.4,
+        "tucker_hidden_dropout2": 0.5,
+        "tucker_label_smoothing": 0.1,
+        "optimizer": "Adagrad",
+        "device": "cuda",
+        "seed": 20260832,
+        "fit_label_edges": 103947,
+        "validation_label_edges": 13791,
+        "refit_label_edges": 117738,
+        "selected_epoch": 200,
+        "selection_validation": [
+          {
+            "epoch": 5,
+            "macro_AP": 0.023309079934136556
+          },
+          {
+            "epoch": 10,
+            "macro_AP": 0.036064295696202446
+          },
+          {
+            "epoch": 15,
+            "macro_AP": 0.053693025138767926
+          },
+          {
+            "epoch": 20,
+            "macro_AP": 0.07300212776642348
+          },
+          {
+            "epoch": 25,
+            "macro_AP": 0.093303419326872
+          },
+          {
+            "epoch": 30,
+            "macro_AP": 0.10607936906411802
+          },
+          {
+            "epoch": 35,
+            "macro_AP": 0.11842775275806476
+          },
+          {
+            "epoch": 40,
+            "macro_AP": 0.1302652369664545
+          },
+          {
+            "epoch": 45,
+            "macro_AP": 0.13634618137388227
+          },
+          {
+            "epoch": 50,
+            "macro_AP": 0.1448330634317995
+          },
+          {
+            "epoch": 55,
+            "macro_AP": 0.1520147311229901
+          },
+          {
+            "epoch": 60,
+            "macro_AP": 0.15872657248169345
+          },
+          {
+            "epoch": 65,
+            "macro_AP": 0.16395859943467797
+          },
+          {
+            "epoch": 70,
+            "macro_AP": 0.16908120981828012
+          },
+          {
+            "epoch": 75,
+            "macro_AP": 0.17254276215917366
+          },
+          {
+            "epoch": 80,
+            "macro_AP": 0.1774817391428947
+          },
+          {
+            "epoch": 85,
+            "macro_AP": 0.18002197460513886
+          },
+          {
+            "epoch": 90,
+            "macro_AP": 0.18261756401736465
+          },
+          {
+            "epoch": 95,
+            "macro_AP": 0.18559924892648613
+          },
+          {
+            "epoch": 100,
+            "macro_AP": 0.18923812487059208
+          },
+          {
+            "epoch": 105,
+            "macro_AP": 0.19316665274171915
+          },
+          {
+            "epoch": 110,
+            "macro_AP": 0.19545955104457963
+          },
+          {
+            "epoch": 115,
+            "macro_AP": 0.19682128020537917
+          },
+          {
+            "epoch": 120,
+            "macro_AP": 0.200055667578652
+          },
+          {
+            "epoch": 125,
+            "macro_AP": 0.20251318505304372
+          },
+          {
+            "epoch": 130,
+            "macro_AP": 0.20445788187245234
+          },
+          {
+            "epoch": 135,
+            "macro_AP": 0.2062283698841924
+          },
+          {
+            "epoch": 140,
+            "macro_AP": 0.20780614585952076
+          },
+          {
+            "epoch": 145,
+            "macro_AP": 0.20947326790075083
+          },
+          {
+            "epoch": 150,
+            "macro_AP": 0.21079959141207127
+          },
+          {
+            "epoch": 155,
+            "macro_AP": 0.21196641099428096
+          },
+          {
+            "epoch": 160,
+            "macro_AP": 0.21304625525701862
+          },
+          {
+            "epoch": 165,
+            "macro_AP": 0.2138258959959556
+          },
+          {
+            "epoch": 170,
+            "macro_AP": 0.21530157757601526
+          },
+          {
+            "epoch": 175,
+            "macro_AP": 0.2158952006690816
+          },
+          {
+            "epoch": 180,
+            "macro_AP": 0.21698034840322697
+          },
+          {
+            "epoch": 185,
+            "macro_AP": 0.21809034012414005
+          },
+          {
+            "epoch": 190,
+            "macro_AP": 0.2185825781524611
+          },
+          {
+            "epoch": 195,
+            "macro_AP": 0.2193556284408736
+          },
+          {
+            "epoch": 200,
+            "macro_AP": 0.22035155839059808
+          }
+        ],
+        "selection_final_loss": 8.33228747950191,
+        "refit_final_loss": 8.327259998031074,
+        "entities": 33628,
+        "forward_relations": 2,
+        "training_triples_with_reciprocals": 605138,
+        "extra_relation_sources": [
+          {
+            "logical_name": "disease-symptom",
+            "file": "/root/rivermind-data/对比试验/KDGene/KDGene-master/src_data/disease-symptom.txt",
+            "triples": 184831,
+            "sha256": "5965f6e7249cd4bb3bf2eab92cc07517628991fd061b66fc6ace3c6e1a0354e5"
+          }
+        ],
+        "test_selection_forbidden": true,
+        "label_split_contract": "only disease_gene labels are folded; every declared extra relation is fixed external KG context and is recorded separately"
+      },
+      "run_kind": "NEW_TRAINING_NDCG_ONLY",
+      "pair_with_original_metrics": false
+    },
+    {
+      "identity": {
+        "contract_sha256": "9e776f85fbab3c7a7f5eed94b05f1be003d2146c905b99dba030757c5a7b51aa",
+        "model": "cp_n3",
+        "fold": 8,
+        "query_signature": "26418c6997f9006a870bd2c101f514312007886f7b391b4501eaec4026b5f8b0",
+        "source": {
+          "kind": "new_training_run",
+          "path": "/root/rivermind-data/results/ndcg_newrun_cp_n3/cp_n3/fold_08/trained_model.pt",
+          "sha256": "05dbdfcf7a55d1edd6b73c4d97a39b68e8e23d803262846124b60ea18fa2b942",
+          "original_run": false,
+          "pair_with_original_metrics": false
+        }
+      },
+      "status": "complete",
+      "fold": 8,
+      "evaluated_diseases": 3409,
+      "candidate_pairs": 29107686,
+      "macro": {
+        "cp_n3": {
+          "NDCG@10": 0.3237302880270591
+        }
+      },
+      "original_metrics_recalculated": false,
+      "training_started": true,
+      "source": {
+        "kind": "new_training_run",
+        "path": "/root/rivermind-data/results/ndcg_newrun_cp_n3/cp_n3/fold_08/trained_model.pt",
+        "sha256": "05dbdfcf7a55d1edd6b73c4d97a39b68e8e23d803262846124b60ea18fa2b942",
+        "original_run": false,
+        "pair_with_original_metrics": false
+      },
+      "ranks_sha256": "5e7944fb16b4337090ece111cac34f2495081995bf46ce84bb6526d66cc67238",
+      "training_performed_this_invocation": true,
+      "training": {
+        "model": "cp_n3",
+        "entity_dim": 2000,
+        "relation_dim": 2000,
+        "epochs": 200,
+        "batch_size": 1024,
+        "learning_rate": 0.05,
+        "regularization": 0.1,
+        "validate_every": 5,
+        "patience": 4,
+        "validation_ratio": 0.1,
+        "refit": true,
+        "tucker_input_dropout": 0.3,
+        "tucker_hidden_dropout1": 0.4,
+        "tucker_hidden_dropout2": 0.5,
+        "tucker_label_smoothing": 0.1,
+        "optimizer": "Adagrad",
+        "device": "cuda",
+        "seed": 20260833,
+        "fit_label_edges": 104018,
+        "validation_label_edges": 13720,
+        "refit_label_edges": 117738,
+        "selected_epoch": 200,
+        "selection_validation": [
+          {
+            "epoch": 5,
+            "macro_AP": 0.028205888560260964
+          },
+          {
+            "epoch": 10,
+            "macro_AP": 0.039700116657088495
+          },
+          {
+            "epoch": 15,
+            "macro_AP": 0.056925619306327696
+          },
+          {
+            "epoch": 20,
+            "macro_AP": 0.07331360410334178
+          },
+          {
+            "epoch": 25,
+            "macro_AP": 0.09214033999118482
+          },
+          {
+            "epoch": 30,
+            "macro_AP": 0.11035578320174949
+          },
+          {
+            "epoch": 35,
+            "macro_AP": 0.12251921332269866
+          },
+          {
+            "epoch": 40,
+            "macro_AP": 0.13778041767373972
+          },
+          {
+            "epoch": 45,
+            "macro_AP": 0.14862193597315965
+          },
+          {
+            "epoch": 50,
+            "macro_AP": 0.15593762577421602
+          },
+          {
+            "epoch": 55,
+            "macro_AP": 0.16298985949307662
+          },
+          {
+            "epoch": 60,
+            "macro_AP": 0.16891515167058563
+          },
+          {
+            "epoch": 65,
+            "macro_AP": 0.173538865262949
+          },
+          {
+            "epoch": 70,
+            "macro_AP": 0.1777220418129239
+          },
+          {
+            "epoch": 75,
+            "macro_AP": 0.18140392721269755
+          },
+          {
+            "epoch": 80,
+            "macro_AP": 0.18551817611044177
+          },
+          {
+            "epoch": 85,
+            "macro_AP": 0.18827181808324553
+          },
+          {
+            "epoch": 90,
+            "macro_AP": 0.1921864240114768
+          },
+          {
+            "epoch": 95,
+            "macro_AP": 0.19434122903008655
+          },
+          {
+            "epoch": 100,
+            "macro_AP": 0.19654845161413934
+          },
+          {
+            "epoch": 105,
+            "macro_AP": 0.19818544173937355
+          },
+          {
+            "epoch": 110,
+            "macro_AP": 0.20124705776953472
+          },
+          {
+            "epoch": 115,
+            "macro_AP": 0.20316535814810285
+          },
+          {
+            "epoch": 120,
+            "macro_AP": 0.20534312155807238
+          },
+          {
+            "epoch": 125,
+            "macro_AP": 0.20660547514589658
+          },
+          {
+            "epoch": 130,
+            "macro_AP": 0.2084402964473167
+          },
+          {
+            "epoch": 135,
+            "macro_AP": 0.21007378082103245
+          },
+          {
+            "epoch": 140,
+            "macro_AP": 0.21152510846819275
+          },
+          {
+            "epoch": 145,
+            "macro_AP": 0.21325604238818668
+          },
+          {
+            "epoch": 150,
+            "macro_AP": 0.21438661507741896
+          },
+          {
+            "epoch": 155,
+            "macro_AP": 0.21522703868781823
+          },
+          {
+            "epoch": 160,
+            "macro_AP": 0.21677370468900317
+          },
+          {
+            "epoch": 165,
+            "macro_AP": 0.2171825793565574
+          },
+          {
+            "epoch": 170,
+            "macro_AP": 0.21830922880731246
+          },
+          {
+            "epoch": 175,
+            "macro_AP": 0.21890462631180022
+          },
+          {
+            "epoch": 180,
+            "macro_AP": 0.22035612852230516
+          },
+          {
+            "epoch": 185,
+            "macro_AP": 0.2211205550948358
+          },
+          {
+            "epoch": 190,
+            "macro_AP": 0.22127115588263643
+          },
+          {
+            "epoch": 195,
+            "macro_AP": 0.2220584645285388
+          },
+          {
+            "epoch": 200,
+            "macro_AP": 0.2234457368029125
+          }
+        ],
+        "selection_final_loss": 8.324406060075338,
+        "refit_final_loss": 8.344487922849186,
+        "entities": 33628,
+        "forward_relations": 2,
+        "training_triples_with_reciprocals": 605138,
+        "extra_relation_sources": [
+          {
+            "logical_name": "disease-symptom",
+            "file": "/root/rivermind-data/对比试验/KDGene/KDGene-master/src_data/disease-symptom.txt",
+            "triples": 184831,
+            "sha256": "5965f6e7249cd4bb3bf2eab92cc07517628991fd061b66fc6ace3c6e1a0354e5"
+          }
+        ],
+        "test_selection_forbidden": true,
+        "label_split_contract": "only disease_gene labels are folded; every declared extra relation is fixed external KG context and is recorded separately"
+      },
+      "run_kind": "NEW_TRAINING_NDCG_ONLY",
+      "pair_with_original_metrics": false
+    },
+    {
+      "identity": {
+        "contract_sha256": "9e776f85fbab3c7a7f5eed94b05f1be003d2146c905b99dba030757c5a7b51aa",
+        "model": "cp_n3",
+        "fold": 9,
+        "query_signature": "509d46c8262b6942f21d86678191e630c2abd31fe8fe7362ecece7a6164e0fbd",
+        "source": {
+          "kind": "new_training_run",
+          "path": "/root/rivermind-data/results/ndcg_newrun_cp_n3/cp_n3/fold_09/trained_model.pt",
+          "sha256": "e1e0c8ff80879700debbbbc94b903857f2bd5eb5b6f02a78926052d95f9383c1",
+          "original_run": false,
+          "pair_with_original_metrics": false
+        }
+      },
+      "status": "complete",
+      "fold": 9,
+      "evaluated_diseases": 3416,
+      "candidate_pairs": 29300250,
+      "macro": {
+        "cp_n3": {
+          "NDCG@10": 0.308876066428893
+        }
+      },
+      "original_metrics_recalculated": false,
+      "training_started": true,
+      "source": {
+        "kind": "new_training_run",
+        "path": "/root/rivermind-data/results/ndcg_newrun_cp_n3/cp_n3/fold_09/trained_model.pt",
+        "sha256": "e1e0c8ff80879700debbbbc94b903857f2bd5eb5b6f02a78926052d95f9383c1",
+        "original_run": false,
+        "pair_with_original_metrics": false
+      },
+      "ranks_sha256": "80269ad426d1d1698a50a96e0c497dc598d4a00522a386eaa60ccd550823b489",
+      "training_performed_this_invocation": true,
+      "training": {
+        "model": "cp_n3",
+        "entity_dim": 2000,
+        "relation_dim": 2000,
+        "epochs": 200,
+        "batch_size": 1024,
+        "learning_rate": 0.05,
+        "regularization": 0.1,
+        "validate_every": 5,
+        "patience": 4,
+        "validation_ratio": 0.1,
+        "refit": true,
+        "tucker_input_dropout": 0.3,
+        "tucker_hidden_dropout1": 0.4,
+        "tucker_hidden_dropout2": 0.5,
+        "tucker_label_smoothing": 0.1,
+        "optimizer": "Adagrad",
+        "device": "cuda",
+        "seed": 20260834,
+        "fit_label_edges": 103978,
+        "validation_label_edges": 13760,
+        "refit_label_edges": 117738,
+        "selected_epoch": 200,
+        "selection_validation": [
+          {
+            "epoch": 5,
+            "macro_AP": 0.026812863641231977
+          },
+          {
+            "epoch": 10,
+            "macro_AP": 0.039799918051067175
+          },
+          {
+            "epoch": 15,
+            "macro_AP": 0.05704579171561566
+          },
+          {
+            "epoch": 20,
+            "macro_AP": 0.07416981004099027
+          },
+          {
+            "epoch": 25,
+            "macro_AP": 0.0933270851404112
+          },
+          {
+            "epoch": 30,
+            "macro_AP": 0.1094108399221806
+          },
+          {
+            "epoch": 35,
+            "macro_AP": 0.12463934577007586
+          },
+          {
+            "epoch": 40,
+            "macro_AP": 0.13618079656408583
+          },
+          {
+            "epoch": 45,
+            "macro_AP": 0.14615273789535618
+          },
+          {
+            "epoch": 50,
+            "macro_AP": 0.15327853788247275
+          },
+          {
+            "epoch": 55,
+            "macro_AP": 0.1600763174155635
+          },
+          {
+            "epoch": 60,
+            "macro_AP": 0.16688714176047523
+          },
+          {
+            "epoch": 65,
+            "macro_AP": 0.17152426678836288
+          },
+          {
+            "epoch": 70,
+            "macro_AP": 0.17640133310938488
+          },
+          {
+            "epoch": 75,
+            "macro_AP": 0.1798611188323315
+          },
+          {
+            "epoch": 80,
+            "macro_AP": 0.18406104236854653
+          },
+          {
+            "epoch": 85,
+            "macro_AP": 0.18710850119091507
+          },
+          {
+            "epoch": 90,
+            "macro_AP": 0.190033601553911
+          },
+          {
+            "epoch": 95,
+            "macro_AP": 0.19314470779199658
+          },
+          {
+            "epoch": 100,
+            "macro_AP": 0.19614340216220427
+          },
+          {
+            "epoch": 105,
+            "macro_AP": 0.19886818223263955
+          },
+          {
+            "epoch": 110,
+            "macro_AP": 0.20098942030622427
+          },
+          {
+            "epoch": 115,
+            "macro_AP": 0.20234494297630903
+          },
+          {
+            "epoch": 120,
+            "macro_AP": 0.20480839934327583
+          },
+          {
+            "epoch": 125,
+            "macro_AP": 0.20738434254436225
+          },
+          {
+            "epoch": 130,
+            "macro_AP": 0.20927439018419824
+          },
+          {
+            "epoch": 135,
+            "macro_AP": 0.2106281108287615
+          },
+          {
+            "epoch": 140,
+            "macro_AP": 0.21245690915019283
+          },
+          {
+            "epoch": 145,
+            "macro_AP": 0.21298647856405128
+          },
+          {
+            "epoch": 150,
+            "macro_AP": 0.21473767249275835
+          },
+          {
+            "epoch": 155,
+            "macro_AP": 0.21538478619493284
+          },
+          {
+            "epoch": 160,
+            "macro_AP": 0.2167636094352268
+          },
+          {
+            "epoch": 165,
+            "macro_AP": 0.21726346833380922
+          },
+          {
+            "epoch": 170,
+            "macro_AP": 0.21895273638703894
+          },
+          {
+            "epoch": 175,
+            "macro_AP": 0.21967709830564097
+          },
+          {
+            "epoch": 180,
+            "macro_AP": 0.22080172017447433
+          },
+          {
+            "epoch": 185,
+            "macro_AP": 0.2218557053988055
+          },
+          {
+            "epoch": 190,
+            "macro_AP": 0.22346604131193187
+          },
+          {
+            "epoch": 195,
+            "macro_AP": 0.2238516186514402
+          },
+          {
+            "epoch": 200,
+            "macro_AP": 0.2250812488222561
+          }
+        ],
+        "selection_final_loss": 8.313774044745792,
+        "refit_final_loss": 8.318326811298299,
+        "entities": 33628,
+        "forward_relations": 2,
+        "training_triples_with_reciprocals": 605138,
+        "extra_relation_sources": [
+          {
+            "logical_name": "disease-symptom",
+            "file": "/root/rivermind-data/对比试验/KDGene/KDGene-master/src_data/disease-symptom.txt",
+            "triples": 184831,
+            "sha256": "5965f6e7249cd4bb3bf2eab92cc07517628991fd061b66fc6ace3c6e1a0354e5"
+          }
+        ],
+        "test_selection_forbidden": true,
+        "label_split_contract": "only disease_gene labels are folded; every declared extra relation is fixed external KG context and is recorded separately"
+      },
+      "run_kind": "NEW_TRAINING_NDCG_ONLY",
+      "pair_with_original_metrics": false
+    },
+    {
+      "identity": {
+        "contract_sha256": "9e776f85fbab3c7a7f5eed94b05f1be003d2146c905b99dba030757c5a7b51aa",
+        "model": "cp_n3",
+        "fold": 10,
+        "query_signature": "92bc89653fa9d28fe8c62d6b5fe8ee4e8f62a0868a866069c4e94f9422d8ce75",
+        "source": {
+          "kind": "new_training_run",
+          "path": "/root/rivermind-data/results/ndcg_newrun_cp_n3/cp_n3/fold_10/trained_model.pt",
+          "sha256": "4737cb30e0a9ac3371960195664526a33bb9fdc86507b5df9738d5870779e2ee",
+          "original_run": false,
+          "pair_with_original_metrics": false
+        }
+      },
+      "status": "complete",
+      "fold": 10,
+      "evaluated_diseases": 3361,
+      "candidate_pairs": 28763802,
+      "macro": {
+        "cp_n3": {
+          "NDCG@10": 0.3084902133428107
+        }
+      },
+      "original_metrics_recalculated": false,
+      "training_started": true,
+      "source": {
+        "kind": "new_training_run",
+        "path": "/root/rivermind-data/results/ndcg_newrun_cp_n3/cp_n3/fold_10/trained_model.pt",
+        "sha256": "4737cb30e0a9ac3371960195664526a33bb9fdc86507b5df9738d5870779e2ee",
+        "original_run": false,
+        "pair_with_original_metrics": false
+      },
+      "ranks_sha256": "1fae85210e1400d94031828a72fa9a51808d05c758abd89685054476c2b7fbd9",
+      "training_performed_this_invocation": true,
+      "training": {
+        "model": "cp_n3",
+        "entity_dim": 2000,
+        "relation_dim": 2000,
+        "epochs": 200,
+        "batch_size": 1024,
+        "learning_rate": 0.05,
+        "regularization": 0.1,
+        "validate_every": 5,
+        "patience": 4,
+        "validation_ratio": 0.1,
+        "refit": true,
+        "tucker_input_dropout": 0.3,
+        "tucker_hidden_dropout1": 0.4,
+        "tucker_hidden_dropout2": 0.5,
+        "tucker_label_smoothing": 0.1,
+        "optimizer": "Adagrad",
+        "device": "cuda",
+        "seed": 20260835,
+        "fit_label_edges": 103948,
+        "validation_label_edges": 13790,
+        "refit_label_edges": 117738,
+        "selected_epoch": 200,
+        "selection_validation": [
+          {
+            "epoch": 5,
+            "macro_AP": 0.02924802480446841
+          },
+          {
+            "epoch": 10,
+            "macro_AP": 0.04192846249256205
+          },
+          {
+            "epoch": 15,
+            "macro_AP": 0.05686081478858729
+          },
+          {
+            "epoch": 20,
+            "macro_AP": 0.07664110333254467
+          },
+          {
+            "epoch": 25,
+            "macro_AP": 0.09351175282059972
+          },
+          {
+            "epoch": 30,
+            "macro_AP": 0.10753578726455257
+          },
+          {
+            "epoch": 35,
+            "macro_AP": 0.11961352341395472
+          },
+          {
+            "epoch": 40,
+            "macro_AP": 0.13272852332824422
+          },
+          {
+            "epoch": 45,
+            "macro_AP": 0.1410432661349089
+          },
+          {
+            "epoch": 50,
+            "macro_AP": 0.14913784811892358
+          },
+          {
+            "epoch": 55,
+            "macro_AP": 0.15821003534894373
+          },
+          {
+            "epoch": 60,
+            "macro_AP": 0.1641990691148185
+          },
+          {
+            "epoch": 65,
+            "macro_AP": 0.16857175064770885
+          },
+          {
+            "epoch": 70,
+            "macro_AP": 0.17377475455891653
+          },
+          {
+            "epoch": 75,
+            "macro_AP": 0.17885859857771172
+          },
+          {
+            "epoch": 80,
+            "macro_AP": 0.18438912586385878
+          },
+          {
+            "epoch": 85,
+            "macro_AP": 0.18803809740192598
+          },
+          {
+            "epoch": 90,
+            "macro_AP": 0.19228414677761876
+          },
+          {
+            "epoch": 95,
+            "macro_AP": 0.19631880984451539
+          },
+          {
+            "epoch": 100,
+            "macro_AP": 0.19790042708720243
+          },
+          {
+            "epoch": 105,
+            "macro_AP": 0.2008309961017096
+          },
+          {
+            "epoch": 110,
+            "macro_AP": 0.20288029798922175
+          },
+          {
+            "epoch": 115,
+            "macro_AP": 0.20571782255886584
+          },
+          {
+            "epoch": 120,
+            "macro_AP": 0.20695999062992662
+          },
+          {
+            "epoch": 125,
+            "macro_AP": 0.20900117336591106
+          },
+          {
+            "epoch": 130,
+            "macro_AP": 0.2114841535364644
+          },
+          {
+            "epoch": 135,
+            "macro_AP": 0.21356997607238085
+          },
+          {
+            "epoch": 140,
+            "macro_AP": 0.21589731081330932
+          },
+          {
+            "epoch": 145,
+            "macro_AP": 0.21646735520156346
+          },
+          {
+            "epoch": 150,
+            "macro_AP": 0.21766488873763024
+          },
+          {
+            "epoch": 155,
+            "macro_AP": 0.2197712193919465
+          },
+          {
+            "epoch": 160,
+            "macro_AP": 0.22142492005924114
+          },
+          {
+            "epoch": 165,
+            "macro_AP": 0.22180492775960425
+          },
+          {
+            "epoch": 170,
+            "macro_AP": 0.22278435717463202
+          },
+          {
+            "epoch": 175,
+            "macro_AP": 0.22409390416580707
+          },
+          {
+            "epoch": 180,
+            "macro_AP": 0.22470327572321236
+          },
+          {
+            "epoch": 185,
+            "macro_AP": 0.22547248159744512
+          },
+          {
+            "epoch": 190,
+            "macro_AP": 0.22668024872740672
+          },
+          {
+            "epoch": 195,
+            "macro_AP": 0.22720773559622884
+          },
+          {
+            "epoch": 200,
+            "macro_AP": 0.2281797512377467
+          }
+        ],
+        "selection_final_loss": 8.304971343015147,
+        "refit_final_loss": 8.327673763591424,
+        "entities": 33628,
+        "forward_relations": 2,
+        "training_triples_with_reciprocals": 605138,
+        "extra_relation_sources": [
+          {
+            "logical_name": "disease-symptom",
+            "file": "/root/rivermind-data/对比试验/KDGene/KDGene-master/src_data/disease-symptom.txt",
+            "triples": 184831,
+            "sha256": "5965f6e7249cd4bb3bf2eab92cc07517628991fd061b66fc6ace3c6e1a0354e5"
+          }
+        ],
+        "test_selection_forbidden": true,
+        "label_split_contract": "only disease_gene labels are folded; every declared extra relation is fixed external KG context and is recorded separately"
+      },
+      "run_kind": "NEW_TRAINING_NDCG_ONLY",
+      "pair_with_original_metrics": false
+    }
+  ],
+  "aggregation": "equal disease weights within fold, then equal fold weights",
+  "final_metrics": [
+    "NDCG@10"
+  ],
+  "original_metrics_recalculated": false,
+  "pair_with_original_metrics": false
+}

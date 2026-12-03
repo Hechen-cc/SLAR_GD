@@ -1,0 +1,848 @@
+{
+  "version": "ndcg-supplement-v1",
+  "contract_sha256": "639456b94b8e192908f8b2af1fad4ff62c1ec35560069b84e6f2d912335e9946",
+  "run_kind": "NEW_TRAINING_NDCG_ONLY_DO_NOT_MERGE_WITH_OLD_AP",
+  "status": "complete",
+  "publication_ready": true,
+  "folds_completed": 10,
+  "requested_folds": 10,
+  "std_ddof": 1,
+  "summary": {
+    "modulepred": {
+      "NDCG@10": {
+        "mean": 0.1828341617842802,
+        "std": 0.0038497860445449953,
+        "fold_values": [
+          0.1840294120183301,
+          0.1896866494651374,
+          0.1833786661011363,
+          0.177065523130788,
+          0.18686076320402015,
+          0.17755952718645573,
+          0.18427045428331137,
+          0.18131089163317146,
+          0.18111460788523215,
+          0.18306512293521926
+        ]
+      }
+    }
+  },
+  "fold_reports": [
+    {
+      "identity": {
+        "contract_sha256": "639456b94b8e192908f8b2af1fad4ff62c1ec35560069b84e6f2d912335e9946",
+        "model": "modulepred",
+        "fold": 1,
+        "query_signature": "5ccffdbc3c93f35ece665100c420cc372f7ef33224d2c1347c4e480eb15e36d2",
+        "source": {
+          "kind": "new_training_run",
+          "path": "/root/HGB-LORE-GDA/results/ndcg_newrun_modulepred/modulepred/fold_01/modulepred_embeddings.npz",
+          "sha256": "550593727f5e61681b382f3b34ec2f3c9cd76803d7bdd6fac9d8db7bc1720752",
+          "original_run": false,
+          "pair_with_original_metrics": false
+        }
+      },
+      "status": "complete",
+      "fold": 1,
+      "evaluated_diseases": 3354,
+      "candidate_pairs": 28750818,
+      "macro": {
+        "modulepred": {
+          "NDCG@10": 0.1840294120183301
+        }
+      },
+      "original_metrics_recalculated": false,
+      "training_started": true,
+      "source": {
+        "kind": "new_training_run",
+        "path": "/root/HGB-LORE-GDA/results/ndcg_newrun_modulepred/modulepred/fold_01/modulepred_embeddings.npz",
+        "sha256": "550593727f5e61681b382f3b34ec2f3c9cd76803d7bdd6fac9d8db7bc1720752",
+        "original_run": false,
+        "pair_with_original_metrics": false
+      },
+      "ranks_sha256": "e3a988698c7ff8224badaf92ba2b624c9beb15275bf9a47adcc90092bfa417c0",
+      "training_performed_this_invocation": true,
+      "training": {
+        "cache": "miss",
+        "embedding_fingerprint": "f43cc863d3ea48b5d638d03d04d02d37c08eefd071b6e5d2fc3b9b1baf9f0c8f",
+        "base_ppi_edges": 78533,
+        "l3_augmented_edges": 70606,
+        "complexes_used": 2620,
+        "gnn_losses": [
+          0.6819187287553765,
+          0.6817501743093869,
+          0.681567566533194,
+          0.6814462682673488,
+          0.6813296623498009,
+          0.6812913526274766,
+          0.6812389536384178,
+          0.6812401512008183,
+          0.6811471009672009,
+          0.6810907541781127
+        ],
+        "leakage_control": "both LVR and module embeddings rebuilt from outer-train disease-gene edges; official precomputed features are forbidden",
+        "nodes": 22021,
+        "walk_sentences": 220210,
+        "walk_cache_bytes": 69840069,
+        "walks_materialized_once": true,
+        "fold_disease_module_assignments": 7237,
+        "lvr_dimensions": 128,
+        "module_dimensions": 128,
+        "walk_length": 64,
+        "num_walks": 10,
+        "p": 0.3,
+        "q": 0.7,
+        "lvr_window": 3,
+        "module_window": 5,
+        "skipgram_epochs": 10,
+        "gnn_attention_dim": 128,
+        "gnn_hidden_dim": 64,
+        "gnn_output_dim": 8,
+        "gnn_epochs": 10,
+        "learning_rate": 0.0009,
+        "negatives_per_positive": 50,
+        "positive_batch_size": 2048,
+        "workers": 10,
+        "seed": 20260826,
+        "device": "cuda"
+      },
+      "run_kind": "NEW_TRAINING_NDCG_ONLY",
+      "pair_with_original_metrics": false
+    },
+    {
+      "identity": {
+        "contract_sha256": "639456b94b8e192908f8b2af1fad4ff62c1ec35560069b84e6f2d912335e9946",
+        "model": "modulepred",
+        "fold": 2,
+        "query_signature": "f75c293ef73dacede1b709f32896c9beac6850cb5ea2eae624c123094683006c",
+        "source": {
+          "kind": "new_training_run",
+          "path": "/root/HGB-LORE-GDA/results/ndcg_newrun_modulepred/modulepred/fold_02/modulepred_embeddings.npz",
+          "sha256": "f3bc86b44efa29f53b01652bc16a06da6b89d90ae0e25b8790b6c6e06650f41f",
+          "original_run": false,
+          "pair_with_original_metrics": false
+        }
+      },
+      "status": "complete",
+      "fold": 2,
+      "evaluated_diseases": 3357,
+      "candidate_pairs": 28729658,
+      "macro": {
+        "modulepred": {
+          "NDCG@10": 0.1896866494651374
+        }
+      },
+      "original_metrics_recalculated": false,
+      "training_started": true,
+      "source": {
+        "kind": "new_training_run",
+        "path": "/root/HGB-LORE-GDA/results/ndcg_newrun_modulepred/modulepred/fold_02/modulepred_embeddings.npz",
+        "sha256": "f3bc86b44efa29f53b01652bc16a06da6b89d90ae0e25b8790b6c6e06650f41f",
+        "original_run": false,
+        "pair_with_original_metrics": false
+      },
+      "ranks_sha256": "b792711b18c8c6dbd7bbec619a946ec623616ce0f76beb3e9cb1a14fad951fb5",
+      "training_performed_this_invocation": true,
+      "training": {
+        "cache": "miss",
+        "embedding_fingerprint": "4aa3a2910a8918949a70ea774ba90c90b2d31032602055b485f1c22668ed4868",
+        "base_ppi_edges": 78533,
+        "l3_augmented_edges": 70606,
+        "complexes_used": 2620,
+        "gnn_losses": [
+          0.6832694326096457,
+          0.6830282949656514,
+          0.6827274871693835,
+          0.6825598672716551,
+          0.6823828256088301,
+          0.6821807873694755,
+          0.6819992229818587,
+          0.68177383603813,
+          0.6816484456834325,
+          0.6812338200492948
+        ],
+        "leakage_control": "both LVR and module embeddings rebuilt from outer-train disease-gene edges; official precomputed features are forbidden",
+        "nodes": 22021,
+        "walk_sentences": 220210,
+        "walk_cache_bytes": 69398943,
+        "walks_materialized_once": true,
+        "fold_disease_module_assignments": 7200,
+        "lvr_dimensions": 128,
+        "module_dimensions": 128,
+        "walk_length": 64,
+        "num_walks": 10,
+        "p": 0.3,
+        "q": 0.7,
+        "lvr_window": 3,
+        "module_window": 5,
+        "skipgram_epochs": 10,
+        "gnn_attention_dim": 128,
+        "gnn_hidden_dim": 64,
+        "gnn_output_dim": 8,
+        "gnn_epochs": 10,
+        "learning_rate": 0.0009,
+        "negatives_per_positive": 50,
+        "positive_batch_size": 2048,
+        "workers": 10,
+        "seed": 20260827,
+        "device": "cuda"
+      },
+      "run_kind": "NEW_TRAINING_NDCG_ONLY",
+      "pair_with_original_metrics": false
+    },
+    {
+      "identity": {
+        "contract_sha256": "639456b94b8e192908f8b2af1fad4ff62c1ec35560069b84e6f2d912335e9946",
+        "model": "modulepred",
+        "fold": 3,
+        "query_signature": "2c2061e4b221d12c579a3f9c3e822c8b634cd0682f85f5f087fa952fe1e9a506",
+        "source": {
+          "kind": "new_training_run",
+          "path": "/root/HGB-LORE-GDA/results/ndcg_newrun_modulepred/modulepred/fold_03/modulepred_embeddings.npz",
+          "sha256": "9d88193d42e0b2d5c6b86a1be98a61e5bc16c06b4e938c3f70713b9a6966a072",
+          "original_run": false,
+          "pair_with_original_metrics": false
+        }
+      },
+      "status": "complete",
+      "fold": 3,
+      "evaluated_diseases": 3377,
+      "candidate_pairs": 28941432,
+      "macro": {
+        "modulepred": {
+          "NDCG@10": 0.1833786661011363
+        }
+      },
+      "original_metrics_recalculated": false,
+      "training_started": true,
+      "source": {
+        "kind": "new_training_run",
+        "path": "/root/HGB-LORE-GDA/results/ndcg_newrun_modulepred/modulepred/fold_03/modulepred_embeddings.npz",
+        "sha256": "9d88193d42e0b2d5c6b86a1be98a61e5bc16c06b4e938c3f70713b9a6966a072",
+        "original_run": false,
+        "pair_with_original_metrics": false
+      },
+      "ranks_sha256": "ece6fe247271942e318bbe4e0167124cefa86daf9f2e2b9120406dd69c8ff88a",
+      "training_performed_this_invocation": true,
+      "training": {
+        "cache": "miss",
+        "embedding_fingerprint": "1b8bba8e99c4a78eb4f81fd1cf77b2030c44510c0c7afaa4f06ff5d0d17f2b96",
+        "base_ppi_edges": 78533,
+        "l3_augmented_edges": 70606,
+        "complexes_used": 2620,
+        "gnn_losses": [
+          0.6827673884295816,
+          0.6822963848143822,
+          0.6818510063536662,
+          0.6817244375656609,
+          0.681509891385408,
+          0.6813894790801516,
+          0.6812120090240664,
+          0.6809222295521641,
+          0.6806819922897434,
+          0.6800826600049544
+        ],
+        "leakage_control": "both LVR and module embeddings rebuilt from outer-train disease-gene edges; official precomputed features are forbidden",
+        "nodes": 22021,
+        "walk_sentences": 220210,
+        "walk_cache_bytes": 69509696,
+        "walks_materialized_once": true,
+        "fold_disease_module_assignments": 7217,
+        "lvr_dimensions": 128,
+        "module_dimensions": 128,
+        "walk_length": 64,
+        "num_walks": 10,
+        "p": 0.3,
+        "q": 0.7,
+        "lvr_window": 3,
+        "module_window": 5,
+        "skipgram_epochs": 10,
+        "gnn_attention_dim": 128,
+        "gnn_hidden_dim": 64,
+        "gnn_output_dim": 8,
+        "gnn_epochs": 10,
+        "learning_rate": 0.0009,
+        "negatives_per_positive": 50,
+        "positive_batch_size": 2048,
+        "workers": 10,
+        "seed": 20260828,
+        "device": "cuda"
+      },
+      "run_kind": "NEW_TRAINING_NDCG_ONLY",
+      "pair_with_original_metrics": false
+    },
+    {
+      "identity": {
+        "contract_sha256": "639456b94b8e192908f8b2af1fad4ff62c1ec35560069b84e6f2d912335e9946",
+        "model": "modulepred",
+        "fold": 4,
+        "query_signature": "5707632180babed4245fd0072e7fc603ea9a6b2305b0882d76c5a6a5dafb8bb4",
+        "source": {
+          "kind": "new_training_run",
+          "path": "/root/HGB-LORE-GDA/results/ndcg_newrun_modulepred/modulepred/fold_04/modulepred_embeddings.npz",
+          "sha256": "693e6e32ed381101e385f43f434b6a1bcaec9e7dae94d5fd0cd49308f7b1c0dd",
+          "original_run": false,
+          "pair_with_original_metrics": false
+        }
+      },
+      "status": "complete",
+      "fold": 4,
+      "evaluated_diseases": 3419,
+      "candidate_pairs": 29237604,
+      "macro": {
+        "modulepred": {
+          "NDCG@10": 0.177065523130788
+        }
+      },
+      "original_metrics_recalculated": false,
+      "training_started": true,
+      "source": {
+        "kind": "new_training_run",
+        "path": "/root/HGB-LORE-GDA/results/ndcg_newrun_modulepred/modulepred/fold_04/modulepred_embeddings.npz",
+        "sha256": "693e6e32ed381101e385f43f434b6a1bcaec9e7dae94d5fd0cd49308f7b1c0dd",
+        "original_run": false,
+        "pair_with_original_metrics": false
+      },
+      "ranks_sha256": "d9f94685df841600d8d4e8504ae949796149f75d03a60b8dce4313d71975d748",
+      "training_performed_this_invocation": true,
+      "training": {
+        "cache": "miss",
+        "embedding_fingerprint": "f485a49f6f8f480c9454f53b4ed60517094cf530bb57e6fd8400ea2f55ec9815",
+        "base_ppi_edges": 78533,
+        "l3_augmented_edges": 70606,
+        "complexes_used": 2620,
+        "gnn_losses": [
+          0.6821377732784979,
+          0.6818790235802746,
+          0.6816411560229227,
+          0.6815010956791745,
+          0.6811937181994043,
+          0.6810137444201899,
+          0.680843925001821,
+          0.6805504759901978,
+          0.6800963034827299,
+          0.6793972599253052
+        ],
+        "leakage_control": "both LVR and module embeddings rebuilt from outer-train disease-gene edges; official precomputed features are forbidden",
+        "nodes": 22021,
+        "walk_sentences": 220210,
+        "walk_cache_bytes": 69604642,
+        "walks_materialized_once": true,
+        "fold_disease_module_assignments": 7200,
+        "lvr_dimensions": 128,
+        "module_dimensions": 128,
+        "walk_length": 64,
+        "num_walks": 10,
+        "p": 0.3,
+        "q": 0.7,
+        "lvr_window": 3,
+        "module_window": 5,
+        "skipgram_epochs": 10,
+        "gnn_attention_dim": 128,
+        "gnn_hidden_dim": 64,
+        "gnn_output_dim": 8,
+        "gnn_epochs": 10,
+        "learning_rate": 0.0009,
+        "negatives_per_positive": 50,
+        "positive_batch_size": 2048,
+        "workers": 10,
+        "seed": 20260829,
+        "device": "cuda"
+      },
+      "run_kind": "NEW_TRAINING_NDCG_ONLY",
+      "pair_with_original_metrics": false
+    },
+    {
+      "identity": {
+        "contract_sha256": "639456b94b8e192908f8b2af1fad4ff62c1ec35560069b84e6f2d912335e9946",
+        "model": "modulepred",
+        "fold": 5,
+        "query_signature": "fb80664fbb145d459b929d4266fc10806596d890a97a0fdf6e2e602c40f45a19",
+        "source": {
+          "kind": "new_training_run",
+          "path": "/root/HGB-LORE-GDA/results/ndcg_newrun_modulepred/modulepred/fold_05/modulepred_embeddings.npz",
+          "sha256": "2cd9b84a4f3e1c7cea198810cb45bd7812cf99b7f6229e91b5fbde7292c507ed",
+          "original_run": false,
+          "pair_with_original_metrics": false
+        }
+      },
+      "status": "complete",
+      "fold": 5,
+      "evaluated_diseases": 3369,
+      "candidate_pairs": 28913028,
+      "macro": {
+        "modulepred": {
+          "NDCG@10": 0.18686076320402015
+        }
+      },
+      "original_metrics_recalculated": false,
+      "training_started": true,
+      "source": {
+        "kind": "new_training_run",
+        "path": "/root/HGB-LORE-GDA/results/ndcg_newrun_modulepred/modulepred/fold_05/modulepred_embeddings.npz",
+        "sha256": "2cd9b84a4f3e1c7cea198810cb45bd7812cf99b7f6229e91b5fbde7292c507ed",
+        "original_run": false,
+        "pair_with_original_metrics": false
+      },
+      "ranks_sha256": "7b9558422b4ed4ead1ddf1426c2a00d55a80bbf143177852480f4bfca4910096",
+      "training_performed_this_invocation": true,
+      "training": {
+        "cache": "miss",
+        "embedding_fingerprint": "561c5bacebe6191764bf195d7a86c3073b5e5b5f9b5ba710529af3117ee93a76",
+        "base_ppi_edges": 78533,
+        "l3_augmented_edges": 70606,
+        "complexes_used": 2620,
+        "gnn_losses": [
+          0.6813661143145486,
+          0.681033807430291,
+          0.6807565172359427,
+          0.6805483659813177,
+          0.6803424887245363,
+          0.6800511110555719,
+          0.6796773394092648,
+          0.678942740905153,
+          0.6779280750295751,
+          0.6763637799754896
+        ],
+        "leakage_control": "both LVR and module embeddings rebuilt from outer-train disease-gene edges; official precomputed features are forbidden",
+        "nodes": 22021,
+        "walk_sentences": 220210,
+        "walk_cache_bytes": 69593245,
+        "walks_materialized_once": true,
+        "fold_disease_module_assignments": 7227,
+        "lvr_dimensions": 128,
+        "module_dimensions": 128,
+        "walk_length": 64,
+        "num_walks": 10,
+        "p": 0.3,
+        "q": 0.7,
+        "lvr_window": 3,
+        "module_window": 5,
+        "skipgram_epochs": 10,
+        "gnn_attention_dim": 128,
+        "gnn_hidden_dim": 64,
+        "gnn_output_dim": 8,
+        "gnn_epochs": 10,
+        "learning_rate": 0.0009,
+        "negatives_per_positive": 50,
+        "positive_batch_size": 2048,
+        "workers": 10,
+        "seed": 20260830,
+        "device": "cuda"
+      },
+      "run_kind": "NEW_TRAINING_NDCG_ONLY",
+      "pair_with_original_metrics": false
+    },
+    {
+      "identity": {
+        "contract_sha256": "639456b94b8e192908f8b2af1fad4ff62c1ec35560069b84e6f2d912335e9946",
+        "model": "modulepred",
+        "fold": 6,
+        "query_signature": "da50f89da12bd0d24351be7a469d9ba611330d339f43a3e33705d89cfe0da842",
+        "source": {
+          "kind": "new_training_run",
+          "path": "/root/HGB-LORE-GDA/results/ndcg_newrun_modulepred/modulepred/fold_06/modulepred_embeddings.npz",
+          "sha256": "234c94c529d7bc5e3d5346745878769a7146be869c71541bb1fede7b8f0f437d",
+          "original_run": false,
+          "pair_with_original_metrics": false
+        }
+      },
+      "status": "complete",
+      "fold": 6,
+      "evaluated_diseases": 3424,
+      "candidate_pairs": 29420827,
+      "macro": {
+        "modulepred": {
+          "NDCG@10": 0.17755952718645573
+        }
+      },
+      "original_metrics_recalculated": false,
+      "training_started": true,
+      "source": {
+        "kind": "new_training_run",
+        "path": "/root/HGB-LORE-GDA/results/ndcg_newrun_modulepred/modulepred/fold_06/modulepred_embeddings.npz",
+        "sha256": "234c94c529d7bc5e3d5346745878769a7146be869c71541bb1fede7b8f0f437d",
+        "original_run": false,
+        "pair_with_original_metrics": false
+      },
+      "ranks_sha256": "fb40598e15a0c44c63b58e2301d58ceefb3809bc9966c5ad712a0ea787b0dd68",
+      "training_performed_this_invocation": true,
+      "training": {
+        "cache": "miss",
+        "embedding_fingerprint": "5cce2efcb278288b9fff5c6672241998946215b1c2e87c50f7646b8516e0c05b",
+        "base_ppi_edges": 78533,
+        "l3_augmented_edges": 70606,
+        "complexes_used": 2620,
+        "gnn_losses": [
+          0.6824196757822983,
+          0.6820434265909537,
+          0.681745954520451,
+          0.6814675016634372,
+          0.6814516720127599,
+          0.6814070845278422,
+          0.6813298698831928,
+          0.6810807800385713,
+          0.6808960737615313,
+          0.6806543886496492
+        ],
+        "leakage_control": "both LVR and module embeddings rebuilt from outer-train disease-gene edges; official precomputed features are forbidden",
+        "nodes": 22021,
+        "walk_sentences": 220210,
+        "walk_cache_bytes": 69637791,
+        "walks_materialized_once": true,
+        "fold_disease_module_assignments": 7216,
+        "lvr_dimensions": 128,
+        "module_dimensions": 128,
+        "walk_length": 64,
+        "num_walks": 10,
+        "p": 0.3,
+        "q": 0.7,
+        "lvr_window": 3,
+        "module_window": 5,
+        "skipgram_epochs": 10,
+        "gnn_attention_dim": 128,
+        "gnn_hidden_dim": 64,
+        "gnn_output_dim": 8,
+        "gnn_epochs": 10,
+        "learning_rate": 0.0009,
+        "negatives_per_positive": 50,
+        "positive_batch_size": 2048,
+        "workers": 10,
+        "seed": 20260831,
+        "device": "cuda"
+      },
+      "run_kind": "NEW_TRAINING_NDCG_ONLY",
+      "pair_with_original_metrics": false
+    },
+    {
+      "identity": {
+        "contract_sha256": "639456b94b8e192908f8b2af1fad4ff62c1ec35560069b84e6f2d912335e9946",
+        "model": "modulepred",
+        "fold": 7,
+        "query_signature": "39ba6f96d54cb30b68c9d19366cc46cb9d53b1cae47397afe90d4563d002b958",
+        "source": {
+          "kind": "new_training_run",
+          "path": "/root/HGB-LORE-GDA/results/ndcg_newrun_modulepred/modulepred/fold_07/modulepred_embeddings.npz",
+          "sha256": "5ae687d503097ea19b2e958bb8c4b5b9a2e11e15931ddf417ce3265966d38565",
+          "original_run": false,
+          "pair_with_original_metrics": false
+        }
+      },
+      "status": "complete",
+      "fold": 7,
+      "evaluated_diseases": 3382,
+      "candidate_pairs": 28933720,
+      "macro": {
+        "modulepred": {
+          "NDCG@10": 0.18427045428331137
+        }
+      },
+      "original_metrics_recalculated": false,
+      "training_started": true,
+      "source": {
+        "kind": "new_training_run",
+        "path": "/root/HGB-LORE-GDA/results/ndcg_newrun_modulepred/modulepred/fold_07/modulepred_embeddings.npz",
+        "sha256": "5ae687d503097ea19b2e958bb8c4b5b9a2e11e15931ddf417ce3265966d38565",
+        "original_run": false,
+        "pair_with_original_metrics": false
+      },
+      "ranks_sha256": "861e791ed6bb74c4281c34d755b294107b4294497dd6dc49e85d2e655174daa2",
+      "training_performed_this_invocation": true,
+      "training": {
+        "cache": "miss",
+        "embedding_fingerprint": "845dbe219a404971dcf7e9fc94b4d2a29059155d4002cd2f0508ec544613d623",
+        "base_ppi_edges": 78533,
+        "l3_augmented_edges": 70606,
+        "complexes_used": 2620,
+        "gnn_losses": [
+          0.6827414585612985,
+          0.6821816223721379,
+          0.6816470086960316,
+          0.6813679183359089,
+          0.6811157398419572,
+          0.6808735830039984,
+          0.6806503090782887,
+          0.6802062317725199,
+          0.6795589873385702,
+          0.6785422137210914
+        ],
+        "leakage_control": "both LVR and module embeddings rebuilt from outer-train disease-gene edges; official precomputed features are forbidden",
+        "nodes": 22021,
+        "walk_sentences": 220210,
+        "walk_cache_bytes": 69646578,
+        "walks_materialized_once": true,
+        "fold_disease_module_assignments": 7256,
+        "lvr_dimensions": 128,
+        "module_dimensions": 128,
+        "walk_length": 64,
+        "num_walks": 10,
+        "p": 0.3,
+        "q": 0.7,
+        "lvr_window": 3,
+        "module_window": 5,
+        "skipgram_epochs": 10,
+        "gnn_attention_dim": 128,
+        "gnn_hidden_dim": 64,
+        "gnn_output_dim": 8,
+        "gnn_epochs": 10,
+        "learning_rate": 0.0009,
+        "negatives_per_positive": 50,
+        "positive_batch_size": 2048,
+        "workers": 10,
+        "seed": 20260832,
+        "device": "cuda"
+      },
+      "run_kind": "NEW_TRAINING_NDCG_ONLY",
+      "pair_with_original_metrics": false
+    },
+    {
+      "identity": {
+        "contract_sha256": "639456b94b8e192908f8b2af1fad4ff62c1ec35560069b84e6f2d912335e9946",
+        "model": "modulepred",
+        "fold": 8,
+        "query_signature": "26418c6997f9006a870bd2c101f514312007886f7b391b4501eaec4026b5f8b0",
+        "source": {
+          "kind": "new_training_run",
+          "path": "/root/HGB-LORE-GDA/results/ndcg_newrun_modulepred/modulepred/fold_08/modulepred_embeddings.npz",
+          "sha256": "2f2f79c50664fc559e96c6e63e5f110b81c81e1c7d1976aaf77ea18b44e7bc78",
+          "original_run": false,
+          "pair_with_original_metrics": false
+        }
+      },
+      "status": "complete",
+      "fold": 8,
+      "evaluated_diseases": 3409,
+      "candidate_pairs": 29107686,
+      "macro": {
+        "modulepred": {
+          "NDCG@10": 0.18131089163317146
+        }
+      },
+      "original_metrics_recalculated": false,
+      "training_started": true,
+      "source": {
+        "kind": "new_training_run",
+        "path": "/root/HGB-LORE-GDA/results/ndcg_newrun_modulepred/modulepred/fold_08/modulepred_embeddings.npz",
+        "sha256": "2f2f79c50664fc559e96c6e63e5f110b81c81e1c7d1976aaf77ea18b44e7bc78",
+        "original_run": false,
+        "pair_with_original_metrics": false
+      },
+      "ranks_sha256": "14ff3b53ceced4ced4b7197c042a5d1535beaeccd32d5ad5deb02b0e111884da",
+      "training_performed_this_invocation": true,
+      "training": {
+        "cache": "miss",
+        "embedding_fingerprint": "73a9479e5c8f6adea1fa9c41e832277b5c5e4e601aa34074c7873ee70928c45d",
+        "base_ppi_edges": 78533,
+        "l3_augmented_edges": 70606,
+        "complexes_used": 2620,
+        "gnn_losses": [
+          0.681314085407063,
+          0.6809443234577217,
+          0.6807297717694888,
+          0.6804583691257093,
+          0.6802267362461959,
+          0.6800732241864093,
+          0.679720954489697,
+          0.6793454092333685,
+          0.6788104755112313,
+          0.677926494479311
+        ],
+        "leakage_control": "both LVR and module embeddings rebuilt from outer-train disease-gene edges; official precomputed features are forbidden",
+        "nodes": 22021,
+        "walk_sentences": 220210,
+        "walk_cache_bytes": 69490300,
+        "walks_materialized_once": true,
+        "fold_disease_module_assignments": 7195,
+        "lvr_dimensions": 128,
+        "module_dimensions": 128,
+        "walk_length": 64,
+        "num_walks": 10,
+        "p": 0.3,
+        "q": 0.7,
+        "lvr_window": 3,
+        "module_window": 5,
+        "skipgram_epochs": 10,
+        "gnn_attention_dim": 128,
+        "gnn_hidden_dim": 64,
+        "gnn_output_dim": 8,
+        "gnn_epochs": 10,
+        "learning_rate": 0.0009,
+        "negatives_per_positive": 50,
+        "positive_batch_size": 2048,
+        "workers": 10,
+        "seed": 20260833,
+        "device": "cuda"
+      },
+      "run_kind": "NEW_TRAINING_NDCG_ONLY",
+      "pair_with_original_metrics": false
+    },
+    {
+      "identity": {
+        "contract_sha256": "639456b94b8e192908f8b2af1fad4ff62c1ec35560069b84e6f2d912335e9946",
+        "model": "modulepred",
+        "fold": 9,
+        "query_signature": "509d46c8262b6942f21d86678191e630c2abd31fe8fe7362ecece7a6164e0fbd",
+        "source": {
+          "kind": "new_training_run",
+          "path": "/root/HGB-LORE-GDA/results/ndcg_newrun_modulepred/modulepred/fold_09/modulepred_embeddings.npz",
+          "sha256": "91470cc4455acb9fa0440a5025599aa49539b833625f0fd4d6be0b353d824098",
+          "original_run": false,
+          "pair_with_original_metrics": false
+        }
+      },
+      "status": "complete",
+      "fold": 9,
+      "evaluated_diseases": 3416,
+      "candidate_pairs": 29300250,
+      "macro": {
+        "modulepred": {
+          "NDCG@10": 0.18111460788523215
+        }
+      },
+      "original_metrics_recalculated": false,
+      "training_started": true,
+      "source": {
+        "kind": "new_training_run",
+        "path": "/root/HGB-LORE-GDA/results/ndcg_newrun_modulepred/modulepred/fold_09/modulepred_embeddings.npz",
+        "sha256": "91470cc4455acb9fa0440a5025599aa49539b833625f0fd4d6be0b353d824098",
+        "original_run": false,
+        "pair_with_original_metrics": false
+      },
+      "ranks_sha256": "a5bf48fe9a82963792199101d886ece10b75c04d2e823442ce6692d715d6936a",
+      "training_performed_this_invocation": true,
+      "training": {
+        "cache": "miss",
+        "embedding_fingerprint": "a63237efbc29d7900292d37093651cd905d431bb1084a9999e89250fc82b6090",
+        "base_ppi_edges": 78533,
+        "l3_augmented_edges": 70606,
+        "complexes_used": 2620,
+        "gnn_losses": [
+          0.682582078523509,
+          0.6823001072236224,
+          0.6819700921672681,
+          0.6816821696034578,
+          0.6815038606587496,
+          0.6812857854115001,
+          0.6810664509489254,
+          0.6806945959014172,
+          0.6800694771654089,
+          0.6791387909740814
+        ],
+        "leakage_control": "both LVR and module embeddings rebuilt from outer-train disease-gene edges; official precomputed features are forbidden",
+        "nodes": 22021,
+        "walk_sentences": 220210,
+        "walk_cache_bytes": 69629535,
+        "walks_materialized_once": true,
+        "fold_disease_module_assignments": 7224,
+        "lvr_dimensions": 128,
+        "module_dimensions": 128,
+        "walk_length": 64,
+        "num_walks": 10,
+        "p": 0.3,
+        "q": 0.7,
+        "lvr_window": 3,
+        "module_window": 5,
+        "skipgram_epochs": 10,
+        "gnn_attention_dim": 128,
+        "gnn_hidden_dim": 64,
+        "gnn_output_dim": 8,
+        "gnn_epochs": 10,
+        "learning_rate": 0.0009,
+        "negatives_per_positive": 50,
+        "positive_batch_size": 2048,
+        "workers": 10,
+        "seed": 20260834,
+        "device": "cuda"
+      },
+      "run_kind": "NEW_TRAINING_NDCG_ONLY",
+      "pair_with_original_metrics": false
+    },
+    {
+      "identity": {
+        "contract_sha256": "639456b94b8e192908f8b2af1fad4ff62c1ec35560069b84e6f2d912335e9946",
+        "model": "modulepred",
+        "fold": 10,
+        "query_signature": "92bc89653fa9d28fe8c62d6b5fe8ee4e8f62a0868a866069c4e94f9422d8ce75",
+        "source": {
+          "kind": "new_training_run",
+          "path": "/root/HGB-LORE-GDA/results/ndcg_newrun_modulepred/modulepred/fold_10/modulepred_embeddings.npz",
+          "sha256": "812a1f6bce1cf43fc715885a7a1efcb951f54c0b30abbfa7419e15724a7c9c6f",
+          "original_run": false,
+          "pair_with_original_metrics": false
+        }
+      },
+      "status": "complete",
+      "fold": 10,
+      "evaluated_diseases": 3361,
+      "candidate_pairs": 28763802,
+      "macro": {
+        "modulepred": {
+          "NDCG@10": 0.18306512293521926
+        }
+      },
+      "original_metrics_recalculated": false,
+      "training_started": true,
+      "source": {
+        "kind": "new_training_run",
+        "path": "/root/HGB-LORE-GDA/results/ndcg_newrun_modulepred/modulepred/fold_10/modulepred_embeddings.npz",
+        "sha256": "812a1f6bce1cf43fc715885a7a1efcb951f54c0b30abbfa7419e15724a7c9c6f",
+        "original_run": false,
+        "pair_with_original_metrics": false
+      },
+      "ranks_sha256": "0435d185ac08cfdd19e594f290731df68f83d64ea206ccc8da03faeb96c590bc",
+      "training_performed_this_invocation": true,
+      "training": {
+        "cache": "miss",
+        "embedding_fingerprint": "24a927ee162109f5786472732e5a579ce860398c6c058393090cc82c51895aea",
+        "base_ppi_edges": 78533,
+        "l3_augmented_edges": 70606,
+        "complexes_used": 2620,
+        "gnn_losses": [
+          0.6824178094681156,
+          0.6820670145026415,
+          0.681929891657713,
+          0.6816994065956443,
+          0.6816503462280902,
+          0.6814814783091956,
+          0.6812835507825503,
+          0.6810087629819237,
+          0.680604777795956,
+          0.6800450373130081
+        ],
+        "leakage_control": "both LVR and module embeddings rebuilt from outer-train disease-gene edges; official precomputed features are forbidden",
+        "nodes": 22021,
+        "walk_sentences": 220210,
+        "walk_cache_bytes": 69576666,
+        "walks_materialized_once": true,
+        "fold_disease_module_assignments": 7225,
+        "lvr_dimensions": 128,
+        "module_dimensions": 128,
+        "walk_length": 64,
+        "num_walks": 10,
+        "p": 0.3,
+        "q": 0.7,
+        "lvr_window": 3,
+        "module_window": 5,
+        "skipgram_epochs": 10,
+        "gnn_attention_dim": 128,
+        "gnn_hidden_dim": 64,
+        "gnn_output_dim": 8,
+        "gnn_epochs": 10,
+        "learning_rate": 0.0009,
+        "negatives_per_positive": 50,
+        "positive_batch_size": 2048,
+        "workers": 10,
+        "seed": 20260835,
+        "device": "cuda"
+      },
+      "run_kind": "NEW_TRAINING_NDCG_ONLY",
+      "pair_with_original_metrics": false
+    }
+  ],
+  "aggregation": "equal disease weights within fold, then equal fold weights",
+  "final_metrics": [
+    "NDCG@10"
+  ],
+  "original_metrics_recalculated": false,
+  "pair_with_original_metrics": false
+}

@@ -1,0 +1,331 @@
+{
+  "model": "optimized_gae",
+  "protocol": "hergepred_official_cv10",
+  "contract_sha256": "74efea1ff0f1c547c3a360933d10b624ef8dd8fdf8bbfc4d2d951f5cb0ff6f58",
+  "status": "complete",
+  "publication_ready": true,
+  "folds_completed": 10,
+  "completed_fold_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "summary": {
+    "AP": {
+      "mean": 0.26332483847707805,
+      "std": 0.028852966261128925,
+      "fold_values": [
+        0.2666158899647839,
+        0.2799669693281157,
+        0.28680454778166614,
+        0.30348278477832413,
+        0.24283023253889496,
+        0.2795699922901035,
+        0.26477313360067567,
+        0.19983990118722433,
+        0.2640351165761408,
+        0.24532981672485127
+      ]
+    },
+    "NDCG@10": {
+      "mean": 0.3035647314949911,
+      "std": 0.03110979821045914,
+      "fold_values": [
+        0.3090067341677312,
+        0.3207416285475895,
+        0.3284828632977708,
+        0.346040203779486,
+        0.2813845229656109,
+        0.3215734462763167,
+        0.3062820514940251,
+        0.23460138558863622,
+        0.3034896776743986,
+        0.2840448011583456
+      ]
+    },
+    "MRR": {
+      "mean": 0.36312878091242784,
+      "std": 0.03605775175757943,
+      "fold_values": [
+        0.3722097737947863,
+        0.37826593005152725,
+        0.39673673729148123,
+        0.40931621645676997,
+        0.3387897895137202,
+        0.38229055356008895,
+        0.36798585014776486,
+        0.280991190678499,
+        0.36143439883873013,
+        0.3432673687909105
+      ]
+    },
+    "P@1": {
+      "mean": 0.27139770315207434,
+      "std": 0.03807654602405211,
+      "fold_values": [
+        0.2853309481216458,
+        0.28358653559725944,
+        0.30530056262955285,
+        0.3234863995320269,
+        0.24013060255268626,
+        0.28942757009345793,
+        0.2814902424600828,
+        0.18803168084482252,
+        0.26756440281030447,
+        0.2496280868789051
+      ]
+    },
+    "R@10": {
+      "mean": 0.3692407066328269,
+      "std": 0.028714896057536077,
+      "fold_values": [
+        0.37254154793352817,
+        0.3880380899791024,
+        0.38954041128206474,
+        0.40906068628269404,
+        0.34726970384407385,
+        0.38668744557148216,
+        0.37263100808220806,
+        0.30650680373255823,
+        0.3689101437307286,
+        0.35122122588982835
+      ]
+    },
+    "HR@10": {
+      "mean": 0.547770532222892,
+      "std": 0.031924827760122995,
+      "fold_values": [
+        0.556350626118068,
+        0.5659815311289842,
+        0.5741782647320106,
+        0.5826264989763089,
+        0.5313149302463639,
+        0.570677570093458,
+        0.5479006505026611,
+        0.4728659430918158,
+        0.5491803278688525,
+        0.5266289794703957
+      ]
+    }
+  },
+  "fold_reports": [
+    {
+      "status": "complete",
+      "fold": 1,
+      "fold_source": "hergepred_official_cv10",
+      "contract_sha256": "74efea1ff0f1c547c3a360933d10b624ef8dd8fdf8bbfc4d2d951f5cb0ff6f58",
+      "train_sha256": "b0584212c6acd0cddd888f128d4295e4bc4e003d669f08d797fee4dc4625269a",
+      "test_sha256": "f3e8228a812983dde9d271ecb85c4853a2c542b27caf5d4007a9f34cea3d520f",
+      "evaluated_diseases": 3354,
+      "candidate_pairs": 28750818,
+      "macro": {
+        "AP": 0.2666158899647839,
+        "NDCG@10": 0.3090067341677312,
+        "MRR": 0.3722097737947863,
+        "P@1": 0.2853309481216458,
+        "R@10": 0.37254154793352817,
+        "HR@10": 0.556350626118068
+      },
+      "ranks_sha256": "809f27c96c86ca26cec0efe17df9925bfcc3e88994685b6252ba559ca7d783ce",
+      "method_variant": "Optimized-GAE author-source GDA adaptation with native GraphConv",
+      "current_invocation_seconds": 2892.6095891000004
+    },
+    {
+      "status": "complete",
+      "fold": 2,
+      "fold_source": "hergepred_official_cv10",
+      "contract_sha256": "74efea1ff0f1c547c3a360933d10b624ef8dd8fdf8bbfc4d2d951f5cb0ff6f58",
+      "train_sha256": "40efc99cb6db3b622846d552e601ee07157b47928da78fac1f4785e21e21ee86",
+      "test_sha256": "c3e6048b5582182405e94db2f771ad5b29e068eaac0c74cfafee0b633d70f49e",
+      "evaluated_diseases": 3357,
+      "candidate_pairs": 28729658,
+      "macro": {
+        "AP": 0.2799669693281157,
+        "NDCG@10": 0.3207416285475895,
+        "MRR": 0.37826593005152725,
+        "P@1": 0.28358653559725944,
+        "R@10": 0.3880380899791024,
+        "HR@10": 0.5659815311289842
+      },
+      "ranks_sha256": "55569625796bab459b9ff033c2739e7663384166c76fa0f33f8575134019afa2",
+      "method_variant": "Optimized-GAE author-source GDA adaptation with native GraphConv",
+      "current_invocation_seconds": 3385.283955699997
+    },
+    {
+      "status": "complete",
+      "fold": 3,
+      "fold_source": "hergepred_official_cv10",
+      "contract_sha256": "74efea1ff0f1c547c3a360933d10b624ef8dd8fdf8bbfc4d2d951f5cb0ff6f58",
+      "train_sha256": "f69422bcad7bf78613847052300e5b5a97f4962e95c1564382aa80f5ba718f1f",
+      "test_sha256": "c43d2df9845c4c514956d769023ea0f338812fad4d10b5a20e6af9843f455e2d",
+      "evaluated_diseases": 3377,
+      "candidate_pairs": 28941432,
+      "macro": {
+        "AP": 0.28680454778166614,
+        "NDCG@10": 0.3284828632977708,
+        "MRR": 0.39673673729148123,
+        "P@1": 0.30530056262955285,
+        "R@10": 0.38954041128206474,
+        "HR@10": 0.5741782647320106
+      },
+      "ranks_sha256": "8a2da6a44c02222be40dd1aca132f8dd4aee416b90d055954b291385b6e1662a",
+      "method_variant": "Optimized-GAE author-source GDA adaptation with native GraphConv",
+      "current_invocation_seconds": 4738.645248899993
+    },
+    {
+      "status": "complete",
+      "fold": 4,
+      "fold_source": "hergepred_official_cv10",
+      "contract_sha256": "74efea1ff0f1c547c3a360933d10b624ef8dd8fdf8bbfc4d2d951f5cb0ff6f58",
+      "train_sha256": "5508db3e80a9409849b1dffcfbc278de7f8e12dd8aac758f2a0921d7b4e3630d",
+      "test_sha256": "9afa14afbbb1c302313929bb24683f196b722da500b0653a8d67a05f4a694e50",
+      "evaluated_diseases": 3419,
+      "candidate_pairs": 29237604,
+      "macro": {
+        "AP": 0.30348278477832413,
+        "NDCG@10": 0.346040203779486,
+        "MRR": 0.40931621645676997,
+        "P@1": 0.3234863995320269,
+        "R@10": 0.40906068628269404,
+        "HR@10": 0.5826264989763089
+      },
+      "ranks_sha256": "aab37447736cdc60db8ae6b6c4d2d4dc23f7a38ff242d121ac8430ab2ce4bed5",
+      "method_variant": "Optimized-GAE author-source GDA adaptation with native GraphConv",
+      "current_invocation_seconds": 5376.330918300009
+    },
+    {
+      "status": "complete",
+      "fold": 5,
+      "fold_source": "hergepred_official_cv10",
+      "contract_sha256": "74efea1ff0f1c547c3a360933d10b624ef8dd8fdf8bbfc4d2d951f5cb0ff6f58",
+      "train_sha256": "7d395fd8ebb3c8004230c434d3c6b3e4e1ddf3e9d2a628c4dd54111a96c4c60c",
+      "test_sha256": "3fca812ae5c59fe53777cabf4b9b6e3d8963a1df946f6dd03b61ca78dc4915a1",
+      "evaluated_diseases": 3369,
+      "candidate_pairs": 28913028,
+      "macro": {
+        "AP": 0.24283023253889496,
+        "NDCG@10": 0.2813845229656109,
+        "MRR": 0.3387897895137202,
+        "P@1": 0.24013060255268626,
+        "R@10": 0.34726970384407385,
+        "HR@10": 0.5313149302463639
+      },
+      "ranks_sha256": "d4446da4b2532a1edc06c6a94955a6938e6aa1d9229cdba37afb2d793a8fd61e",
+      "method_variant": "Optimized-GAE author-source GDA adaptation with native GraphConv",
+      "current_invocation_seconds": 2634.343637500002
+    },
+    {
+      "status": "complete",
+      "fold": 6,
+      "fold_source": "hergepred_official_cv10",
+      "contract_sha256": "74efea1ff0f1c547c3a360933d10b624ef8dd8fdf8bbfc4d2d951f5cb0ff6f58",
+      "train_sha256": "6df165b6d937f1b0270db491d340c84d0e475ace3fa9ada738b1cae557771409",
+      "test_sha256": "06d672e254b776e01d5b568671ad2be36640a198b237af0dc566da6aec0dc22e",
+      "evaluated_diseases": 3424,
+      "candidate_pairs": 29420827,
+      "macro": {
+        "AP": 0.2795699922901035,
+        "NDCG@10": 0.3215734462763167,
+        "MRR": 0.38229055356008895,
+        "P@1": 0.28942757009345793,
+        "R@10": 0.38668744557148216,
+        "HR@10": 0.570677570093458
+      },
+      "ranks_sha256": "5b41e5f2d03c9f2227def18ecd29b298d0b63d937adbed0505368a05bdcfa3e0",
+      "method_variant": "Optimized-GAE author-source GDA adaptation with native GraphConv",
+      "current_invocation_seconds": 4200.218519000002
+    },
+    {
+      "status": "complete",
+      "fold": 7,
+      "fold_source": "hergepred_official_cv10",
+      "contract_sha256": "74efea1ff0f1c547c3a360933d10b624ef8dd8fdf8bbfc4d2d951f5cb0ff6f58",
+      "train_sha256": "f504c98deea63bde9acc1d4cd6ea540cb75c21aeb622c8b17e47dd5aa64721e6",
+      "test_sha256": "ed31e6ec1d72c1617299151fec97c132b1cb83e1983a00b6426c76d292d7bf3c",
+      "evaluated_diseases": 3382,
+      "candidate_pairs": 28933720,
+      "macro": {
+        "AP": 0.26477313360067567,
+        "NDCG@10": 0.3062820514940251,
+        "MRR": 0.36798585014776486,
+        "P@1": 0.2814902424600828,
+        "R@10": 0.37263100808220806,
+        "HR@10": 0.5479006505026611
+      },
+      "ranks_sha256": "f0ce799238f04b0a6db4bc467d772881fc11b013733ecca3188e2c5774b501fc",
+      "method_variant": "Optimized-GAE author-source GDA adaptation with native GraphConv",
+      "current_invocation_seconds": 2972.7554594000103
+    },
+    {
+      "status": "complete",
+      "fold": 8,
+      "fold_source": "hergepred_official_cv10",
+      "contract_sha256": "74efea1ff0f1c547c3a360933d10b624ef8dd8fdf8bbfc4d2d951f5cb0ff6f58",
+      "train_sha256": "6f66ea12065829f713df6a20c2499f865926ff7797ec64e7f6737cbf39377b71",
+      "test_sha256": "a9aea0c3f8d9199b55fe329e8450851c5d8b222659bb145e2661954d3952b687",
+      "evaluated_diseases": 3409,
+      "candidate_pairs": 29107686,
+      "macro": {
+        "AP": 0.19983990118722433,
+        "NDCG@10": 0.23460138558863622,
+        "MRR": 0.280991190678499,
+        "P@1": 0.18803168084482252,
+        "R@10": 0.30650680373255823,
+        "HR@10": 0.4728659430918158
+      },
+      "ranks_sha256": "477c2c582e7dbe3fda48b858beb04da3652c17661118de23e0a931d6ffdab468",
+      "method_variant": "Optimized-GAE author-source GDA adaptation with native GraphConv",
+      "current_invocation_seconds": 1842.5461114999925
+    },
+    {
+      "status": "complete",
+      "fold": 9,
+      "fold_source": "hergepred_official_cv10",
+      "contract_sha256": "74efea1ff0f1c547c3a360933d10b624ef8dd8fdf8bbfc4d2d951f5cb0ff6f58",
+      "train_sha256": "56058accc41f0ce7e14655c31d9f71076c6a336c4f48b9b69eaf8505f9086525",
+      "test_sha256": "06de5b66b89ab6e4dd46c4750c3d4c72d0512c8f5c357561a6fd1c69769a894f",
+      "evaluated_diseases": 3416,
+      "candidate_pairs": 29300250,
+      "macro": {
+        "AP": 0.2640351165761408,
+        "NDCG@10": 0.3034896776743986,
+        "MRR": 0.36143439883873013,
+        "P@1": 0.26756440281030447,
+        "R@10": 0.3689101437307286,
+        "HR@10": 0.5491803278688525
+      },
+      "ranks_sha256": "f9d5c2b96794b5de9465b07c7e4355b10f5f73381d3e804e14548bfc62883c95",
+      "method_variant": "Optimized-GAE author-source GDA adaptation with native GraphConv",
+      "current_invocation_seconds": 3520.20526409999
+    },
+    {
+      "status": "complete",
+      "fold": 10,
+      "fold_source": "hergepred_official_cv10",
+      "contract_sha256": "74efea1ff0f1c547c3a360933d10b624ef8dd8fdf8bbfc4d2d951f5cb0ff6f58",
+      "train_sha256": "29235a9a46fb40f6329479ec77d9f6943da162fc81c4e37e7a14a460ff45f259",
+      "test_sha256": "3bb2ac9a5afe1a141cb9a08ea03c82a0df39c803242a95ff09b82af246330f7e",
+      "evaluated_diseases": 3361,
+      "candidate_pairs": 28763802,
+      "macro": {
+        "AP": 0.24532981672485127,
+        "NDCG@10": 0.2840448011583456,
+        "MRR": 0.3432673687909105,
+        "P@1": 0.2496280868789051,
+        "R@10": 0.35122122588982835,
+        "HR@10": 0.5266289794703957
+      },
+      "ranks_sha256": "6da25abc496dda23c7a961825c432c9be13e2cd7eb14acfd652a77ec03cd413a",
+      "method_variant": "Optimized-GAE author-source GDA adaptation with native GraphConv",
+      "current_invocation_seconds": 2907.331314400013
+    }
+  ],
+  "aggregation": "disease macro within fold; equal weights across all ten folds; sample SD ddof=1"
+}

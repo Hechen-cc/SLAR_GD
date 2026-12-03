@@ -1,0 +1,50 @@
+{
+  "method": "HerGePred",
+  "completed_folds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "metrics": {
+    "AP": {
+      "mean": 0.24796833041165334,
+      "std": 0.0054330110687108284
+    },
+    "NDCG@10": {
+      "mean": 0.29595623123610204,
+      "std": 0.005251842694330541
+    },
+    "MRR": {
+      "mean": 0.3682793228115755,
+      "std": 0.0058596016175947565
+    },
+    "P@1": {
+      "mean": 0.3003354294546449,
+      "std": 0.0073651184892019935
+    },
+    "R@10": {
+      "mean": 0.3442868751245582,
+      "std": 0.0060432680176830495
+    },
+    "HR@10": {
+      "mean": 0.5024852493603411,
+      "std": 0.005132451158002291
+    }
+  },
+  "metric_sources": {
+    "AP": "results/baselines/legacy/hergepred.json",
+    "NDCG@10": "results/ndcg_baselines_reassessment/hergepred/summary.json",
+    "MRR": "results/baselines/legacy/hergepred.json",
+    "P@1": "results/baselines/legacy/hergepred.json",
+    "R@10": "results/baselines/legacy/hergepred.json",
+    "HR@10": "results/baselines/legacy/hergepred.json"
+  },
+  "evaluation_provenance": "NEW_EVALUATION_DO_NOT_MERGE_WITH_OLD_AP; keep AP and independent NDCG evaluation provenance separate."
+}

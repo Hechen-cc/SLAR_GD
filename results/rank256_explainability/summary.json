@@ -1,0 +1,133 @@
+{
+  "contract_sha256": "71d4e24f01fde926391b7cd1c3d2becfe77074bf5baeb4dd397685d5ebcd00b8",
+  "smoke": false,
+  "global_folds_completed": 10,
+  "official_tenfold_complete": true,
+  "cases_complete": true,
+  "global_group_importance": [
+    {
+      "population": "uniform",
+      "group": "directional_propagation",
+      "label": "Directional propagation",
+      "folds": 10,
+      "mean_abs_shap": 0.5406228881358898,
+      "mean_signed_shap": -0.03972470103315507,
+      "sampled_rows": 64000,
+      "disease_fold_records": 1000
+    },
+    {
+      "population": "uniform",
+      "group": "matrix_completion",
+      "label": "Matrix completion",
+      "folds": 10,
+      "mean_abs_shap": 1.33946043581786,
+      "mean_signed_shap": -1.3334984354840818,
+      "sampled_rows": 64000,
+      "disease_fold_records": 1000
+    },
+    {
+      "population": "uniform",
+      "group": "weighted_path",
+      "label": "Weighted paths",
+      "folds": 10,
+      "mean_abs_shap": 2.3503302486455793,
+      "mean_signed_shap": -2.186729926895986,
+      "sampled_rows": 64000,
+      "disease_fold_records": 1000
+    },
+    {
+      "population": "uniform",
+      "group": "literature",
+      "label": "Literature representation",
+      "folds": 10,
+      "mean_abs_shap": 0.30759999017449624,
+      "mean_signed_shap": -0.22243092831999833,
+      "sampled_rows": 64000,
+      "disease_fold_records": 1000
+    },
+    {
+      "population": "uniform",
+      "group": "source_statistics",
+      "label": "Source statistics",
+      "folds": 10,
+      "mean_abs_shap": 0.04983680184253119,
+      "mean_signed_shap": -0.04287786110190612,
+      "sampled_rows": 64000,
+      "disease_fold_records": 1000
+    },
+    {
+      "population": "uniform",
+      "group": "wording_composition",
+      "label": "Wording composition",
+      "folds": 10,
+      "mean_abs_shap": 0.03012544745981559,
+      "mean_signed_shap": -0.026095626500659025,
+      "sampled_rows": 64000,
+      "disease_fold_records": 1000
+    },
+    {
+      "population": "statement_covered",
+      "group": "directional_propagation",
+      "label": "Directional propagation",
+      "folds": 10,
+      "mean_abs_shap": 0.5918576176070312,
+      "mean_signed_shap": 0.3461125874471404,
+      "sampled_rows": 4228,
+      "disease_fold_records": 279
+    },
+    {
+      "population": "statement_covered",
+      "group": "matrix_completion",
+      "label": "Matrix completion",
+      "folds": 10,
+      "mean_abs_shap": 1.1917955108297429,
+      "mean_signed_shap": -1.1214071550608518,
+      "sampled_rows": 4228,
+      "disease_fold_records": 279
+    },
+    {
+      "population": "statement_covered",
+      "group": "weighted_path",
+      "label": "Weighted paths",
+      "folds": 10,
+      "mean_abs_shap": 1.5251678701909976,
+      "mean_signed_shap": -1.0141634982500451,
+      "sampled_rows": 4228,
+      "disease_fold_records": 279
+    },
+    {
+      "population": "statement_covered",
+      "group": "literature",
+      "label": "Literature representation",
+      "folds": 10,
+      "mean_abs_shap": 1.0526736974491624,
+      "mean_signed_shap": 0.9849466834528892,
+      "sampled_rows": 4228,
+      "disease_fold_records": 279
+    },
+    {
+      "population": "statement_covered",
+      "group": "source_statistics",
+      "label": "Source statistics",
+      "folds": 10,
+      "mean_abs_shap": 0.14533207541901377,
+      "mean_signed_shap": 0.05585946782891614,
+      "sampled_rows": 4228,
+      "disease_fold_records": 279
+    },
+    {
+      "population": "statement_covered",
+      "group": "wording_composition",
+      "label": "Wording composition",
+      "folds": 10,
+      "mean_abs_shap": 0.2049631914095321,
+      "mean_signed_shap": 0.021128984889167778,
+      "sampled_rows": 4228,
+      "disease_fold_records": 279
+    }
+  ],
+  "attribution_space": "raw binary log-odds",
+  "classifier_training": false,
+  "performance_metrics_recomputed": false,
+  "groups_are_summed_column_attributions": true
+}

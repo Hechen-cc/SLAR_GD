@@ -1,0 +1,50 @@
+{
+  "method": "Optimized-GAE",
+  "completed_folds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "metrics": {
+    "AP": {
+      "mean": 0.26332483847707805,
+      "std": 0.028852966261128925
+    },
+    "NDCG@10": {
+      "mean": 0.3035647314949911,
+      "std": 0.03110979821045914
+    },
+    "MRR": {
+      "mean": 0.36312878091242784,
+      "std": 0.03605775175757943
+    },
+    "P@1": {
+      "mean": 0.27139770315207434,
+      "std": 0.03807654602405211
+    },
+    "R@10": {
+      "mean": 0.3692407066328269,
+      "std": 0.028714896057536077
+    },
+    "HR@10": {
+      "mean": 0.547770532222892,
+      "std": 0.031924827760122995
+    }
+  },
+  "metric_sources": {
+    "AP": "results/recent_baselines/optimized_gae_v1/74efea1ff0f1c547c3a3/summary.json",
+    "NDCG@10": "results/recent_baselines/optimized_gae_v1/74efea1ff0f1c547c3a3/summary.json",
+    "MRR": "results/recent_baselines/optimized_gae_v1/74efea1ff0f1c547c3a3/summary.json",
+    "P@1": "results/recent_baselines/optimized_gae_v1/74efea1ff0f1c547c3a3/summary.json",
+    "R@10": "results/recent_baselines/optimized_gae_v1/74efea1ff0f1c547c3a3/summary.json",
+    "HR@10": "results/recent_baselines/optimized_gae_v1/74efea1ff0f1c547c3a3/summary.json"
+  },
+  "evaluation_provenance": "Six metrics from the same archived formal CV10 experiment."
+}

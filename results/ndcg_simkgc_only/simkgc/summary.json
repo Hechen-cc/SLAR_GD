@@ -1,0 +1,401 @@
+{
+  "version": "ndcg-supplement-v1",
+  "contract_sha256": "9a3021c8e221a026d4660e00257788f5383c0d846cc983287c37bf1b80e90184",
+  "run_kind": "FROZEN_SIMKGC_NDCG_ONLY",
+  "status": "complete",
+  "publication_ready": true,
+  "folds_completed": 10,
+  "requested_folds": 10,
+  "std_ddof": 1,
+  "summary": {
+    "simkgc": {
+      "NDCG@10": {
+        "mean": 0.03643958439096544,
+        "std": 0.002324130892284705,
+        "fold_values": [
+          0.040230511820720904,
+          0.03604903607969747,
+          0.033368871866787664,
+          0.03545492944171024,
+          0.03728312215929474,
+          0.03564248677787228,
+          0.04018177521536659,
+          0.034190068706877935,
+          0.03719954137177288,
+          0.034795500469553674
+        ]
+      }
+    }
+  },
+  "fold_reports": [
+    {
+      "identity": {
+        "contract_sha256": "9a3021c8e221a026d4660e00257788f5383c0d846cc983287c37bf1b80e90184",
+        "model": "simkgc",
+        "fold": 1,
+        "query_signature": "5ccffdbc3c93f35ece665100c420cc372f7ef33224d2c1347c4e480eb15e36d2",
+        "source": {
+          "kind": "original_simkgc_checkpoint",
+          "path": "D:\\Downloads\\fold_1.pt",
+          "sha256": "9939f0f921ad4ec7acd4ddddff5dd245a0205c8bc03c7ecb317f11636a382445",
+          "query_signature": "5ccffdbc3c93f35ece665100c420cc372f7ef33224d2c1347c4e480eb15e36d2",
+          "original_checkpoint_reused": true,
+          "pair_with_original_metrics": false
+        }
+      },
+      "status": "complete",
+      "fold": 1,
+      "evaluated_diseases": 3354,
+      "candidate_pairs": 28750818,
+      "macro": {
+        "simkgc": {
+          "NDCG@10": 0.040230511820720904
+        }
+      },
+      "original_metrics_recalculated": false,
+      "training_started": false,
+      "source": {
+        "kind": "original_simkgc_checkpoint",
+        "path": "D:\\Downloads\\fold_1.pt",
+        "sha256": "9939f0f921ad4ec7acd4ddddff5dd245a0205c8bc03c7ecb317f11636a382445",
+        "query_signature": "5ccffdbc3c93f35ece665100c420cc372f7ef33224d2c1347c4e480eb15e36d2",
+        "original_checkpoint_reused": true,
+        "pair_with_original_metrics": false
+      },
+      "ranks_sha256": "940238d1404f3d63397c2c3f619ba9ed0e1b5d13fc7bcc34e7fd3d0187c69dc6"
+    },
+    {
+      "identity": {
+        "contract_sha256": "9a3021c8e221a026d4660e00257788f5383c0d846cc983287c37bf1b80e90184",
+        "model": "simkgc",
+        "fold": 2,
+        "query_signature": "f75c293ef73dacede1b709f32896c9beac6850cb5ea2eae624c123094683006c",
+        "source": {
+          "kind": "original_simkgc_checkpoint",
+          "path": "D:\\Downloads\\fold_2.pt",
+          "sha256": "2e27c7ccf263229092dd6da38accbb6a2815fc3d59df833134fb52fa9813ce93",
+          "query_signature": "f75c293ef73dacede1b709f32896c9beac6850cb5ea2eae624c123094683006c",
+          "original_checkpoint_reused": true,
+          "pair_with_original_metrics": false
+        }
+      },
+      "status": "complete",
+      "fold": 2,
+      "evaluated_diseases": 3357,
+      "candidate_pairs": 28729658,
+      "macro": {
+        "simkgc": {
+          "NDCG@10": 0.03604903607969747
+        }
+      },
+      "original_metrics_recalculated": false,
+      "training_started": false,
+      "source": {
+        "kind": "original_simkgc_checkpoint",
+        "path": "D:\\Downloads\\fold_2.pt",
+        "sha256": "2e27c7ccf263229092dd6da38accbb6a2815fc3d59df833134fb52fa9813ce93",
+        "query_signature": "f75c293ef73dacede1b709f32896c9beac6850cb5ea2eae624c123094683006c",
+        "original_checkpoint_reused": true,
+        "pair_with_original_metrics": false
+      },
+      "ranks_sha256": "4d270634871ab3e3fa8ea464b373b9bb0dc0d206e0dfe8db51cd2aa0791efaa1"
+    },
+    {
+      "identity": {
+        "contract_sha256": "9a3021c8e221a026d4660e00257788f5383c0d846cc983287c37bf1b80e90184",
+        "model": "simkgc",
+        "fold": 3,
+        "query_signature": "2c2061e4b221d12c579a3f9c3e822c8b634cd0682f85f5f087fa952fe1e9a506",
+        "source": {
+          "kind": "original_simkgc_checkpoint",
+          "path": "D:\\Downloads\\fold_3.pt",
+          "sha256": "dbcdd99731a07a73bf51585e38394ddd840c7883514f4dab1b3c4c89ac20d9e8",
+          "query_signature": "2c2061e4b221d12c579a3f9c3e822c8b634cd0682f85f5f087fa952fe1e9a506",
+          "original_checkpoint_reused": true,
+          "pair_with_original_metrics": false
+        }
+      },
+      "status": "complete",
+      "fold": 3,
+      "evaluated_diseases": 3377,
+      "candidate_pairs": 28941432,
+      "macro": {
+        "simkgc": {
+          "NDCG@10": 0.033368871866787664
+        }
+      },
+      "original_metrics_recalculated": false,
+      "training_started": false,
+      "source": {
+        "kind": "original_simkgc_checkpoint",
+        "path": "D:\\Downloads\\fold_3.pt",
+        "sha256": "dbcdd99731a07a73bf51585e38394ddd840c7883514f4dab1b3c4c89ac20d9e8",
+        "query_signature": "2c2061e4b221d12c579a3f9c3e822c8b634cd0682f85f5f087fa952fe1e9a506",
+        "original_checkpoint_reused": true,
+        "pair_with_original_metrics": false
+      },
+      "ranks_sha256": "b297032fc6fd95113c6d50edfdf6419506a0b1d887bc01eb51fd075010b12ea1"
+    },
+    {
+      "identity": {
+        "contract_sha256": "9a3021c8e221a026d4660e00257788f5383c0d846cc983287c37bf1b80e90184",
+        "model": "simkgc",
+        "fold": 4,
+        "query_signature": "5707632180babed4245fd0072e7fc603ea9a6b2305b0882d76c5a6a5dafb8bb4",
+        "source": {
+          "kind": "original_simkgc_checkpoint",
+          "path": "D:\\Downloads\\fold_4.pt",
+          "sha256": "45eb18e090ca2176c9d44d8eb7c36b2383bc610c4b6d3d8b1feab81389f6a110",
+          "query_signature": "5707632180babed4245fd0072e7fc603ea9a6b2305b0882d76c5a6a5dafb8bb4",
+          "original_checkpoint_reused": true,
+          "pair_with_original_metrics": false
+        }
+      },
+      "status": "complete",
+      "fold": 4,
+      "evaluated_diseases": 3419,
+      "candidate_pairs": 29237604,
+      "macro": {
+        "simkgc": {
+          "NDCG@10": 0.03545492944171024
+        }
+      },
+      "original_metrics_recalculated": false,
+      "training_started": false,
+      "source": {
+        "kind": "original_simkgc_checkpoint",
+        "path": "D:\\Downloads\\fold_4.pt",
+        "sha256": "45eb18e090ca2176c9d44d8eb7c36b2383bc610c4b6d3d8b1feab81389f6a110",
+        "query_signature": "5707632180babed4245fd0072e7fc603ea9a6b2305b0882d76c5a6a5dafb8bb4",
+        "original_checkpoint_reused": true,
+        "pair_with_original_metrics": false
+      },
+      "ranks_sha256": "064fe6c1fc3a88660cca4b4c070137bba386b713cf032d3c2c3b50cce557c2ac"
+    },
+    {
+      "identity": {
+        "contract_sha256": "9a3021c8e221a026d4660e00257788f5383c0d846cc983287c37bf1b80e90184",
+        "model": "simkgc",
+        "fold": 5,
+        "query_signature": "fb80664fbb145d459b929d4266fc10806596d890a97a0fdf6e2e602c40f45a19",
+        "source": {
+          "kind": "original_simkgc_checkpoint",
+          "path": "D:\\Downloads\\fold_5.pt",
+          "sha256": "bee09c94693d3329fac2018e9ea1520f39fdef09427e1f3905a1191d37f3677f",
+          "query_signature": "fb80664fbb145d459b929d4266fc10806596d890a97a0fdf6e2e602c40f45a19",
+          "original_checkpoint_reused": true,
+          "pair_with_original_metrics": false
+        }
+      },
+      "status": "complete",
+      "fold": 5,
+      "evaluated_diseases": 3369,
+      "candidate_pairs": 28913028,
+      "macro": {
+        "simkgc": {
+          "NDCG@10": 0.03728312215929474
+        }
+      },
+      "original_metrics_recalculated": false,
+      "training_started": false,
+      "source": {
+        "kind": "original_simkgc_checkpoint",
+        "path": "D:\\Downloads\\fold_5.pt",
+        "sha256": "bee09c94693d3329fac2018e9ea1520f39fdef09427e1f3905a1191d37f3677f",
+        "query_signature": "fb80664fbb145d459b929d4266fc10806596d890a97a0fdf6e2e602c40f45a19",
+        "original_checkpoint_reused": true,
+        "pair_with_original_metrics": false
+      },
+      "ranks_sha256": "63e2bfada025c4db033cb21007a1007c31cd97be27f93d89f75d5f888fabab03"
+    },
+    {
+      "identity": {
+        "contract_sha256": "9a3021c8e221a026d4660e00257788f5383c0d846cc983287c37bf1b80e90184",
+        "model": "simkgc",
+        "fold": 6,
+        "query_signature": "da50f89da12bd0d24351be7a469d9ba611330d339f43a3e33705d89cfe0da842",
+        "source": {
+          "kind": "original_simkgc_checkpoint",
+          "path": "D:\\Downloads\\fold_6.pt",
+          "sha256": "a6be7401e25a47751a184dd3d7f6f2734cdff8326a63434df8f1e7ed29084902",
+          "query_signature": "da50f89da12bd0d24351be7a469d9ba611330d339f43a3e33705d89cfe0da842",
+          "original_checkpoint_reused": true,
+          "pair_with_original_metrics": false
+        }
+      },
+      "status": "complete",
+      "fold": 6,
+      "evaluated_diseases": 3424,
+      "candidate_pairs": 29420827,
+      "macro": {
+        "simkgc": {
+          "NDCG@10": 0.03564248677787228
+        }
+      },
+      "original_metrics_recalculated": false,
+      "training_started": false,
+      "source": {
+        "kind": "original_simkgc_checkpoint",
+        "path": "D:\\Downloads\\fold_6.pt",
+        "sha256": "a6be7401e25a47751a184dd3d7f6f2734cdff8326a63434df8f1e7ed29084902",
+        "query_signature": "da50f89da12bd0d24351be7a469d9ba611330d339f43a3e33705d89cfe0da842",
+        "original_checkpoint_reused": true,
+        "pair_with_original_metrics": false
+      },
+      "ranks_sha256": "b49f8df626bdbdb311f3dca4e9ec6fc20c6fb9ca3849cadf03120dfaafa51115"
+    },
+    {
+      "identity": {
+        "contract_sha256": "9a3021c8e221a026d4660e00257788f5383c0d846cc983287c37bf1b80e90184",
+        "model": "simkgc",
+        "fold": 7,
+        "query_signature": "39ba6f96d54cb30b68c9d19366cc46cb9d53b1cae47397afe90d4563d002b958",
+        "source": {
+          "kind": "original_simkgc_checkpoint",
+          "path": "D:\\Downloads\\fold_7.pt",
+          "sha256": "362669d10c7504ed036da0f8e3742290de265b793e2a3ec7e908c0d5bb9fafa7",
+          "query_signature": "39ba6f96d54cb30b68c9d19366cc46cb9d53b1cae47397afe90d4563d002b958",
+          "original_checkpoint_reused": true,
+          "pair_with_original_metrics": false
+        }
+      },
+      "status": "complete",
+      "fold": 7,
+      "evaluated_diseases": 3382,
+      "candidate_pairs": 28933720,
+      "macro": {
+        "simkgc": {
+          "NDCG@10": 0.04018177521536659
+        }
+      },
+      "original_metrics_recalculated": false,
+      "training_started": false,
+      "source": {
+        "kind": "original_simkgc_checkpoint",
+        "path": "D:\\Downloads\\fold_7.pt",
+        "sha256": "362669d10c7504ed036da0f8e3742290de265b793e2a3ec7e908c0d5bb9fafa7",
+        "query_signature": "39ba6f96d54cb30b68c9d19366cc46cb9d53b1cae47397afe90d4563d002b958",
+        "original_checkpoint_reused": true,
+        "pair_with_original_metrics": false
+      },
+      "ranks_sha256": "06e97f8162a2292ea843e7cc697b8ccafd489940d87163caca836656fbfa8e8a"
+    },
+    {
+      "identity": {
+        "contract_sha256": "9a3021c8e221a026d4660e00257788f5383c0d846cc983287c37bf1b80e90184",
+        "model": "simkgc",
+        "fold": 8,
+        "query_signature": "26418c6997f9006a870bd2c101f514312007886f7b391b4501eaec4026b5f8b0",
+        "source": {
+          "kind": "original_simkgc_checkpoint",
+          "path": "D:\\Downloads\\fold_8.pt",
+          "sha256": "b64bbc927b4330603e162dceb0899ced9643475881c4b11d4522277de9c3d675",
+          "query_signature": "26418c6997f9006a870bd2c101f514312007886f7b391b4501eaec4026b5f8b0",
+          "original_checkpoint_reused": true,
+          "pair_with_original_metrics": false
+        }
+      },
+      "status": "complete",
+      "fold": 8,
+      "evaluated_diseases": 3409,
+      "candidate_pairs": 29107686,
+      "macro": {
+        "simkgc": {
+          "NDCG@10": 0.034190068706877935
+        }
+      },
+      "original_metrics_recalculated": false,
+      "training_started": false,
+      "source": {
+        "kind": "original_simkgc_checkpoint",
+        "path": "D:\\Downloads\\fold_8.pt",
+        "sha256": "b64bbc927b4330603e162dceb0899ced9643475881c4b11d4522277de9c3d675",
+        "query_signature": "26418c6997f9006a870bd2c101f514312007886f7b391b4501eaec4026b5f8b0",
+        "original_checkpoint_reused": true,
+        "pair_with_original_metrics": false
+      },
+      "ranks_sha256": "5e9b9448b51635107f30174ac5612393df44a5ee74e9d433d00d903d1c79cd92"
+    },
+    {
+      "identity": {
+        "contract_sha256": "9a3021c8e221a026d4660e00257788f5383c0d846cc983287c37bf1b80e90184",
+        "model": "simkgc",
+        "fold": 9,
+        "query_signature": "509d46c8262b6942f21d86678191e630c2abd31fe8fe7362ecece7a6164e0fbd",
+        "source": {
+          "kind": "original_simkgc_checkpoint",
+          "path": "D:\\Downloads\\fold_9.pt",
+          "sha256": "ed6e28dc4eda3a7cec378f3714f11ca8c4e35a6f41d1b05bd0257fb94ceaa635",
+          "query_signature": "509d46c8262b6942f21d86678191e630c2abd31fe8fe7362ecece7a6164e0fbd",
+          "original_checkpoint_reused": true,
+          "pair_with_original_metrics": false
+        }
+      },
+      "status": "complete",
+      "fold": 9,
+      "evaluated_diseases": 3416,
+      "candidate_pairs": 29300250,
+      "macro": {
+        "simkgc": {
+          "NDCG@10": 0.03719954137177288
+        }
+      },
+      "original_metrics_recalculated": false,
+      "training_started": false,
+      "source": {
+        "kind": "original_simkgc_checkpoint",
+        "path": "D:\\Downloads\\fold_9.pt",
+        "sha256": "ed6e28dc4eda3a7cec378f3714f11ca8c4e35a6f41d1b05bd0257fb94ceaa635",
+        "query_signature": "509d46c8262b6942f21d86678191e630c2abd31fe8fe7362ecece7a6164e0fbd",
+        "original_checkpoint_reused": true,
+        "pair_with_original_metrics": false
+      },
+      "ranks_sha256": "a431ad650bc0a39b4bafc45992130fcc60b1e00f86a72396ba1053b3852301d3"
+    },
+    {
+      "identity": {
+        "contract_sha256": "9a3021c8e221a026d4660e00257788f5383c0d846cc983287c37bf1b80e90184",
+        "model": "simkgc",
+        "fold": 10,
+        "query_signature": "92bc89653fa9d28fe8c62d6b5fe8ee4e8f62a0868a866069c4e94f9422d8ce75",
+        "source": {
+          "kind": "original_simkgc_checkpoint",
+          "path": "D:\\Downloads\\fold_10.pt",
+          "sha256": "bc704d7f2536e131bc957012bf7f373d40f203a3237d99f5005d17e1a02f302c",
+          "query_signature": "92bc89653fa9d28fe8c62d6b5fe8ee4e8f62a0868a866069c4e94f9422d8ce75",
+          "original_checkpoint_reused": true,
+          "pair_with_original_metrics": false
+        }
+      },
+      "status": "complete",
+      "fold": 10,
+      "evaluated_diseases": 3361,
+      "candidate_pairs": 28763802,
+      "macro": {
+        "simkgc": {
+          "NDCG@10": 0.034795500469553674
+        }
+      },
+      "original_metrics_recalculated": false,
+      "training_started": false,
+      "source": {
+        "kind": "original_simkgc_checkpoint",
+        "path": "D:\\Downloads\\fold_10.pt",
+        "sha256": "bc704d7f2536e131bc957012bf7f373d40f203a3237d99f5005d17e1a02f302c",
+        "query_signature": "92bc89653fa9d28fe8c62d6b5fe8ee4e8f62a0868a866069c4e94f9422d8ce75",
+        "original_checkpoint_reused": true,
+        "pair_with_original_metrics": false
+      },
+      "ranks_sha256": "ec8a62bc8b5e13791db638b9d1eacf187e9c646adf96c12d489d723d6f9788ec"
+    }
+  ],
+  "aggregation": "equal disease weights within fold, then equal fold weights",
+  "final_metrics": [
+    "NDCG@10"
+  ],
+  "original_metrics_recalculated": false,
+  "training_started": false,
+  "original_checkpoint_reused": true,
+  "original_prediction_identity_confirmed": false,
+  "pair_with_original_metrics": false
+}

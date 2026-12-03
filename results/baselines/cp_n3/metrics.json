@@ -1,0 +1,50 @@
+{
+  "method": "CP-N3",
+  "completed_folds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "metrics": {
+    "AP": {
+      "mean": 0.2739308932851176,
+      "std": 0.005871736836951221
+    },
+    "NDCG@10": {
+      "mean": 0.3150620772598545,
+      "std": 0.0056607370677676655
+    },
+    "MRR": {
+      "mean": 0.3878147506403947,
+      "std": 0.0062709741428018505
+    },
+    "P@1": {
+      "mean": 0.30542836684621527,
+      "std": 0.006336637700498297
+    },
+    "R@10": {
+      "mean": 0.3627979746176301,
+      "std": 0.007418837208349805
+    },
+    "HR@10": {
+      "mean": 0.551092155323104,
+      "std": 0.008309951429703673
+    }
+  },
+  "metric_sources": {
+    "AP": "results/baselines/legacy/cp_n3.json",
+    "NDCG@10": "results/ndcg_newrun_cp_n3/cp_n3/summary.json",
+    "MRR": "results/baselines/legacy/cp_n3.json",
+    "P@1": "results/baselines/legacy/cp_n3.json",
+    "R@10": "results/baselines/legacy/cp_n3.json",
+    "HR@10": "results/baselines/legacy/cp_n3.json"
+  },
+  "evaluation_provenance": "NEW_TRAINING_NDCG_ONLY_DO_NOT_MERGE_WITH_OLD_AP; keep AP and independent NDCG evaluation provenance separate."
+}

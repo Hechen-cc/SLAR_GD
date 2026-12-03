@@ -1,0 +1,50 @@
+{
+  "method": "SimKGC",
+  "completed_folds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "metrics": {
+    "AP": {
+      "mean": 0.02832354292737191,
+      "std": 0.0018673935814248557
+    },
+    "NDCG@10": {
+      "mean": 0.03643958439096544,
+      "std": 0.002324130892284705
+    },
+    "MRR": {
+      "mean": 0.0650123505972908,
+      "std": 0.003057247236394442
+    },
+    "P@1": {
+      "mean": 0.03744735201531339,
+      "std": 0.003702363383480607
+    },
+    "R@10": {
+      "mean": 0.03997500596716237,
+      "std": 0.003498916453015071
+    },
+    "HR@10": {
+      "mean": 0.11387983991183744,
+      "std": 0.005987343076399749
+    }
+  },
+  "metric_sources": {
+    "AP": "results/baselines/legacy/simkgc.json",
+    "NDCG@10": "results/ndcg_simkgc_only/simkgc/summary.json",
+    "MRR": "results/baselines/legacy/simkgc.json",
+    "P@1": "results/baselines/legacy/simkgc.json",
+    "R@10": "results/baselines/legacy/simkgc.json",
+    "HR@10": "results/baselines/legacy/simkgc.json"
+  },
+  "evaluation_provenance": "FROZEN_SIMKGC_NDCG_ONLY; keep AP and independent NDCG evaluation provenance separate."
+}

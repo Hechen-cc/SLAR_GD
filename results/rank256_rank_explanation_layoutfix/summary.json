@@ -1,0 +1,197 @@
+{
+  "version": "rank256-heldout-margin-explanation-v1",
+  "contract_sha256": "03d4a065bd35458e83414ffa24f39467b671d81e4103f6062d4f56e03b47f985",
+  "smoke": false,
+  "folds_completed": 10,
+  "official_tenfold_complete": true,
+  "summary": {
+    "reference_draw_0": {
+      "folds_with_data": 10,
+      "group_mean_delta": [
+        0.7464527630012358,
+        2.139552227663244,
+        4.043211380617034,
+        0.4473701240504024,
+        0.05392397393693663,
+        0.03403062268288499
+      ],
+      "mean_raw_margin": 7.464541091951739,
+      "positive_fold_records": 3760,
+      "disease_fold_records": 1000,
+      "probability_tie_pairs": 0
+    },
+    "reference_draw_1": {
+      "folds_with_data": 10,
+      "group_mean_delta": [
+        0.7412942651250747,
+        2.139119079964975,
+        4.032463763562164,
+        0.4456480569538791,
+        0.05307367232055569,
+        0.03418134266884191
+      ],
+      "mean_raw_margin": 7.4457801805954915,
+      "positive_fold_records": 3760,
+      "disease_fold_records": 1000,
+      "probability_tie_pairs": 0
+    },
+    "reference_draw_2": {
+      "folds_with_data": 10,
+      "group_mean_delta": [
+        0.7422076489292462,
+        2.1401022328283132,
+        4.0346207589752545,
+        0.4447648599639261,
+        0.05378657491983159,
+        0.03421270877145365
+      ],
+      "mean_raw_margin": 7.4496947843880275,
+      "positive_fold_records": 3760,
+      "disease_fold_records": 1000,
+      "probability_tie_pairs": 0
+    },
+    "top_k_boundary/all": {
+      "folds_with_data": 10,
+      "group_mean_delta": [
+        -0.2355734046814991,
+        0.621929166248204,
+        -0.20658341304101788,
+        0.026090141826109532,
+        0.001838732148651108,
+        -0.005765142399605844
+      ],
+      "mean_raw_margin": 0.2019360801008422,
+      "positive_fold_records": 3748,
+      "disease_fold_records": 1000,
+      "probability_tie_pairs": 0
+    },
+    "top_k_boundary/below_k": {
+      "folds_with_data": 10,
+      "group_mean_delta": [
+        -0.13095782118659582,
+        -1.058589274166589,
+        -1.1888615648151566,
+        -0.07577880077626817,
+        -0.019635614349215746,
+        -0.030950101064310516
+      ],
+      "mean_raw_margin": -2.5047731763581367,
+      "positive_fold_records": 2155,
+      "disease_fold_records": 620,
+      "probability_tie_pairs": 0
+    },
+    "top_k_boundary/top_k": {
+      "folds_with_data": 10,
+      "group_mean_delta": [
+        -0.25908742238967875,
+        1.9511541990886367,
+        0.6609261261439527,
+        0.09735024078729723,
+        0.018994983799831354,
+        0.014429344768271133
+      ],
+      "mean_raw_margin": 2.4837674721983105,
+      "positive_fold_records": 1593,
+      "disease_fold_records": 684,
+      "probability_tie_pairs": 0
+    },
+    "top_k_boundary_tied/all": {
+      "folds_with_data": 4,
+      "group_mean_delta": [
+        -0.00015334387395074696,
+        -0.010236692340650073,
+        0.009677990090436146,
+        0.0006531969856498038,
+        5.3476315398992514e-05,
+        5.372823117240832e-06
+      ],
+      "mean_raw_margin": 0.0,
+      "positive_fold_records": 12,
+      "disease_fold_records": 4,
+      "probability_tie_pairs": 12
+    },
+    "top_k_boundary_tied/below_k": {
+      "folds_with_data": 4,
+      "group_mean_delta": [
+        -0.007734179250818201,
+        0.018649087028626443,
+        -0.012806747158676302,
+        0.0021264224049513942,
+        -0.00018557242639201236,
+        -4.90105976900704e-05
+      ],
+      "mean_raw_margin": 0.0,
+      "positive_fold_records": 6,
+      "disease_fold_records": 4,
+      "probability_tie_pairs": 6
+    },
+    "top_k_boundary_tied/top_k": {
+      "folds_with_data": 4,
+      "group_mean_delta": [
+        0.011573931764451671,
+        -0.04082302377116409,
+        0.0295335731052338,
+        -0.00041869102924281846,
+        4.9615972399675136e-05,
+        8.459395832238334e-05
+      ],
+      "mean_raw_margin": 0.0,
+      "positive_fold_records": 6,
+      "disease_fold_records": 4,
+      "probability_tie_pairs": 6
+    },
+    "uniform_unlabelled_reference/all": {
+      "folds_with_data": 10,
+      "group_mean_delta": [
+        0.7433182256851855,
+        2.139591180152178,
+        4.036765301051483,
+        0.44592768032273583,
+        0.0535947403924413,
+        0.03414155804106018
+      ],
+      "mean_raw_margin": 7.453338685645088,
+      "positive_fold_records": 3760,
+      "disease_fold_records": 1000,
+      "probability_tie_pairs": 0
+    },
+    "uniform_unlabelled_reference/below_k": {
+      "folds_with_data": 10,
+      "group_mean_delta": [
+        0.7067385789941658,
+        0.796888123834104,
+        3.088239839665671,
+        0.3897393598869351,
+        0.04872017010404597,
+        0.020723467218593705
+      ],
+      "mean_raw_margin": 5.051049539703516,
+      "positive_fold_records": 2161,
+      "disease_fold_records": 620,
+      "probability_tie_pairs": 0
+    },
+    "uniform_unlabelled_reference/top_k": {
+      "folds_with_data": 10,
+      "group_mean_delta": [
+        0.6312475927114417,
+        3.6348766863183597,
+        4.9965070148832655,
+        0.47459802441583976,
+        0.056743296691506004,
+        0.045548883287952015
+      ],
+      "mean_raw_margin": 9.839521498308367,
+      "positive_fold_records": 1599,
+      "disease_fold_records": 684,
+      "probability_tie_pairs": 0
+    }
+  },
+  "heldout_positive_fold_records": 3760,
+  "rankable_positive_fold_records": 3760,
+  "unrankable_positive_fold_records": 0,
+  "boundary_probability_tie_pairs": 12,
+  "scope": "signed score margins of held-out positive genes; not AP/R@10 gain",
+  "aggregation": "reference draws within positive, positives within disease, equal diseases, then equal folds",
+  "model_training": false,
+  "performance_metrics_recomputed": false
+}
