@@ -1,0 +1,7 @@
+-r ../requirements.txt
+matplotlib>=3.10,<3.11
+pandas>=2.3,<3
+networkx>=3.2,<3.5
+pypdf>=5,<7
+reportlab>=4,<5
+Pillow>=10,<13

@@ -1,0 +1,59 @@
+{
+  "method": "RWR-PPI",
+  "completed_folds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "metrics": {
+    "AP": {
+      "mean": 0.03635888462664173,
+      "std": 0.002240507193105665
+    },
+    "NDCG@10": {
+      "mean": 0.04417156682052659,
+      "std": 0.0022536104432559914
+    },
+    "MRR": {
+      "mean": 0.05585126013557483,
+      "std": 0.0030711025087337166
+    },
+    "P@1": {
+      "mean": 0.02263465231407747,
+      "std": 0.0036126682902962956
+    },
+    "R@10": {
+      "mean": 0.07110293114015469,
+      "std": 0.002755332296551114
+    },
+    "HR@10": {
+      "mean": 0.11573694942675165,
+      "std": 0.0036332753917953054
+    }
+  },
+  "metric_sources": {
+    "AP": "results/baselines/rwr_ppi/fold_metrics.csv",
+    "NDCG@10": "results/baselines/rwr_ppi/fold_metrics.csv",
+    "MRR": "results/baselines/rwr_ppi/fold_metrics.csv",
+    "P@1": "results/baselines/rwr_ppi/fold_metrics.csv",
+    "R@10": "results/baselines/rwr_ppi/fold_metrics.csv",
+    "HR@10": "results/baselines/rwr_ppi/fold_metrics.csv"
+  },
+  "evaluation_provenance": "NEW_EVALUATION_DO_NOT_MERGE_WITH_OLD_AP; keep AP and independent NDCG evaluation provenance separate.",
+  "historical_metric_sources": {
+    "AP": "results/ranking_published_baselines.json",
+    "NDCG@10": "results/ndcg_baselines_reassessment/rwr_ppi/summary.json",
+    "MRR": "results/ranking_published_baselines.json",
+    "P@1": "results/ranking_published_baselines.json",
+    "R@10": "results/ranking_published_baselines.json",
+    "HR@10": "results/ranking_published_baselines.json"
+  },
+  "result_detail": "Compact per-fold metric table; original AP and NDCG run provenance retained separately."
+}

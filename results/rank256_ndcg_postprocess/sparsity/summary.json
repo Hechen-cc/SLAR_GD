@@ -1,0 +1,4537 @@
+{
+  "version": "rank256-ndcg-postprocess-v1",
+  "status": "complete",
+  "study": "sparsity",
+  "source_directory": "D:\\基因方向\\新\\HGB-LORE-GDA\\results\\rank256_sparsity_study",
+  "source_contract_sha256": "54fe5cc0c3b56f7b280200c1c8ca1d092ff91e7a03b03f2fa279d6e79dcd3109",
+  "ks": [
+    10
+  ],
+  "folds_completed": 10,
+  "aggregation": "equal disease weights within fold, then equal weights across ten folds",
+  "tie_policy": "original saved deterministic rank; stable descending score, ascending gene index",
+  "gain": "binary test relevance; logarithmic base-2 discount; ideal min(K,R,N)",
+  "std_ddof": 1,
+  "summary": [
+    {
+      "condition": "retain_025",
+      "setting": "full",
+      "section": "all",
+      "metric": "NDCG@10",
+      "mean": 0.1579825256453361,
+      "std": 0.005709410264752421,
+      "fold_values": [
+        0.15993351734622813,
+        0.1626241248339621,
+        0.16006407012557464,
+        0.15161976291442159,
+        0.16540212604007745,
+        0.152842807830541,
+        0.15205427945895106,
+        0.15432504511760747,
+        0.15412574326058306,
+        0.1668337795254144
+      ],
+      "full_minus_setting_mean": 0.0,
+      "full_minus_setting_fold_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "folds": 10,
+      "disease_fold_records": 33868,
+      "unique_diseases": 6554
+    },
+    {
+      "condition": "retain_025",
+      "setting": "full",
+      "section": "no_statement",
+      "metric": "NDCG@10",
+      "mean": 0.14053779517043857,
+      "std": 0.006884220859623706,
+      "fold_values": [
+        0.13919286984630738,
+        0.14528875798021523,
+        0.14179580149772789,
+        0.1430043752428844,
+        0.14948755450353735,
+        0.13058408829640974,
+        0.13426519887184613,
+        0.1361298063215466,
+        0.13426588832289668,
+        0.1513636108210145
+      ],
+      "full_minus_setting_mean": 0.0,
+      "full_minus_setting_fold_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "folds": 10,
+      "disease_fold_records": 29804,
+      "unique_diseases": 6010
+    },
+    {
+      "condition": "retain_025",
+      "setting": "full",
+      "section": "with_statement",
+      "metric": "NDCG@10",
+      "mean": 0.2698371358075103,
+      "std": 0.015222497701932507,
+      "fold_values": [
+        0.27759292670727875,
+        0.26163062096848283,
+        0.2868662890086406,
+        0.23770111682793849,
+        0.25510275906151775,
+        0.28106354014158225,
+        0.26751968789604597,
+        0.26772449038834834,
+        0.28336178838455756,
+        0.2798081386907105
+      ],
+      "full_minus_setting_mean": 0.0,
+      "full_minus_setting_fold_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "folds": 10,
+      "disease_fold_records": 6781,
+      "unique_diseases": 1659
+    },
+    {
+      "condition": "retain_025",
+      "setting": "structure",
+      "section": "all",
+      "metric": "NDCG@10",
+      "mean": 0.11193063634429677,
+      "std": 0.005287558723551264,
+      "fold_values": [
+        0.11486170881730792,
+        0.11672128091290115,
+        0.11629137470743377,
+        0.10618182575955165,
+        0.11378314429843231,
+        0.09999732451508928,
+        0.11036130680988747,
+        0.11131263033746573,
+        0.11396820217624695,
+        0.11582756510865143
+      ],
+      "full_minus_setting_mean": 0.046051889301039324,
+      "full_minus_setting_fold_values": [
+        0.045071808528920204,
+        0.04590284392106095,
+        0.04377269541814087,
+        0.045437937154869934,
+        0.05161898174164514,
+        0.05284548331545172,
+        0.04169297264906359,
+        0.04301241478014174,
+        0.04015754108433611,
+        0.051006214416762966
+      ],
+      "folds": 10,
+      "disease_fold_records": 33868,
+      "unique_diseases": 6554
+    },
+    {
+      "condition": "retain_025",
+      "setting": "structure",
+      "section": "no_statement",
+      "metric": "NDCG@10",
+      "mean": 0.11898824588168878,
+      "std": 0.006471110715669322,
+      "fold_values": [
+        0.1221099187629199,
+        0.12263766452939935,
+        0.12095764240475433,
+        0.1143282031451293,
+        0.12248221657422559,
+        0.10504650566641553,
+        0.11347313250706315,
+        0.12045650490569,
+        0.12002160319813866,
+        0.12836906712315205
+      ],
+      "full_minus_setting_mean": 0.0215495492887498,
+      "full_minus_setting_fold_values": [
+        0.017082951083387476,
+        0.022651093450815882,
+        0.020838159092973554,
+        0.028676172097755095,
+        0.027005337929311757,
+        0.025537582629994213,
+        0.02079206636478298,
+        0.015673301415856586,
+        0.014244285124758019,
+        0.02299454369786244
+      ],
+      "folds": 10,
+      "disease_fold_records": 29804,
+      "unique_diseases": 6010
+    },
+    {
+      "condition": "retain_025",
+      "setting": "structure",
+      "section": "with_statement",
+      "metric": "NDCG@10",
+      "mean": 0.1583686590051729,
+      "std": 0.007631904979512748,
+      "fold_values": [
+        0.15480097271944812,
+        0.1592258947910553,
+        0.17133333994824929,
+        0.1543728603520498,
+        0.1500957323004284,
+        0.1537629656572186,
+        0.17027673274055363,
+        0.15829473057179427,
+        0.1621510105797078,
+        0.149372350391224
+      ],
+      "full_minus_setting_mean": 0.11146847680233737,
+      "full_minus_setting_fold_values": [
+        0.12279195398783063,
+        0.10240472617742752,
+        0.1155329490603913,
+        0.08332825647588868,
+        0.10500702676108933,
+        0.12730057448436366,
+        0.09724295515549233,
+        0.10942975981655406,
+        0.12121077780484976,
+        0.13043578829948646
+      ],
+      "folds": 10,
+      "disease_fold_records": 6781,
+      "unique_diseases": 1659
+    },
+    {
+      "condition": "retain_025",
+      "setting": "structure_lore",
+      "section": "all",
+      "metric": "NDCG@10",
+      "mean": 0.15149662353364843,
+      "std": 0.00565838086063594,
+      "fold_values": [
+        0.1543654323797321,
+        0.15467563511058904,
+        0.15340744149811095,
+        0.14901774149187272,
+        0.1577013483766154,
+        0.14433515717316248,
+        0.14758909492658143,
+        0.14473199235765935,
+        0.1478517098702144,
+        0.16129068215194642
+      ],
+      "full_minus_setting_mean": 0.006485902111687661,
+      "full_minus_setting_fold_values": [
+        0.005568084966496023,
+        0.007948489723373059,
+        0.00665662862746369,
+        0.002602021422548867,
+        0.007700777663462055,
+        0.008507650657378518,
+        0.0044651845323696315,
+        0.009593052759948123,
+        0.006274033390368666,
+        0.005543097373467976
+      ],
+      "folds": 10,
+      "disease_fold_records": 33868,
+      "unique_diseases": 6554
+    },
+    {
+      "condition": "retain_025",
+      "setting": "structure_lore",
+      "section": "no_statement",
+      "metric": "NDCG@10",
+      "mean": 0.13900234128151615,
+      "std": 0.006988907724557568,
+      "fold_values": [
+        0.1400625824690999,
+        0.14178026872026406,
+        0.1403316885164248,
+        0.14040832949127022,
+        0.14848622016220753,
+        0.12873414004467315,
+        0.13244871990022625,
+        0.13262299403444325,
+        0.13474877194081666,
+        0.15039969753573565
+      ],
+      "full_minus_setting_mean": 0.0015354538889224417,
+      "full_minus_setting_fold_values": [
+        -0.0008697126227925067,
+        0.0035084892599511752,
+        0.001464112981303084,
+        0.002596045751614179,
+        0.0010013343413298181,
+        0.001849948251736594,
+        0.0018164789716198781,
+        0.003506812287103339,
+        -0.00048288361791998247,
+        0.000963913285278839
+      ],
+      "folds": 10,
+      "disease_fold_records": 29804,
+      "unique_diseases": 6010
+    },
+    {
+      "condition": "retain_025",
+      "setting": "structure_lore",
+      "section": "with_statement",
+      "metric": "NDCG@10",
+      "mean": 0.24273891469533865,
+      "std": 0.008959398940450902,
+      "fold_values": [
+        0.24718965673536347,
+        0.24311367798147543,
+        0.2461326544005845,
+        0.23164678010573486,
+        0.22612908022556769,
+        0.2501879542724165,
+        0.25631496451559127,
+        0.23769830304855138,
+        0.2412689973356631,
+        0.24770707833243827
+      ],
+      "full_minus_setting_mean": 0.02709822111217165,
+      "full_minus_setting_fold_values": [
+        0.03040326997191528,
+        0.0185169429870074,
+        0.040733634608056096,
+        0.006054336722203624,
+        0.028973678835950062,
+        0.030875585869165723,
+        0.011204723380454695,
+        0.03002618733979695,
+        0.04209279104889446,
+        0.032101060358272204
+      ],
+      "folds": 10,
+      "disease_fold_records": 6781,
+      "unique_diseases": 1659
+    },
+    {
+      "condition": "retain_050",
+      "setting": "full",
+      "section": "all",
+      "metric": "NDCG@10",
+      "mean": 0.3236064284977565,
+      "std": 0.008979788860596097,
+      "fold_values": [
+        0.32540009535386943,
+        0.33915341643141006,
+        0.32179636341861945,
+        0.3217589610727734,
+        0.31438608080182645,
+        0.31214434862017315,
+        0.3314334454206065,
+        0.32269725451793113,
+        0.3335372488938418,
+        0.31375707044651374
+      ],
+      "full_minus_setting_mean": 0.0,
+      "full_minus_setting_fold_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "folds": 10,
+      "disease_fold_records": 33868,
+      "unique_diseases": 6554
+    },
+    {
+      "condition": "retain_050",
+      "setting": "full",
+      "section": "no_statement",
+      "metric": "NDCG@10",
+      "mean": 0.3246874607026321,
+      "std": 0.008653471734968528,
+      "fold_values": [
+        0.3298490972197731,
+        0.33851565556751645,
+        0.32204863508423737,
+        0.33171768194841017,
+        0.3187988490445126,
+        0.31103517585108836,
+        0.3311456673687835,
+        0.3218311638039066,
+        0.3280752545896454,
+        0.3138574265484476
+      ],
+      "full_minus_setting_mean": 0.0,
+      "full_minus_setting_fold_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "folds": 10,
+      "disease_fold_records": 29804,
+      "unique_diseases": 6010
+    },
+    {
+      "condition": "retain_050",
+      "setting": "full",
+      "section": "with_statement",
+      "metric": "NDCG@10",
+      "mean": 0.34749654131671537,
+      "std": 0.01591266848575613,
+      "fold_values": [
+        0.3393207804119247,
+        0.3632594099487383,
+        0.33823071935543664,
+        0.32030844695045635,
+        0.33555544571536494,
+        0.3369209084029671,
+        0.3678388064688233,
+        0.35537306794715123,
+        0.3674447441014015,
+        0.3507130838648899
+      ],
+      "full_minus_setting_mean": 0.0,
+      "full_minus_setting_fold_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "folds": 10,
+      "disease_fold_records": 6781,
+      "unique_diseases": 1659
+    },
+    {
+      "condition": "retain_050",
+      "setting": "structure",
+      "section": "all",
+      "metric": "NDCG@10",
+      "mean": 0.2921576047661022,
+      "std": 0.007102166667531949,
+      "fold_values": [
+        0.29478924253877675,
+        0.302157958505,
+        0.2961996179081424,
+        0.2882669203649275,
+        0.2794007322439345,
+        0.2904283481508375,
+        0.2965690073811983,
+        0.29118187604283785,
+        0.29928857807997455,
+        0.2832937664453926
+      ],
+      "full_minus_setting_mean": 0.03144882373165431,
+      "full_minus_setting_fold_values": [
+        0.030610852815092682,
+        0.03699545792641007,
+        0.025596745510477026,
+        0.033492040707845894,
+        0.03498534855789193,
+        0.02171600046933564,
+        0.034864438039408197,
+        0.03151537847509328,
+        0.03424867081386723,
+        0.030463304001121128
+      ],
+      "folds": 10,
+      "disease_fold_records": 33868,
+      "unique_diseases": 6554
+    },
+    {
+      "condition": "retain_050",
+      "setting": "structure",
+      "section": "no_statement",
+      "metric": "NDCG@10",
+      "mean": 0.3094205645468779,
+      "std": 0.005940956868953319,
+      "fold_values": [
+        0.316629669664628,
+        0.3174737154716678,
+        0.3098414531625127,
+        0.3085577551660477,
+        0.30001069877012265,
+        0.3066670494451565,
+        0.310105098725594,
+        0.304979793440581,
+        0.3164117905365546,
+        0.30352862108591383
+      ],
+      "full_minus_setting_mean": 0.015266896155754234,
+      "full_minus_setting_fold_values": [
+        0.013219427555145102,
+        0.021041940095848644,
+        0.012207181921724652,
+        0.02315992678236245,
+        0.01878815027438996,
+        0.004368126405931871,
+        0.021040568643189483,
+        0.01685137036332557,
+        0.011663464053090822,
+        0.010328805462533786
+      ],
+      "folds": 10,
+      "disease_fold_records": 29804,
+      "unique_diseases": 6010
+    },
+    {
+      "condition": "retain_050",
+      "setting": "structure",
+      "section": "with_statement",
+      "metric": "NDCG@10",
+      "mean": 0.2744078126895936,
+      "std": 0.01887926484935097,
+      "fold_values": [
+        0.2527469131603243,
+        0.29687762916536675,
+        0.27958962068038534,
+        0.26562011303192795,
+        0.25752612126355906,
+        0.2636127695673842,
+        0.3063701911030039,
+        0.293348314088247,
+        0.25585231745452114,
+        0.27253413738121607
+      ],
+      "full_minus_setting_mean": 0.07308872862712182,
+      "full_minus_setting_fold_values": [
+        0.08657386725160038,
+        0.06638178078337154,
+        0.058641098675051295,
+        0.0546883339185284,
+        0.07802932445180588,
+        0.0733081388355829,
+        0.06146861536581938,
+        0.062024753858904214,
+        0.11159242664688035,
+        0.07817894648367385
+      ],
+      "folds": 10,
+      "disease_fold_records": 6781,
+      "unique_diseases": 1659
+    },
+    {
+      "condition": "retain_050",
+      "setting": "structure_lore",
+      "section": "all",
+      "metric": "NDCG@10",
+      "mean": 0.32000717919744315,
+      "std": 0.007865141961125123,
+      "fold_values": [
+        0.3172351216134915,
+        0.3340307051692596,
+        0.3197305472371925,
+        0.3191295374688456,
+        0.3105493214101899,
+        0.31483877481444306,
+        0.3255149823661687,
+        0.32280828776824977,
+        0.32786570730767844,
+        0.3083688068189123
+      ],
+      "full_minus_setting_mean": 0.0035992493003133676,
+      "full_minus_setting_fold_values": [
+        0.008164973740377945,
+        0.00512271126215047,
+        0.002065816181426927,
+        0.0026294236039278163,
+        0.003836759391636524,
+        -0.0026944261942699055,
+        0.0059184630544377725,
+        -0.00011103325031863731,
+        0.005671541586163342,
+        0.0053882636276014195
+      ],
+      "folds": 10,
+      "disease_fold_records": 33868,
+      "unique_diseases": 6554
+    },
+    {
+      "condition": "retain_050",
+      "setting": "structure_lore",
+      "section": "no_statement",
+      "metric": "NDCG@10",
+      "mean": 0.3241478162783804,
+      "std": 0.006741951157018587,
+      "fold_values": [
+        0.32502768026101564,
+        0.33755439410821125,
+        0.3225361604405562,
+        0.32964432933535553,
+        0.318520431417818,
+        0.3183750798227166,
+        0.32732288811475835,
+        0.3218694167423127,
+        0.3268752735362222,
+        0.3137525090048376
+      ],
+      "full_minus_setting_mean": 0.0005396444242517118,
+      "full_minus_setting_fold_values": [
+        0.004821416958757485,
+        0.000961261459305196,
+        -0.00048752535631885197,
+        0.0020733526130546354,
+        0.0002784176266946159,
+        -0.007339903971628259,
+        0.0038227792540251326,
+        -3.825293840609145e-05,
+        0.001199981053423227,
+        0.00010491754361002803
+      ],
+      "folds": 10,
+      "disease_fold_records": 29804,
+      "unique_diseases": 6010
+    },
+    {
+      "condition": "retain_050",
+      "setting": "structure_lore",
+      "section": "with_statement",
+      "metric": "NDCG@10",
+      "mean": 0.33292409273722223,
+      "std": 0.015672957777867987,
+      "fold_values": [
+        0.3145346254359668,
+        0.3467938116703785,
+        0.328613663170237,
+        0.317445177265446,
+        0.3178754945667796,
+        0.31932315348984885,
+        0.3530796783486974,
+        0.3564213273346068,
+        0.3396916653283596,
+        0.3354623307619015
+      ],
+      "full_minus_setting_mean": 0.014572448579493191,
+      "full_minus_setting_fold_values": [
+        0.02478615497595793,
+        0.016465598278359805,
+        0.009617056185199646,
+        0.002863269685010328,
+        0.017679951148585338,
+        0.01759775491311827,
+        0.014759128120125864,
+        -0.0010482593874555635,
+        0.027753078773041895,
+        0.015250753102988401
+      ],
+      "folds": 10,
+      "disease_fold_records": 6781,
+      "unique_diseases": 1659
+    },
+    {
+      "condition": "retain_100",
+      "setting": "full",
+      "section": "all",
+      "metric": "NDCG@10",
+      "mean": 0.4922728191752681,
+      "std": 0.0018626700077240379,
+      "fold_values": [
+        0.4920541920487673,
+        0.49363560217761976,
+        0.4913831217102566,
+        0.4936327851286962,
+        0.49162361449006,
+        0.4918973831856789,
+        0.49427120041841754,
+        0.4923323644914792,
+        0.48789813344351896,
+        0.4939997946581865
+      ],
+      "full_minus_setting_mean": 0.0,
+      "full_minus_setting_fold_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "folds": 10,
+      "disease_fold_records": 33868,
+      "unique_diseases": 6554
+    },
+    {
+      "condition": "retain_100",
+      "setting": "full",
+      "section": "no_statement",
+      "metric": "NDCG@10",
+      "mean": 0.5086685432852381,
+      "std": 0.003739212514919581,
+      "fold_values": [
+        0.5150646737551209,
+        0.5091256941885239,
+        0.5058310999268772,
+        0.5120901386267048,
+        0.5091591717995302,
+        0.5097417088371552,
+        0.5072351016202378,
+        0.507967295565714,
+        0.500908384833221,
+        0.5095621636992969
+      ],
+      "full_minus_setting_mean": 0.0,
+      "full_minus_setting_fold_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "folds": 10,
+      "disease_fold_records": 29804,
+      "unique_diseases": 6010
+    },
+    {
+      "condition": "retain_100",
+      "setting": "full",
+      "section": "with_statement",
+      "metric": "NDCG@10",
+      "mean": 0.4418209297889572,
+      "std": 0.013145566530555507,
+      "fold_values": [
+        0.4213203416360823,
+        0.4468219412361117,
+        0.4421272125031491,
+        0.43347527011736153,
+        0.43561416504345424,
+        0.4347794776658164,
+        0.4653402257814602,
+        0.4596254531538937,
+        0.4335663588061871,
+        0.4455388519460556
+      ],
+      "full_minus_setting_mean": 0.0,
+      "full_minus_setting_fold_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "folds": 10,
+      "disease_fold_records": 6781,
+      "unique_diseases": 1659
+    },
+    {
+      "condition": "retain_100",
+      "setting": "structure",
+      "section": "all",
+      "metric": "NDCG@10",
+      "mean": 0.4748252398356209,
+      "std": 0.003918805932527809,
+      "fold_values": [
+        0.48084461044746424,
+        0.4723438359778167,
+        0.4729050308195077,
+        0.47267514783374576,
+        0.4721578155842856,
+        0.4760925546454713,
+        0.468556407083813,
+        0.4747495006138297,
+        0.4773461352769129,
+        0.48058136007336233
+      ],
+      "full_minus_setting_mean": 0.017447579339647173,
+      "full_minus_setting_fold_values": [
+        0.011209581601303087,
+        0.021291766199803053,
+        0.01847809089074892,
+        0.020957637294950426,
+        0.01946579890577438,
+        0.015804828540207594,
+        0.025714793334604524,
+        0.017582863877649513,
+        0.01055199816660607,
+        0.013418434584824168
+      ],
+      "folds": 10,
+      "disease_fold_records": 33868,
+      "unique_diseases": 6554
+    },
+    {
+      "condition": "retain_100",
+      "setting": "structure",
+      "section": "no_statement",
+      "metric": "NDCG@10",
+      "mean": 0.498658037804157,
+      "std": 0.0058482690198751845,
+      "fold_values": [
+        0.5078920758092765,
+        0.49618791935811246,
+        0.4960134435359893,
+        0.5006204878152049,
+        0.4983299570195281,
+        0.49972031692288216,
+        0.48662375763177607,
+        0.496445690199866,
+        0.4986961065712433,
+        0.5060506231776914
+      ],
+      "full_minus_setting_mean": 0.01001050548108116,
+      "full_minus_setting_fold_values": [
+        0.00717259794584435,
+        0.012937774830411475,
+        0.009817656390887941,
+        0.011469650811499976,
+        0.010829214780002094,
+        0.010021391914273037,
+        0.020611343988461706,
+        0.011521605365847953,
+        0.0022122782619776737,
+        0.003511540521605405
+      ],
+      "folds": 10,
+      "disease_fold_records": 29804,
+      "unique_diseases": 6010
+    },
+    {
+      "condition": "retain_100",
+      "setting": "structure",
+      "section": "with_statement",
+      "metric": "NDCG@10",
+      "mean": 0.40574319889931093,
+      "std": 0.012411797936264927,
+      "fold_values": [
+        0.3952152124483684,
+        0.41506788117674026,
+        0.4002649196250476,
+        0.38337890732026014,
+        0.40346095897014367,
+        0.4071887684745078,
+        0.42349059526960553,
+        0.4230746707587645,
+        0.3998010801362536,
+        0.4064889948134178
+      ],
+      "full_minus_setting_mean": 0.03607773088964626,
+      "full_minus_setting_fold_values": [
+        0.026105129187713905,
+        0.031754060059371425,
+        0.041862292878101504,
+        0.05009636279710139,
+        0.03215320607331057,
+        0.027590709191308627,
+        0.041849630511854696,
+        0.03655078239512921,
+        0.03376527866993351,
+        0.039049857132637755
+      ],
+      "folds": 10,
+      "disease_fold_records": 6781,
+      "unique_diseases": 1659
+    },
+    {
+      "condition": "retain_100",
+      "setting": "structure_lore",
+      "section": "all",
+      "metric": "NDCG@10",
+      "mean": 0.4902672669896742,
+      "std": 0.0019027616133568453,
+      "fold_values": [
+        0.4896362853633781,
+        0.4917324356466672,
+        0.489507281672449,
+        0.49063029819936327,
+        0.4892212401217954,
+        0.4926326004567664,
+        0.49235007423894406,
+        0.4903071773773424,
+        0.4860062898883553,
+        0.4906489869316809
+      ],
+      "full_minus_setting_mean": 0.0020055521855938895,
+      "full_minus_setting_fold_values": [
+        0.002417906685389215,
+        0.0019031665309525714,
+        0.0018758400378076079,
+        0.003002486929332915,
+        0.0024023743682645704,
+        -0.000735217271087496,
+        0.0019211261794734869,
+        0.002025187114136795,
+        0.0018918435551636414,
+        0.003350807726505589
+      ],
+      "folds": 10,
+      "disease_fold_records": 33868,
+      "unique_diseases": 6554
+    },
+    {
+      "condition": "retain_100",
+      "setting": "structure_lore",
+      "section": "no_statement",
+      "metric": "NDCG@10",
+      "mean": 0.5093518841239649,
+      "std": 0.0033984747703097273,
+      "fold_values": [
+        0.5142736893967552,
+        0.5111133151897,
+        0.5064979431241928,
+        0.5123752037643808,
+        0.509423992446381,
+        0.511013352610325,
+        0.5082035617896666,
+        0.5084922784073617,
+        0.5020084699978091,
+        0.5101170345130773
+      ],
+      "full_minus_setting_mean": -0.000683340838726787,
+      "full_minus_setting_fold_values": [
+        0.000790984358365665,
+        -0.0019876210011761097,
+        -0.0006668431973155808,
+        -0.0002850651376760105,
+        -0.0002648206468508496,
+        -0.001271643773169795,
+        -0.0009684601694288641,
+        -0.0005249828416477031,
+        -0.0011000851645881493,
+        -0.0005548708137804725
+      ],
+      "folds": 10,
+      "disease_fold_records": 29804,
+      "unique_diseases": 6010
+    },
+    {
+      "condition": "retain_100",
+      "setting": "structure_lore",
+      "section": "with_statement",
+      "metric": "NDCG@10",
+      "mean": 0.4314215842896372,
+      "std": 0.012478679662103384,
+      "fold_values": [
+        0.4122754017361085,
+        0.4299738949005687,
+        0.42944832959049456,
+        0.4202201194267585,
+        0.4280387078109531,
+        0.4410523280733087,
+        0.4572385440891502,
+        0.4411440174020264,
+        0.4256754953606877,
+        0.4291490045063158
+      ],
+      "full_minus_setting_mean": 0.010399345499319968,
+      "full_minus_setting_fold_values": [
+        0.009044939899973792,
+        0.016848046335542988,
+        0.012678882912654565,
+        0.013255150690603013,
+        0.007575457232501137,
+        -0.006272850407492259,
+        0.008101681692310014,
+        0.01848143575186728,
+        0.007890863445499385,
+        0.016389847439739758
+      ],
+      "folds": 10,
+      "disease_fold_records": 6781,
+      "unique_diseases": 1659
+    }
+  ],
+  "fold_reports": [
+    {
+      "fold": 1,
+      "condition": "retain_100",
+      "setting": "structure",
+      "section": "all",
+      "diseases": 3354,
+      "metrics": {
+        "NDCG@10": 0.48084461044746424
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.011209581601303087
+      }
+    },
+    {
+      "fold": 1,
+      "condition": "retain_100",
+      "setting": "structure",
+      "section": "with_statement",
+      "diseases": 681,
+      "metrics": {
+        "NDCG@10": 0.3952152124483684
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.026105129187713905
+      }
+    },
+    {
+      "fold": 1,
+      "condition": "retain_100",
+      "setting": "structure",
+      "section": "no_statement",
+      "diseases": 2932,
+      "metrics": {
+        "NDCG@10": 0.5078920758092765
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.00717259794584435
+      }
+    },
+    {
+      "fold": 1,
+      "condition": "retain_100",
+      "setting": "structure_lore",
+      "section": "all",
+      "diseases": 3354,
+      "metrics": {
+        "NDCG@10": 0.4896362853633781
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.002417906685389215
+      }
+    },
+    {
+      "fold": 1,
+      "condition": "retain_100",
+      "setting": "structure_lore",
+      "section": "with_statement",
+      "diseases": 681,
+      "metrics": {
+        "NDCG@10": 0.4122754017361085
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.009044939899973792
+      }
+    },
+    {
+      "fold": 1,
+      "condition": "retain_100",
+      "setting": "structure_lore",
+      "section": "no_statement",
+      "diseases": 2932,
+      "metrics": {
+        "NDCG@10": 0.5142736893967552
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.000790984358365665
+      }
+    },
+    {
+      "fold": 1,
+      "condition": "retain_100",
+      "setting": "full",
+      "section": "all",
+      "diseases": 3354,
+      "metrics": {
+        "NDCG@10": 0.4920541920487673
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 1,
+      "condition": "retain_100",
+      "setting": "full",
+      "section": "with_statement",
+      "diseases": 681,
+      "metrics": {
+        "NDCG@10": 0.4213203416360823
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 1,
+      "condition": "retain_100",
+      "setting": "full",
+      "section": "no_statement",
+      "diseases": 2932,
+      "metrics": {
+        "NDCG@10": 0.5150646737551209
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 1,
+      "condition": "retain_050",
+      "setting": "structure",
+      "section": "all",
+      "diseases": 3354,
+      "metrics": {
+        "NDCG@10": 0.29478924253877675
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.030610852815092682
+      }
+    },
+    {
+      "fold": 1,
+      "condition": "retain_050",
+      "setting": "structure",
+      "section": "with_statement",
+      "diseases": 681,
+      "metrics": {
+        "NDCG@10": 0.2527469131603243
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.08657386725160038
+      }
+    },
+    {
+      "fold": 1,
+      "condition": "retain_050",
+      "setting": "structure",
+      "section": "no_statement",
+      "diseases": 2932,
+      "metrics": {
+        "NDCG@10": 0.316629669664628
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.013219427555145102
+      }
+    },
+    {
+      "fold": 1,
+      "condition": "retain_050",
+      "setting": "structure_lore",
+      "section": "all",
+      "diseases": 3354,
+      "metrics": {
+        "NDCG@10": 0.3172351216134915
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.008164973740377945
+      }
+    },
+    {
+      "fold": 1,
+      "condition": "retain_050",
+      "setting": "structure_lore",
+      "section": "with_statement",
+      "diseases": 681,
+      "metrics": {
+        "NDCG@10": 0.3145346254359668
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.02478615497595793
+      }
+    },
+    {
+      "fold": 1,
+      "condition": "retain_050",
+      "setting": "structure_lore",
+      "section": "no_statement",
+      "diseases": 2932,
+      "metrics": {
+        "NDCG@10": 0.32502768026101564
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.004821416958757485
+      }
+    },
+    {
+      "fold": 1,
+      "condition": "retain_050",
+      "setting": "full",
+      "section": "all",
+      "diseases": 3354,
+      "metrics": {
+        "NDCG@10": 0.32540009535386943
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 1,
+      "condition": "retain_050",
+      "setting": "full",
+      "section": "with_statement",
+      "diseases": 681,
+      "metrics": {
+        "NDCG@10": 0.3393207804119247
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 1,
+      "condition": "retain_050",
+      "setting": "full",
+      "section": "no_statement",
+      "diseases": 2932,
+      "metrics": {
+        "NDCG@10": 0.3298490972197731
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 1,
+      "condition": "retain_025",
+      "setting": "structure",
+      "section": "all",
+      "diseases": 3354,
+      "metrics": {
+        "NDCG@10": 0.11486170881730792
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.045071808528920204
+      }
+    },
+    {
+      "fold": 1,
+      "condition": "retain_025",
+      "setting": "structure",
+      "section": "with_statement",
+      "diseases": 681,
+      "metrics": {
+        "NDCG@10": 0.15480097271944812
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.12279195398783063
+      }
+    },
+    {
+      "fold": 1,
+      "condition": "retain_025",
+      "setting": "structure",
+      "section": "no_statement",
+      "diseases": 2932,
+      "metrics": {
+        "NDCG@10": 0.1221099187629199
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.017082951083387476
+      }
+    },
+    {
+      "fold": 1,
+      "condition": "retain_025",
+      "setting": "structure_lore",
+      "section": "all",
+      "diseases": 3354,
+      "metrics": {
+        "NDCG@10": 0.1543654323797321
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.005568084966496023
+      }
+    },
+    {
+      "fold": 1,
+      "condition": "retain_025",
+      "setting": "structure_lore",
+      "section": "with_statement",
+      "diseases": 681,
+      "metrics": {
+        "NDCG@10": 0.24718965673536347
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.03040326997191528
+      }
+    },
+    {
+      "fold": 1,
+      "condition": "retain_025",
+      "setting": "structure_lore",
+      "section": "no_statement",
+      "diseases": 2932,
+      "metrics": {
+        "NDCG@10": 0.1400625824690999
+      },
+      "full_minus_setting": {
+        "NDCG@10": -0.0008697126227925067
+      }
+    },
+    {
+      "fold": 1,
+      "condition": "retain_025",
+      "setting": "full",
+      "section": "all",
+      "diseases": 3354,
+      "metrics": {
+        "NDCG@10": 0.15993351734622813
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 1,
+      "condition": "retain_025",
+      "setting": "full",
+      "section": "with_statement",
+      "diseases": 681,
+      "metrics": {
+        "NDCG@10": 0.27759292670727875
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 1,
+      "condition": "retain_025",
+      "setting": "full",
+      "section": "no_statement",
+      "diseases": 2932,
+      "metrics": {
+        "NDCG@10": 0.13919286984630738
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 2,
+      "condition": "retain_100",
+      "setting": "structure",
+      "section": "all",
+      "diseases": 3357,
+      "metrics": {
+        "NDCG@10": 0.4723438359778167
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.021291766199803053
+      }
+    },
+    {
+      "fold": 2,
+      "condition": "retain_100",
+      "setting": "structure",
+      "section": "with_statement",
+      "diseases": 653,
+      "metrics": {
+        "NDCG@10": 0.41506788117674026
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.031754060059371425
+      }
+    },
+    {
+      "fold": 2,
+      "condition": "retain_100",
+      "setting": "structure",
+      "section": "no_statement",
+      "diseases": 2963,
+      "metrics": {
+        "NDCG@10": 0.49618791935811246
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.012937774830411475
+      }
+    },
+    {
+      "fold": 2,
+      "condition": "retain_100",
+      "setting": "structure_lore",
+      "section": "all",
+      "diseases": 3357,
+      "metrics": {
+        "NDCG@10": 0.4917324356466672
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0019031665309525714
+      }
+    },
+    {
+      "fold": 2,
+      "condition": "retain_100",
+      "setting": "structure_lore",
+      "section": "with_statement",
+      "diseases": 653,
+      "metrics": {
+        "NDCG@10": 0.4299738949005687
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.016848046335542988
+      }
+    },
+    {
+      "fold": 2,
+      "condition": "retain_100",
+      "setting": "structure_lore",
+      "section": "no_statement",
+      "diseases": 2963,
+      "metrics": {
+        "NDCG@10": 0.5111133151897
+      },
+      "full_minus_setting": {
+        "NDCG@10": -0.0019876210011761097
+      }
+    },
+    {
+      "fold": 2,
+      "condition": "retain_100",
+      "setting": "full",
+      "section": "all",
+      "diseases": 3357,
+      "metrics": {
+        "NDCG@10": 0.49363560217761976
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 2,
+      "condition": "retain_100",
+      "setting": "full",
+      "section": "with_statement",
+      "diseases": 653,
+      "metrics": {
+        "NDCG@10": 0.4468219412361117
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 2,
+      "condition": "retain_100",
+      "setting": "full",
+      "section": "no_statement",
+      "diseases": 2963,
+      "metrics": {
+        "NDCG@10": 0.5091256941885239
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 2,
+      "condition": "retain_050",
+      "setting": "structure",
+      "section": "all",
+      "diseases": 3357,
+      "metrics": {
+        "NDCG@10": 0.302157958505
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.03699545792641007
+      }
+    },
+    {
+      "fold": 2,
+      "condition": "retain_050",
+      "setting": "structure",
+      "section": "with_statement",
+      "diseases": 653,
+      "metrics": {
+        "NDCG@10": 0.29687762916536675
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.06638178078337154
+      }
+    },
+    {
+      "fold": 2,
+      "condition": "retain_050",
+      "setting": "structure",
+      "section": "no_statement",
+      "diseases": 2963,
+      "metrics": {
+        "NDCG@10": 0.3174737154716678
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.021041940095848644
+      }
+    },
+    {
+      "fold": 2,
+      "condition": "retain_050",
+      "setting": "structure_lore",
+      "section": "all",
+      "diseases": 3357,
+      "metrics": {
+        "NDCG@10": 0.3340307051692596
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.00512271126215047
+      }
+    },
+    {
+      "fold": 2,
+      "condition": "retain_050",
+      "setting": "structure_lore",
+      "section": "with_statement",
+      "diseases": 653,
+      "metrics": {
+        "NDCG@10": 0.3467938116703785
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.016465598278359805
+      }
+    },
+    {
+      "fold": 2,
+      "condition": "retain_050",
+      "setting": "structure_lore",
+      "section": "no_statement",
+      "diseases": 2963,
+      "metrics": {
+        "NDCG@10": 0.33755439410821125
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.000961261459305196
+      }
+    },
+    {
+      "fold": 2,
+      "condition": "retain_050",
+      "setting": "full",
+      "section": "all",
+      "diseases": 3357,
+      "metrics": {
+        "NDCG@10": 0.33915341643141006
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 2,
+      "condition": "retain_050",
+      "setting": "full",
+      "section": "with_statement",
+      "diseases": 653,
+      "metrics": {
+        "NDCG@10": 0.3632594099487383
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 2,
+      "condition": "retain_050",
+      "setting": "full",
+      "section": "no_statement",
+      "diseases": 2963,
+      "metrics": {
+        "NDCG@10": 0.33851565556751645
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 2,
+      "condition": "retain_025",
+      "setting": "structure",
+      "section": "all",
+      "diseases": 3357,
+      "metrics": {
+        "NDCG@10": 0.11672128091290115
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.04590284392106095
+      }
+    },
+    {
+      "fold": 2,
+      "condition": "retain_025",
+      "setting": "structure",
+      "section": "with_statement",
+      "diseases": 653,
+      "metrics": {
+        "NDCG@10": 0.1592258947910553
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.10240472617742752
+      }
+    },
+    {
+      "fold": 2,
+      "condition": "retain_025",
+      "setting": "structure",
+      "section": "no_statement",
+      "diseases": 2963,
+      "metrics": {
+        "NDCG@10": 0.12263766452939935
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.022651093450815882
+      }
+    },
+    {
+      "fold": 2,
+      "condition": "retain_025",
+      "setting": "structure_lore",
+      "section": "all",
+      "diseases": 3357,
+      "metrics": {
+        "NDCG@10": 0.15467563511058904
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.007948489723373059
+      }
+    },
+    {
+      "fold": 2,
+      "condition": "retain_025",
+      "setting": "structure_lore",
+      "section": "with_statement",
+      "diseases": 653,
+      "metrics": {
+        "NDCG@10": 0.24311367798147543
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0185169429870074
+      }
+    },
+    {
+      "fold": 2,
+      "condition": "retain_025",
+      "setting": "structure_lore",
+      "section": "no_statement",
+      "diseases": 2963,
+      "metrics": {
+        "NDCG@10": 0.14178026872026406
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0035084892599511752
+      }
+    },
+    {
+      "fold": 2,
+      "condition": "retain_025",
+      "setting": "full",
+      "section": "all",
+      "diseases": 3357,
+      "metrics": {
+        "NDCG@10": 0.1626241248339621
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 2,
+      "condition": "retain_025",
+      "setting": "full",
+      "section": "with_statement",
+      "diseases": 653,
+      "metrics": {
+        "NDCG@10": 0.26163062096848283
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 2,
+      "condition": "retain_025",
+      "setting": "full",
+      "section": "no_statement",
+      "diseases": 2963,
+      "metrics": {
+        "NDCG@10": 0.14528875798021523
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 3,
+      "condition": "retain_100",
+      "setting": "structure",
+      "section": "all",
+      "diseases": 3377,
+      "metrics": {
+        "NDCG@10": 0.4729050308195077
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.01847809089074892
+      }
+    },
+    {
+      "fold": 3,
+      "condition": "retain_100",
+      "setting": "structure",
+      "section": "with_statement",
+      "diseases": 675,
+      "metrics": {
+        "NDCG@10": 0.4002649196250476
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.041862292878101504
+      }
+    },
+    {
+      "fold": 3,
+      "condition": "retain_100",
+      "setting": "structure",
+      "section": "no_statement",
+      "diseases": 2973,
+      "metrics": {
+        "NDCG@10": 0.4960134435359893
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.009817656390887941
+      }
+    },
+    {
+      "fold": 3,
+      "condition": "retain_100",
+      "setting": "structure_lore",
+      "section": "all",
+      "diseases": 3377,
+      "metrics": {
+        "NDCG@10": 0.489507281672449
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0018758400378076079
+      }
+    },
+    {
+      "fold": 3,
+      "condition": "retain_100",
+      "setting": "structure_lore",
+      "section": "with_statement",
+      "diseases": 675,
+      "metrics": {
+        "NDCG@10": 0.42944832959049456
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.012678882912654565
+      }
+    },
+    {
+      "fold": 3,
+      "condition": "retain_100",
+      "setting": "structure_lore",
+      "section": "no_statement",
+      "diseases": 2973,
+      "metrics": {
+        "NDCG@10": 0.5064979431241928
+      },
+      "full_minus_setting": {
+        "NDCG@10": -0.0006668431973155808
+      }
+    },
+    {
+      "fold": 3,
+      "condition": "retain_100",
+      "setting": "full",
+      "section": "all",
+      "diseases": 3377,
+      "metrics": {
+        "NDCG@10": 0.4913831217102566
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 3,
+      "condition": "retain_100",
+      "setting": "full",
+      "section": "with_statement",
+      "diseases": 675,
+      "metrics": {
+        "NDCG@10": 0.4421272125031491
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 3,
+      "condition": "retain_100",
+      "setting": "full",
+      "section": "no_statement",
+      "diseases": 2973,
+      "metrics": {
+        "NDCG@10": 0.5058310999268772
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 3,
+      "condition": "retain_050",
+      "setting": "structure",
+      "section": "all",
+      "diseases": 3377,
+      "metrics": {
+        "NDCG@10": 0.2961996179081424
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.025596745510477026
+      }
+    },
+    {
+      "fold": 3,
+      "condition": "retain_050",
+      "setting": "structure",
+      "section": "with_statement",
+      "diseases": 675,
+      "metrics": {
+        "NDCG@10": 0.27958962068038534
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.058641098675051295
+      }
+    },
+    {
+      "fold": 3,
+      "condition": "retain_050",
+      "setting": "structure",
+      "section": "no_statement",
+      "diseases": 2973,
+      "metrics": {
+        "NDCG@10": 0.3098414531625127
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.012207181921724652
+      }
+    },
+    {
+      "fold": 3,
+      "condition": "retain_050",
+      "setting": "structure_lore",
+      "section": "all",
+      "diseases": 3377,
+      "metrics": {
+        "NDCG@10": 0.3197305472371925
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.002065816181426927
+      }
+    },
+    {
+      "fold": 3,
+      "condition": "retain_050",
+      "setting": "structure_lore",
+      "section": "with_statement",
+      "diseases": 675,
+      "metrics": {
+        "NDCG@10": 0.328613663170237
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.009617056185199646
+      }
+    },
+    {
+      "fold": 3,
+      "condition": "retain_050",
+      "setting": "structure_lore",
+      "section": "no_statement",
+      "diseases": 2973,
+      "metrics": {
+        "NDCG@10": 0.3225361604405562
+      },
+      "full_minus_setting": {
+        "NDCG@10": -0.00048752535631885197
+      }
+    },
+    {
+      "fold": 3,
+      "condition": "retain_050",
+      "setting": "full",
+      "section": "all",
+      "diseases": 3377,
+      "metrics": {
+        "NDCG@10": 0.32179636341861945
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 3,
+      "condition": "retain_050",
+      "setting": "full",
+      "section": "with_statement",
+      "diseases": 675,
+      "metrics": {
+        "NDCG@10": 0.33823071935543664
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 3,
+      "condition": "retain_050",
+      "setting": "full",
+      "section": "no_statement",
+      "diseases": 2973,
+      "metrics": {
+        "NDCG@10": 0.32204863508423737
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 3,
+      "condition": "retain_025",
+      "setting": "structure",
+      "section": "all",
+      "diseases": 3377,
+      "metrics": {
+        "NDCG@10": 0.11629137470743377
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.04377269541814087
+      }
+    },
+    {
+      "fold": 3,
+      "condition": "retain_025",
+      "setting": "structure",
+      "section": "with_statement",
+      "diseases": 675,
+      "metrics": {
+        "NDCG@10": 0.17133333994824929
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.1155329490603913
+      }
+    },
+    {
+      "fold": 3,
+      "condition": "retain_025",
+      "setting": "structure",
+      "section": "no_statement",
+      "diseases": 2973,
+      "metrics": {
+        "NDCG@10": 0.12095764240475433
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.020838159092973554
+      }
+    },
+    {
+      "fold": 3,
+      "condition": "retain_025",
+      "setting": "structure_lore",
+      "section": "all",
+      "diseases": 3377,
+      "metrics": {
+        "NDCG@10": 0.15340744149811095
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.00665662862746369
+      }
+    },
+    {
+      "fold": 3,
+      "condition": "retain_025",
+      "setting": "structure_lore",
+      "section": "with_statement",
+      "diseases": 675,
+      "metrics": {
+        "NDCG@10": 0.2461326544005845
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.040733634608056096
+      }
+    },
+    {
+      "fold": 3,
+      "condition": "retain_025",
+      "setting": "structure_lore",
+      "section": "no_statement",
+      "diseases": 2973,
+      "metrics": {
+        "NDCG@10": 0.1403316885164248
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.001464112981303084
+      }
+    },
+    {
+      "fold": 3,
+      "condition": "retain_025",
+      "setting": "full",
+      "section": "all",
+      "diseases": 3377,
+      "metrics": {
+        "NDCG@10": 0.16006407012557464
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 3,
+      "condition": "retain_025",
+      "setting": "full",
+      "section": "with_statement",
+      "diseases": 675,
+      "metrics": {
+        "NDCG@10": 0.2868662890086406
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 3,
+      "condition": "retain_025",
+      "setting": "full",
+      "section": "no_statement",
+      "diseases": 2973,
+      "metrics": {
+        "NDCG@10": 0.14179580149772789
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 4,
+      "condition": "retain_100",
+      "setting": "structure",
+      "section": "all",
+      "diseases": 3419,
+      "metrics": {
+        "NDCG@10": 0.47267514783374576
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.020957637294950426
+      }
+    },
+    {
+      "fold": 4,
+      "condition": "retain_100",
+      "setting": "structure",
+      "section": "with_statement",
+      "diseases": 695,
+      "metrics": {
+        "NDCG@10": 0.38337890732026014
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.05009636279710139
+      }
+    },
+    {
+      "fold": 4,
+      "condition": "retain_100",
+      "setting": "structure",
+      "section": "no_statement",
+      "diseases": 3003,
+      "metrics": {
+        "NDCG@10": 0.5006204878152049
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.011469650811499976
+      }
+    },
+    {
+      "fold": 4,
+      "condition": "retain_100",
+      "setting": "structure_lore",
+      "section": "all",
+      "diseases": 3419,
+      "metrics": {
+        "NDCG@10": 0.49063029819936327
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.003002486929332915
+      }
+    },
+    {
+      "fold": 4,
+      "condition": "retain_100",
+      "setting": "structure_lore",
+      "section": "with_statement",
+      "diseases": 695,
+      "metrics": {
+        "NDCG@10": 0.4202201194267585
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.013255150690603013
+      }
+    },
+    {
+      "fold": 4,
+      "condition": "retain_100",
+      "setting": "structure_lore",
+      "section": "no_statement",
+      "diseases": 3003,
+      "metrics": {
+        "NDCG@10": 0.5123752037643808
+      },
+      "full_minus_setting": {
+        "NDCG@10": -0.0002850651376760105
+      }
+    },
+    {
+      "fold": 4,
+      "condition": "retain_100",
+      "setting": "full",
+      "section": "all",
+      "diseases": 3419,
+      "metrics": {
+        "NDCG@10": 0.4936327851286962
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 4,
+      "condition": "retain_100",
+      "setting": "full",
+      "section": "with_statement",
+      "diseases": 695,
+      "metrics": {
+        "NDCG@10": 0.43347527011736153
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 4,
+      "condition": "retain_100",
+      "setting": "full",
+      "section": "no_statement",
+      "diseases": 3003,
+      "metrics": {
+        "NDCG@10": 0.5120901386267048
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 4,
+      "condition": "retain_050",
+      "setting": "structure",
+      "section": "all",
+      "diseases": 3419,
+      "metrics": {
+        "NDCG@10": 0.2882669203649275
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.033492040707845894
+      }
+    },
+    {
+      "fold": 4,
+      "condition": "retain_050",
+      "setting": "structure",
+      "section": "with_statement",
+      "diseases": 695,
+      "metrics": {
+        "NDCG@10": 0.26562011303192795
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0546883339185284
+      }
+    },
+    {
+      "fold": 4,
+      "condition": "retain_050",
+      "setting": "structure",
+      "section": "no_statement",
+      "diseases": 3003,
+      "metrics": {
+        "NDCG@10": 0.3085577551660477
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.02315992678236245
+      }
+    },
+    {
+      "fold": 4,
+      "condition": "retain_050",
+      "setting": "structure_lore",
+      "section": "all",
+      "diseases": 3419,
+      "metrics": {
+        "NDCG@10": 0.3191295374688456
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0026294236039278163
+      }
+    },
+    {
+      "fold": 4,
+      "condition": "retain_050",
+      "setting": "structure_lore",
+      "section": "with_statement",
+      "diseases": 695,
+      "metrics": {
+        "NDCG@10": 0.317445177265446
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.002863269685010328
+      }
+    },
+    {
+      "fold": 4,
+      "condition": "retain_050",
+      "setting": "structure_lore",
+      "section": "no_statement",
+      "diseases": 3003,
+      "metrics": {
+        "NDCG@10": 0.32964432933535553
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0020733526130546354
+      }
+    },
+    {
+      "fold": 4,
+      "condition": "retain_050",
+      "setting": "full",
+      "section": "all",
+      "diseases": 3419,
+      "metrics": {
+        "NDCG@10": 0.3217589610727734
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 4,
+      "condition": "retain_050",
+      "setting": "full",
+      "section": "with_statement",
+      "diseases": 695,
+      "metrics": {
+        "NDCG@10": 0.32030844695045635
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 4,
+      "condition": "retain_050",
+      "setting": "full",
+      "section": "no_statement",
+      "diseases": 3003,
+      "metrics": {
+        "NDCG@10": 0.33171768194841017
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 4,
+      "condition": "retain_025",
+      "setting": "structure",
+      "section": "all",
+      "diseases": 3419,
+      "metrics": {
+        "NDCG@10": 0.10618182575955165
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.045437937154869934
+      }
+    },
+    {
+      "fold": 4,
+      "condition": "retain_025",
+      "setting": "structure",
+      "section": "with_statement",
+      "diseases": 695,
+      "metrics": {
+        "NDCG@10": 0.1543728603520498
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.08332825647588868
+      }
+    },
+    {
+      "fold": 4,
+      "condition": "retain_025",
+      "setting": "structure",
+      "section": "no_statement",
+      "diseases": 3003,
+      "metrics": {
+        "NDCG@10": 0.1143282031451293
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.028676172097755095
+      }
+    },
+    {
+      "fold": 4,
+      "condition": "retain_025",
+      "setting": "structure_lore",
+      "section": "all",
+      "diseases": 3419,
+      "metrics": {
+        "NDCG@10": 0.14901774149187272
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.002602021422548867
+      }
+    },
+    {
+      "fold": 4,
+      "condition": "retain_025",
+      "setting": "structure_lore",
+      "section": "with_statement",
+      "diseases": 695,
+      "metrics": {
+        "NDCG@10": 0.23164678010573486
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.006054336722203624
+      }
+    },
+    {
+      "fold": 4,
+      "condition": "retain_025",
+      "setting": "structure_lore",
+      "section": "no_statement",
+      "diseases": 3003,
+      "metrics": {
+        "NDCG@10": 0.14040832949127022
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.002596045751614179
+      }
+    },
+    {
+      "fold": 4,
+      "condition": "retain_025",
+      "setting": "full",
+      "section": "all",
+      "diseases": 3419,
+      "metrics": {
+        "NDCG@10": 0.15161976291442159
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 4,
+      "condition": "retain_025",
+      "setting": "full",
+      "section": "with_statement",
+      "diseases": 695,
+      "metrics": {
+        "NDCG@10": 0.23770111682793849
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 4,
+      "condition": "retain_025",
+      "setting": "full",
+      "section": "no_statement",
+      "diseases": 3003,
+      "metrics": {
+        "NDCG@10": 0.1430043752428844
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 5,
+      "condition": "retain_100",
+      "setting": "structure",
+      "section": "all",
+      "diseases": 3369,
+      "metrics": {
+        "NDCG@10": 0.4721578155842856
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.01946579890577438
+      }
+    },
+    {
+      "fold": 5,
+      "condition": "retain_100",
+      "setting": "structure",
+      "section": "with_statement",
+      "diseases": 690,
+      "metrics": {
+        "NDCG@10": 0.40346095897014367
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.03215320607331057
+      }
+    },
+    {
+      "fold": 5,
+      "condition": "retain_100",
+      "setting": "structure",
+      "section": "no_statement",
+      "diseases": 2950,
+      "metrics": {
+        "NDCG@10": 0.4983299570195281
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.010829214780002094
+      }
+    },
+    {
+      "fold": 5,
+      "condition": "retain_100",
+      "setting": "structure_lore",
+      "section": "all",
+      "diseases": 3369,
+      "metrics": {
+        "NDCG@10": 0.4892212401217954
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0024023743682645704
+      }
+    },
+    {
+      "fold": 5,
+      "condition": "retain_100",
+      "setting": "structure_lore",
+      "section": "with_statement",
+      "diseases": 690,
+      "metrics": {
+        "NDCG@10": 0.4280387078109531
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.007575457232501137
+      }
+    },
+    {
+      "fold": 5,
+      "condition": "retain_100",
+      "setting": "structure_lore",
+      "section": "no_statement",
+      "diseases": 2950,
+      "metrics": {
+        "NDCG@10": 0.509423992446381
+      },
+      "full_minus_setting": {
+        "NDCG@10": -0.0002648206468508496
+      }
+    },
+    {
+      "fold": 5,
+      "condition": "retain_100",
+      "setting": "full",
+      "section": "all",
+      "diseases": 3369,
+      "metrics": {
+        "NDCG@10": 0.49162361449006
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 5,
+      "condition": "retain_100",
+      "setting": "full",
+      "section": "with_statement",
+      "diseases": 690,
+      "metrics": {
+        "NDCG@10": 0.43561416504345424
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 5,
+      "condition": "retain_100",
+      "setting": "full",
+      "section": "no_statement",
+      "diseases": 2950,
+      "metrics": {
+        "NDCG@10": 0.5091591717995302
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 5,
+      "condition": "retain_050",
+      "setting": "structure",
+      "section": "all",
+      "diseases": 3369,
+      "metrics": {
+        "NDCG@10": 0.2794007322439345
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.03498534855789193
+      }
+    },
+    {
+      "fold": 5,
+      "condition": "retain_050",
+      "setting": "structure",
+      "section": "with_statement",
+      "diseases": 690,
+      "metrics": {
+        "NDCG@10": 0.25752612126355906
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.07802932445180588
+      }
+    },
+    {
+      "fold": 5,
+      "condition": "retain_050",
+      "setting": "structure",
+      "section": "no_statement",
+      "diseases": 2950,
+      "metrics": {
+        "NDCG@10": 0.30001069877012265
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.01878815027438996
+      }
+    },
+    {
+      "fold": 5,
+      "condition": "retain_050",
+      "setting": "structure_lore",
+      "section": "all",
+      "diseases": 3369,
+      "metrics": {
+        "NDCG@10": 0.3105493214101899
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.003836759391636524
+      }
+    },
+    {
+      "fold": 5,
+      "condition": "retain_050",
+      "setting": "structure_lore",
+      "section": "with_statement",
+      "diseases": 690,
+      "metrics": {
+        "NDCG@10": 0.3178754945667796
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.017679951148585338
+      }
+    },
+    {
+      "fold": 5,
+      "condition": "retain_050",
+      "setting": "structure_lore",
+      "section": "no_statement",
+      "diseases": 2950,
+      "metrics": {
+        "NDCG@10": 0.318520431417818
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0002784176266946159
+      }
+    },
+    {
+      "fold": 5,
+      "condition": "retain_050",
+      "setting": "full",
+      "section": "all",
+      "diseases": 3369,
+      "metrics": {
+        "NDCG@10": 0.31438608080182645
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 5,
+      "condition": "retain_050",
+      "setting": "full",
+      "section": "with_statement",
+      "diseases": 690,
+      "metrics": {
+        "NDCG@10": 0.33555544571536494
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 5,
+      "condition": "retain_050",
+      "setting": "full",
+      "section": "no_statement",
+      "diseases": 2950,
+      "metrics": {
+        "NDCG@10": 0.3187988490445126
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 5,
+      "condition": "retain_025",
+      "setting": "structure",
+      "section": "all",
+      "diseases": 3369,
+      "metrics": {
+        "NDCG@10": 0.11378314429843231
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.05161898174164514
+      }
+    },
+    {
+      "fold": 5,
+      "condition": "retain_025",
+      "setting": "structure",
+      "section": "with_statement",
+      "diseases": 690,
+      "metrics": {
+        "NDCG@10": 0.1500957323004284
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.10500702676108933
+      }
+    },
+    {
+      "fold": 5,
+      "condition": "retain_025",
+      "setting": "structure",
+      "section": "no_statement",
+      "diseases": 2950,
+      "metrics": {
+        "NDCG@10": 0.12248221657422559
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.027005337929311757
+      }
+    },
+    {
+      "fold": 5,
+      "condition": "retain_025",
+      "setting": "structure_lore",
+      "section": "all",
+      "diseases": 3369,
+      "metrics": {
+        "NDCG@10": 0.1577013483766154
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.007700777663462055
+      }
+    },
+    {
+      "fold": 5,
+      "condition": "retain_025",
+      "setting": "structure_lore",
+      "section": "with_statement",
+      "diseases": 690,
+      "metrics": {
+        "NDCG@10": 0.22612908022556769
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.028973678835950062
+      }
+    },
+    {
+      "fold": 5,
+      "condition": "retain_025",
+      "setting": "structure_lore",
+      "section": "no_statement",
+      "diseases": 2950,
+      "metrics": {
+        "NDCG@10": 0.14848622016220753
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0010013343413298181
+      }
+    },
+    {
+      "fold": 5,
+      "condition": "retain_025",
+      "setting": "full",
+      "section": "all",
+      "diseases": 3369,
+      "metrics": {
+        "NDCG@10": 0.16540212604007745
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 5,
+      "condition": "retain_025",
+      "setting": "full",
+      "section": "with_statement",
+      "diseases": 690,
+      "metrics": {
+        "NDCG@10": 0.25510275906151775
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 5,
+      "condition": "retain_025",
+      "setting": "full",
+      "section": "no_statement",
+      "diseases": 2950,
+      "metrics": {
+        "NDCG@10": 0.14948755450353735
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 6,
+      "condition": "retain_100",
+      "setting": "structure",
+      "section": "all",
+      "diseases": 3424,
+      "metrics": {
+        "NDCG@10": 0.4760925546454713
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.015804828540207594
+      }
+    },
+    {
+      "fold": 6,
+      "condition": "retain_100",
+      "setting": "structure",
+      "section": "with_statement",
+      "diseases": 689,
+      "metrics": {
+        "NDCG@10": 0.4071887684745078
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.027590709191308627
+      }
+    },
+    {
+      "fold": 6,
+      "condition": "retain_100",
+      "setting": "structure",
+      "section": "no_statement",
+      "diseases": 3011,
+      "metrics": {
+        "NDCG@10": 0.49972031692288216
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.010021391914273037
+      }
+    },
+    {
+      "fold": 6,
+      "condition": "retain_100",
+      "setting": "structure_lore",
+      "section": "all",
+      "diseases": 3424,
+      "metrics": {
+        "NDCG@10": 0.4926326004567664
+      },
+      "full_minus_setting": {
+        "NDCG@10": -0.000735217271087496
+      }
+    },
+    {
+      "fold": 6,
+      "condition": "retain_100",
+      "setting": "structure_lore",
+      "section": "with_statement",
+      "diseases": 689,
+      "metrics": {
+        "NDCG@10": 0.4410523280733087
+      },
+      "full_minus_setting": {
+        "NDCG@10": -0.006272850407492259
+      }
+    },
+    {
+      "fold": 6,
+      "condition": "retain_100",
+      "setting": "structure_lore",
+      "section": "no_statement",
+      "diseases": 3011,
+      "metrics": {
+        "NDCG@10": 0.511013352610325
+      },
+      "full_minus_setting": {
+        "NDCG@10": -0.001271643773169795
+      }
+    },
+    {
+      "fold": 6,
+      "condition": "retain_100",
+      "setting": "full",
+      "section": "all",
+      "diseases": 3424,
+      "metrics": {
+        "NDCG@10": 0.4918973831856789
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 6,
+      "condition": "retain_100",
+      "setting": "full",
+      "section": "with_statement",
+      "diseases": 689,
+      "metrics": {
+        "NDCG@10": 0.4347794776658164
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 6,
+      "condition": "retain_100",
+      "setting": "full",
+      "section": "no_statement",
+      "diseases": 3011,
+      "metrics": {
+        "NDCG@10": 0.5097417088371552
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 6,
+      "condition": "retain_050",
+      "setting": "structure",
+      "section": "all",
+      "diseases": 3424,
+      "metrics": {
+        "NDCG@10": 0.2904283481508375
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.02171600046933564
+      }
+    },
+    {
+      "fold": 6,
+      "condition": "retain_050",
+      "setting": "structure",
+      "section": "with_statement",
+      "diseases": 689,
+      "metrics": {
+        "NDCG@10": 0.2636127695673842
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0733081388355829
+      }
+    },
+    {
+      "fold": 6,
+      "condition": "retain_050",
+      "setting": "structure",
+      "section": "no_statement",
+      "diseases": 3011,
+      "metrics": {
+        "NDCG@10": 0.3066670494451565
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.004368126405931871
+      }
+    },
+    {
+      "fold": 6,
+      "condition": "retain_050",
+      "setting": "structure_lore",
+      "section": "all",
+      "diseases": 3424,
+      "metrics": {
+        "NDCG@10": 0.31483877481444306
+      },
+      "full_minus_setting": {
+        "NDCG@10": -0.0026944261942699055
+      }
+    },
+    {
+      "fold": 6,
+      "condition": "retain_050",
+      "setting": "structure_lore",
+      "section": "with_statement",
+      "diseases": 689,
+      "metrics": {
+        "NDCG@10": 0.31932315348984885
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.01759775491311827
+      }
+    },
+    {
+      "fold": 6,
+      "condition": "retain_050",
+      "setting": "structure_lore",
+      "section": "no_statement",
+      "diseases": 3011,
+      "metrics": {
+        "NDCG@10": 0.3183750798227166
+      },
+      "full_minus_setting": {
+        "NDCG@10": -0.007339903971628259
+      }
+    },
+    {
+      "fold": 6,
+      "condition": "retain_050",
+      "setting": "full",
+      "section": "all",
+      "diseases": 3424,
+      "metrics": {
+        "NDCG@10": 0.31214434862017315
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 6,
+      "condition": "retain_050",
+      "setting": "full",
+      "section": "with_statement",
+      "diseases": 689,
+      "metrics": {
+        "NDCG@10": 0.3369209084029671
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 6,
+      "condition": "retain_050",
+      "setting": "full",
+      "section": "no_statement",
+      "diseases": 3011,
+      "metrics": {
+        "NDCG@10": 0.31103517585108836
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 6,
+      "condition": "retain_025",
+      "setting": "structure",
+      "section": "all",
+      "diseases": 3424,
+      "metrics": {
+        "NDCG@10": 0.09999732451508928
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.05284548331545172
+      }
+    },
+    {
+      "fold": 6,
+      "condition": "retain_025",
+      "setting": "structure",
+      "section": "with_statement",
+      "diseases": 689,
+      "metrics": {
+        "NDCG@10": 0.1537629656572186
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.12730057448436366
+      }
+    },
+    {
+      "fold": 6,
+      "condition": "retain_025",
+      "setting": "structure",
+      "section": "no_statement",
+      "diseases": 3011,
+      "metrics": {
+        "NDCG@10": 0.10504650566641553
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.025537582629994213
+      }
+    },
+    {
+      "fold": 6,
+      "condition": "retain_025",
+      "setting": "structure_lore",
+      "section": "all",
+      "diseases": 3424,
+      "metrics": {
+        "NDCG@10": 0.14433515717316248
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.008507650657378518
+      }
+    },
+    {
+      "fold": 6,
+      "condition": "retain_025",
+      "setting": "structure_lore",
+      "section": "with_statement",
+      "diseases": 689,
+      "metrics": {
+        "NDCG@10": 0.2501879542724165
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.030875585869165723
+      }
+    },
+    {
+      "fold": 6,
+      "condition": "retain_025",
+      "setting": "structure_lore",
+      "section": "no_statement",
+      "diseases": 3011,
+      "metrics": {
+        "NDCG@10": 0.12873414004467315
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.001849948251736594
+      }
+    },
+    {
+      "fold": 6,
+      "condition": "retain_025",
+      "setting": "full",
+      "section": "all",
+      "diseases": 3424,
+      "metrics": {
+        "NDCG@10": 0.152842807830541
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 6,
+      "condition": "retain_025",
+      "setting": "full",
+      "section": "with_statement",
+      "diseases": 689,
+      "metrics": {
+        "NDCG@10": 0.28106354014158225
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 6,
+      "condition": "retain_025",
+      "setting": "full",
+      "section": "no_statement",
+      "diseases": 3011,
+      "metrics": {
+        "NDCG@10": 0.13058408829640974
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 7,
+      "condition": "retain_100",
+      "setting": "structure",
+      "section": "all",
+      "diseases": 3382,
+      "metrics": {
+        "NDCG@10": 0.468556407083813
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.025714793334604524
+      }
+    },
+    {
+      "fold": 7,
+      "condition": "retain_100",
+      "setting": "structure",
+      "section": "with_statement",
+      "diseases": 658,
+      "metrics": {
+        "NDCG@10": 0.42349059526960553
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.041849630511854696
+      }
+    },
+    {
+      "fold": 7,
+      "condition": "retain_100",
+      "setting": "structure",
+      "section": "no_statement",
+      "diseases": 2996,
+      "metrics": {
+        "NDCG@10": 0.48662375763177607
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.020611343988461706
+      }
+    },
+    {
+      "fold": 7,
+      "condition": "retain_100",
+      "setting": "structure_lore",
+      "section": "all",
+      "diseases": 3382,
+      "metrics": {
+        "NDCG@10": 0.49235007423894406
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0019211261794734869
+      }
+    },
+    {
+      "fold": 7,
+      "condition": "retain_100",
+      "setting": "structure_lore",
+      "section": "with_statement",
+      "diseases": 658,
+      "metrics": {
+        "NDCG@10": 0.4572385440891502
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.008101681692310014
+      }
+    },
+    {
+      "fold": 7,
+      "condition": "retain_100",
+      "setting": "structure_lore",
+      "section": "no_statement",
+      "diseases": 2996,
+      "metrics": {
+        "NDCG@10": 0.5082035617896666
+      },
+      "full_minus_setting": {
+        "NDCG@10": -0.0009684601694288641
+      }
+    },
+    {
+      "fold": 7,
+      "condition": "retain_100",
+      "setting": "full",
+      "section": "all",
+      "diseases": 3382,
+      "metrics": {
+        "NDCG@10": 0.49427120041841754
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 7,
+      "condition": "retain_100",
+      "setting": "full",
+      "section": "with_statement",
+      "diseases": 658,
+      "metrics": {
+        "NDCG@10": 0.4653402257814602
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 7,
+      "condition": "retain_100",
+      "setting": "full",
+      "section": "no_statement",
+      "diseases": 2996,
+      "metrics": {
+        "NDCG@10": 0.5072351016202378
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 7,
+      "condition": "retain_050",
+      "setting": "structure",
+      "section": "all",
+      "diseases": 3382,
+      "metrics": {
+        "NDCG@10": 0.2965690073811983
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.034864438039408197
+      }
+    },
+    {
+      "fold": 7,
+      "condition": "retain_050",
+      "setting": "structure",
+      "section": "with_statement",
+      "diseases": 658,
+      "metrics": {
+        "NDCG@10": 0.3063701911030039
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.06146861536581938
+      }
+    },
+    {
+      "fold": 7,
+      "condition": "retain_050",
+      "setting": "structure",
+      "section": "no_statement",
+      "diseases": 2996,
+      "metrics": {
+        "NDCG@10": 0.310105098725594
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.021040568643189483
+      }
+    },
+    {
+      "fold": 7,
+      "condition": "retain_050",
+      "setting": "structure_lore",
+      "section": "all",
+      "diseases": 3382,
+      "metrics": {
+        "NDCG@10": 0.3255149823661687
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0059184630544377725
+      }
+    },
+    {
+      "fold": 7,
+      "condition": "retain_050",
+      "setting": "structure_lore",
+      "section": "with_statement",
+      "diseases": 658,
+      "metrics": {
+        "NDCG@10": 0.3530796783486974
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.014759128120125864
+      }
+    },
+    {
+      "fold": 7,
+      "condition": "retain_050",
+      "setting": "structure_lore",
+      "section": "no_statement",
+      "diseases": 2996,
+      "metrics": {
+        "NDCG@10": 0.32732288811475835
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0038227792540251326
+      }
+    },
+    {
+      "fold": 7,
+      "condition": "retain_050",
+      "setting": "full",
+      "section": "all",
+      "diseases": 3382,
+      "metrics": {
+        "NDCG@10": 0.3314334454206065
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 7,
+      "condition": "retain_050",
+      "setting": "full",
+      "section": "with_statement",
+      "diseases": 658,
+      "metrics": {
+        "NDCG@10": 0.3678388064688233
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 7,
+      "condition": "retain_050",
+      "setting": "full",
+      "section": "no_statement",
+      "diseases": 2996,
+      "metrics": {
+        "NDCG@10": 0.3311456673687835
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 7,
+      "condition": "retain_025",
+      "setting": "structure",
+      "section": "all",
+      "diseases": 3382,
+      "metrics": {
+        "NDCG@10": 0.11036130680988747
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.04169297264906359
+      }
+    },
+    {
+      "fold": 7,
+      "condition": "retain_025",
+      "setting": "structure",
+      "section": "with_statement",
+      "diseases": 658,
+      "metrics": {
+        "NDCG@10": 0.17027673274055363
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.09724295515549233
+      }
+    },
+    {
+      "fold": 7,
+      "condition": "retain_025",
+      "setting": "structure",
+      "section": "no_statement",
+      "diseases": 2996,
+      "metrics": {
+        "NDCG@10": 0.11347313250706315
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.02079206636478298
+      }
+    },
+    {
+      "fold": 7,
+      "condition": "retain_025",
+      "setting": "structure_lore",
+      "section": "all",
+      "diseases": 3382,
+      "metrics": {
+        "NDCG@10": 0.14758909492658143
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0044651845323696315
+      }
+    },
+    {
+      "fold": 7,
+      "condition": "retain_025",
+      "setting": "structure_lore",
+      "section": "with_statement",
+      "diseases": 658,
+      "metrics": {
+        "NDCG@10": 0.25631496451559127
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.011204723380454695
+      }
+    },
+    {
+      "fold": 7,
+      "condition": "retain_025",
+      "setting": "structure_lore",
+      "section": "no_statement",
+      "diseases": 2996,
+      "metrics": {
+        "NDCG@10": 0.13244871990022625
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0018164789716198781
+      }
+    },
+    {
+      "fold": 7,
+      "condition": "retain_025",
+      "setting": "full",
+      "section": "all",
+      "diseases": 3382,
+      "metrics": {
+        "NDCG@10": 0.15205427945895106
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 7,
+      "condition": "retain_025",
+      "setting": "full",
+      "section": "with_statement",
+      "diseases": 658,
+      "metrics": {
+        "NDCG@10": 0.26751968789604597
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 7,
+      "condition": "retain_025",
+      "setting": "full",
+      "section": "no_statement",
+      "diseases": 2996,
+      "metrics": {
+        "NDCG@10": 0.13426519887184613
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 8,
+      "condition": "retain_100",
+      "setting": "structure",
+      "section": "all",
+      "diseases": 3409,
+      "metrics": {
+        "NDCG@10": 0.4747495006138297
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.017582863877649513
+      }
+    },
+    {
+      "fold": 8,
+      "condition": "retain_100",
+      "setting": "structure",
+      "section": "with_statement",
+      "diseases": 687,
+      "metrics": {
+        "NDCG@10": 0.4230746707587645
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.03655078239512921
+      }
+    },
+    {
+      "fold": 8,
+      "condition": "retain_100",
+      "setting": "structure",
+      "section": "no_statement",
+      "diseases": 2988,
+      "metrics": {
+        "NDCG@10": 0.496445690199866
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.011521605365847953
+      }
+    },
+    {
+      "fold": 8,
+      "condition": "retain_100",
+      "setting": "structure_lore",
+      "section": "all",
+      "diseases": 3409,
+      "metrics": {
+        "NDCG@10": 0.4903071773773424
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.002025187114136795
+      }
+    },
+    {
+      "fold": 8,
+      "condition": "retain_100",
+      "setting": "structure_lore",
+      "section": "with_statement",
+      "diseases": 687,
+      "metrics": {
+        "NDCG@10": 0.4411440174020264
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.01848143575186728
+      }
+    },
+    {
+      "fold": 8,
+      "condition": "retain_100",
+      "setting": "structure_lore",
+      "section": "no_statement",
+      "diseases": 2988,
+      "metrics": {
+        "NDCG@10": 0.5084922784073617
+      },
+      "full_minus_setting": {
+        "NDCG@10": -0.0005249828416477031
+      }
+    },
+    {
+      "fold": 8,
+      "condition": "retain_100",
+      "setting": "full",
+      "section": "all",
+      "diseases": 3409,
+      "metrics": {
+        "NDCG@10": 0.4923323644914792
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 8,
+      "condition": "retain_100",
+      "setting": "full",
+      "section": "with_statement",
+      "diseases": 687,
+      "metrics": {
+        "NDCG@10": 0.4596254531538937
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 8,
+      "condition": "retain_100",
+      "setting": "full",
+      "section": "no_statement",
+      "diseases": 2988,
+      "metrics": {
+        "NDCG@10": 0.507967295565714
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 8,
+      "condition": "retain_050",
+      "setting": "structure",
+      "section": "all",
+      "diseases": 3409,
+      "metrics": {
+        "NDCG@10": 0.29118187604283785
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.03151537847509328
+      }
+    },
+    {
+      "fold": 8,
+      "condition": "retain_050",
+      "setting": "structure",
+      "section": "with_statement",
+      "diseases": 687,
+      "metrics": {
+        "NDCG@10": 0.293348314088247
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.062024753858904214
+      }
+    },
+    {
+      "fold": 8,
+      "condition": "retain_050",
+      "setting": "structure",
+      "section": "no_statement",
+      "diseases": 2988,
+      "metrics": {
+        "NDCG@10": 0.304979793440581
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.01685137036332557
+      }
+    },
+    {
+      "fold": 8,
+      "condition": "retain_050",
+      "setting": "structure_lore",
+      "section": "all",
+      "diseases": 3409,
+      "metrics": {
+        "NDCG@10": 0.32280828776824977
+      },
+      "full_minus_setting": {
+        "NDCG@10": -0.00011103325031863731
+      }
+    },
+    {
+      "fold": 8,
+      "condition": "retain_050",
+      "setting": "structure_lore",
+      "section": "with_statement",
+      "diseases": 687,
+      "metrics": {
+        "NDCG@10": 0.3564213273346068
+      },
+      "full_minus_setting": {
+        "NDCG@10": -0.0010482593874555635
+      }
+    },
+    {
+      "fold": 8,
+      "condition": "retain_050",
+      "setting": "structure_lore",
+      "section": "no_statement",
+      "diseases": 2988,
+      "metrics": {
+        "NDCG@10": 0.3218694167423127
+      },
+      "full_minus_setting": {
+        "NDCG@10": -3.825293840609145e-05
+      }
+    },
+    {
+      "fold": 8,
+      "condition": "retain_050",
+      "setting": "full",
+      "section": "all",
+      "diseases": 3409,
+      "metrics": {
+        "NDCG@10": 0.32269725451793113
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 8,
+      "condition": "retain_050",
+      "setting": "full",
+      "section": "with_statement",
+      "diseases": 687,
+      "metrics": {
+        "NDCG@10": 0.35537306794715123
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 8,
+      "condition": "retain_050",
+      "setting": "full",
+      "section": "no_statement",
+      "diseases": 2988,
+      "metrics": {
+        "NDCG@10": 0.3218311638039066
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 8,
+      "condition": "retain_025",
+      "setting": "structure",
+      "section": "all",
+      "diseases": 3409,
+      "metrics": {
+        "NDCG@10": 0.11131263033746573
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.04301241478014174
+      }
+    },
+    {
+      "fold": 8,
+      "condition": "retain_025",
+      "setting": "structure",
+      "section": "with_statement",
+      "diseases": 687,
+      "metrics": {
+        "NDCG@10": 0.15829473057179427
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.10942975981655406
+      }
+    },
+    {
+      "fold": 8,
+      "condition": "retain_025",
+      "setting": "structure",
+      "section": "no_statement",
+      "diseases": 2988,
+      "metrics": {
+        "NDCG@10": 0.12045650490569
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.015673301415856586
+      }
+    },
+    {
+      "fold": 8,
+      "condition": "retain_025",
+      "setting": "structure_lore",
+      "section": "all",
+      "diseases": 3409,
+      "metrics": {
+        "NDCG@10": 0.14473199235765935
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.009593052759948123
+      }
+    },
+    {
+      "fold": 8,
+      "condition": "retain_025",
+      "setting": "structure_lore",
+      "section": "with_statement",
+      "diseases": 687,
+      "metrics": {
+        "NDCG@10": 0.23769830304855138
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.03002618733979695
+      }
+    },
+    {
+      "fold": 8,
+      "condition": "retain_025",
+      "setting": "structure_lore",
+      "section": "no_statement",
+      "diseases": 2988,
+      "metrics": {
+        "NDCG@10": 0.13262299403444325
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.003506812287103339
+      }
+    },
+    {
+      "fold": 8,
+      "condition": "retain_025",
+      "setting": "full",
+      "section": "all",
+      "diseases": 3409,
+      "metrics": {
+        "NDCG@10": 0.15432504511760747
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 8,
+      "condition": "retain_025",
+      "setting": "full",
+      "section": "with_statement",
+      "diseases": 687,
+      "metrics": {
+        "NDCG@10": 0.26772449038834834
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 8,
+      "condition": "retain_025",
+      "setting": "full",
+      "section": "no_statement",
+      "diseases": 2988,
+      "metrics": {
+        "NDCG@10": 0.1361298063215466
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 9,
+      "condition": "retain_100",
+      "setting": "structure",
+      "section": "all",
+      "diseases": 3416,
+      "metrics": {
+        "NDCG@10": 0.4773461352769129
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.01055199816660607
+      }
+    },
+    {
+      "fold": 9,
+      "condition": "retain_100",
+      "setting": "structure",
+      "section": "with_statement",
+      "diseases": 675,
+      "metrics": {
+        "NDCG@10": 0.3998010801362536
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.03376527866993351
+      }
+    },
+    {
+      "fold": 9,
+      "condition": "retain_100",
+      "setting": "structure",
+      "section": "no_statement",
+      "diseases": 3022,
+      "metrics": {
+        "NDCG@10": 0.4986961065712433
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0022122782619776737
+      }
+    },
+    {
+      "fold": 9,
+      "condition": "retain_100",
+      "setting": "structure_lore",
+      "section": "all",
+      "diseases": 3416,
+      "metrics": {
+        "NDCG@10": 0.4860062898883553
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0018918435551636414
+      }
+    },
+    {
+      "fold": 9,
+      "condition": "retain_100",
+      "setting": "structure_lore",
+      "section": "with_statement",
+      "diseases": 675,
+      "metrics": {
+        "NDCG@10": 0.4256754953606877
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.007890863445499385
+      }
+    },
+    {
+      "fold": 9,
+      "condition": "retain_100",
+      "setting": "structure_lore",
+      "section": "no_statement",
+      "diseases": 3022,
+      "metrics": {
+        "NDCG@10": 0.5020084699978091
+      },
+      "full_minus_setting": {
+        "NDCG@10": -0.0011000851645881493
+      }
+    },
+    {
+      "fold": 9,
+      "condition": "retain_100",
+      "setting": "full",
+      "section": "all",
+      "diseases": 3416,
+      "metrics": {
+        "NDCG@10": 0.48789813344351896
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 9,
+      "condition": "retain_100",
+      "setting": "full",
+      "section": "with_statement",
+      "diseases": 675,
+      "metrics": {
+        "NDCG@10": 0.4335663588061871
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 9,
+      "condition": "retain_100",
+      "setting": "full",
+      "section": "no_statement",
+      "diseases": 3022,
+      "metrics": {
+        "NDCG@10": 0.500908384833221
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 9,
+      "condition": "retain_050",
+      "setting": "structure",
+      "section": "all",
+      "diseases": 3416,
+      "metrics": {
+        "NDCG@10": 0.29928857807997455
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.03424867081386723
+      }
+    },
+    {
+      "fold": 9,
+      "condition": "retain_050",
+      "setting": "structure",
+      "section": "with_statement",
+      "diseases": 675,
+      "metrics": {
+        "NDCG@10": 0.25585231745452114
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.11159242664688035
+      }
+    },
+    {
+      "fold": 9,
+      "condition": "retain_050",
+      "setting": "structure",
+      "section": "no_statement",
+      "diseases": 3022,
+      "metrics": {
+        "NDCG@10": 0.3164117905365546
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.011663464053090822
+      }
+    },
+    {
+      "fold": 9,
+      "condition": "retain_050",
+      "setting": "structure_lore",
+      "section": "all",
+      "diseases": 3416,
+      "metrics": {
+        "NDCG@10": 0.32786570730767844
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.005671541586163342
+      }
+    },
+    {
+      "fold": 9,
+      "condition": "retain_050",
+      "setting": "structure_lore",
+      "section": "with_statement",
+      "diseases": 675,
+      "metrics": {
+        "NDCG@10": 0.3396916653283596
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.027753078773041895
+      }
+    },
+    {
+      "fold": 9,
+      "condition": "retain_050",
+      "setting": "structure_lore",
+      "section": "no_statement",
+      "diseases": 3022,
+      "metrics": {
+        "NDCG@10": 0.3268752735362222
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.001199981053423227
+      }
+    },
+    {
+      "fold": 9,
+      "condition": "retain_050",
+      "setting": "full",
+      "section": "all",
+      "diseases": 3416,
+      "metrics": {
+        "NDCG@10": 0.3335372488938418
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 9,
+      "condition": "retain_050",
+      "setting": "full",
+      "section": "with_statement",
+      "diseases": 675,
+      "metrics": {
+        "NDCG@10": 0.3674447441014015
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 9,
+      "condition": "retain_050",
+      "setting": "full",
+      "section": "no_statement",
+      "diseases": 3022,
+      "metrics": {
+        "NDCG@10": 0.3280752545896454
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 9,
+      "condition": "retain_025",
+      "setting": "structure",
+      "section": "all",
+      "diseases": 3416,
+      "metrics": {
+        "NDCG@10": 0.11396820217624695
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.04015754108433611
+      }
+    },
+    {
+      "fold": 9,
+      "condition": "retain_025",
+      "setting": "structure",
+      "section": "with_statement",
+      "diseases": 675,
+      "metrics": {
+        "NDCG@10": 0.1621510105797078
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.12121077780484976
+      }
+    },
+    {
+      "fold": 9,
+      "condition": "retain_025",
+      "setting": "structure",
+      "section": "no_statement",
+      "diseases": 3022,
+      "metrics": {
+        "NDCG@10": 0.12002160319813866
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.014244285124758019
+      }
+    },
+    {
+      "fold": 9,
+      "condition": "retain_025",
+      "setting": "structure_lore",
+      "section": "all",
+      "diseases": 3416,
+      "metrics": {
+        "NDCG@10": 0.1478517098702144
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.006274033390368666
+      }
+    },
+    {
+      "fold": 9,
+      "condition": "retain_025",
+      "setting": "structure_lore",
+      "section": "with_statement",
+      "diseases": 675,
+      "metrics": {
+        "NDCG@10": 0.2412689973356631
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.04209279104889446
+      }
+    },
+    {
+      "fold": 9,
+      "condition": "retain_025",
+      "setting": "structure_lore",
+      "section": "no_statement",
+      "diseases": 3022,
+      "metrics": {
+        "NDCG@10": 0.13474877194081666
+      },
+      "full_minus_setting": {
+        "NDCG@10": -0.00048288361791998247
+      }
+    },
+    {
+      "fold": 9,
+      "condition": "retain_025",
+      "setting": "full",
+      "section": "all",
+      "diseases": 3416,
+      "metrics": {
+        "NDCG@10": 0.15412574326058306
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 9,
+      "condition": "retain_025",
+      "setting": "full",
+      "section": "with_statement",
+      "diseases": 675,
+      "metrics": {
+        "NDCG@10": 0.28336178838455756
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 9,
+      "condition": "retain_025",
+      "setting": "full",
+      "section": "no_statement",
+      "diseases": 3022,
+      "metrics": {
+        "NDCG@10": 0.13426588832289668
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 10,
+      "condition": "retain_100",
+      "setting": "structure",
+      "section": "all",
+      "diseases": 3361,
+      "metrics": {
+        "NDCG@10": 0.48058136007336233
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.013418434584824168
+      }
+    },
+    {
+      "fold": 10,
+      "condition": "retain_100",
+      "setting": "structure",
+      "section": "with_statement",
+      "diseases": 678,
+      "metrics": {
+        "NDCG@10": 0.4064889948134178
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.039049857132637755
+      }
+    },
+    {
+      "fold": 10,
+      "condition": "retain_100",
+      "setting": "structure",
+      "section": "no_statement",
+      "diseases": 2966,
+      "metrics": {
+        "NDCG@10": 0.5060506231776914
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.003511540521605405
+      }
+    },
+    {
+      "fold": 10,
+      "condition": "retain_100",
+      "setting": "structure_lore",
+      "section": "all",
+      "diseases": 3361,
+      "metrics": {
+        "NDCG@10": 0.4906489869316809
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.003350807726505589
+      }
+    },
+    {
+      "fold": 10,
+      "condition": "retain_100",
+      "setting": "structure_lore",
+      "section": "with_statement",
+      "diseases": 678,
+      "metrics": {
+        "NDCG@10": 0.4291490045063158
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.016389847439739758
+      }
+    },
+    {
+      "fold": 10,
+      "condition": "retain_100",
+      "setting": "structure_lore",
+      "section": "no_statement",
+      "diseases": 2966,
+      "metrics": {
+        "NDCG@10": 0.5101170345130773
+      },
+      "full_minus_setting": {
+        "NDCG@10": -0.0005548708137804725
+      }
+    },
+    {
+      "fold": 10,
+      "condition": "retain_100",
+      "setting": "full",
+      "section": "all",
+      "diseases": 3361,
+      "metrics": {
+        "NDCG@10": 0.4939997946581865
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 10,
+      "condition": "retain_100",
+      "setting": "full",
+      "section": "with_statement",
+      "diseases": 678,
+      "metrics": {
+        "NDCG@10": 0.4455388519460556
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 10,
+      "condition": "retain_100",
+      "setting": "full",
+      "section": "no_statement",
+      "diseases": 2966,
+      "metrics": {
+        "NDCG@10": 0.5095621636992969
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 10,
+      "condition": "retain_050",
+      "setting": "structure",
+      "section": "all",
+      "diseases": 3361,
+      "metrics": {
+        "NDCG@10": 0.2832937664453926
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.030463304001121128
+      }
+    },
+    {
+      "fold": 10,
+      "condition": "retain_050",
+      "setting": "structure",
+      "section": "with_statement",
+      "diseases": 678,
+      "metrics": {
+        "NDCG@10": 0.27253413738121607
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.07817894648367385
+      }
+    },
+    {
+      "fold": 10,
+      "condition": "retain_050",
+      "setting": "structure",
+      "section": "no_statement",
+      "diseases": 2966,
+      "metrics": {
+        "NDCG@10": 0.30352862108591383
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.010328805462533786
+      }
+    },
+    {
+      "fold": 10,
+      "condition": "retain_050",
+      "setting": "structure_lore",
+      "section": "all",
+      "diseases": 3361,
+      "metrics": {
+        "NDCG@10": 0.3083688068189123
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0053882636276014195
+      }
+    },
+    {
+      "fold": 10,
+      "condition": "retain_050",
+      "setting": "structure_lore",
+      "section": "with_statement",
+      "diseases": 678,
+      "metrics": {
+        "NDCG@10": 0.3354623307619015
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.015250753102988401
+      }
+    },
+    {
+      "fold": 10,
+      "condition": "retain_050",
+      "setting": "structure_lore",
+      "section": "no_statement",
+      "diseases": 2966,
+      "metrics": {
+        "NDCG@10": 0.3137525090048376
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.00010491754361002803
+      }
+    },
+    {
+      "fold": 10,
+      "condition": "retain_050",
+      "setting": "full",
+      "section": "all",
+      "diseases": 3361,
+      "metrics": {
+        "NDCG@10": 0.31375707044651374
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 10,
+      "condition": "retain_050",
+      "setting": "full",
+      "section": "with_statement",
+      "diseases": 678,
+      "metrics": {
+        "NDCG@10": 0.3507130838648899
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 10,
+      "condition": "retain_050",
+      "setting": "full",
+      "section": "no_statement",
+      "diseases": 2966,
+      "metrics": {
+        "NDCG@10": 0.3138574265484476
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 10,
+      "condition": "retain_025",
+      "setting": "structure",
+      "section": "all",
+      "diseases": 3361,
+      "metrics": {
+        "NDCG@10": 0.11582756510865143
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.051006214416762966
+      }
+    },
+    {
+      "fold": 10,
+      "condition": "retain_025",
+      "setting": "structure",
+      "section": "with_statement",
+      "diseases": 678,
+      "metrics": {
+        "NDCG@10": 0.149372350391224
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.13043578829948646
+      }
+    },
+    {
+      "fold": 10,
+      "condition": "retain_025",
+      "setting": "structure",
+      "section": "no_statement",
+      "diseases": 2966,
+      "metrics": {
+        "NDCG@10": 0.12836906712315205
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.02299454369786244
+      }
+    },
+    {
+      "fold": 10,
+      "condition": "retain_025",
+      "setting": "structure_lore",
+      "section": "all",
+      "diseases": 3361,
+      "metrics": {
+        "NDCG@10": 0.16129068215194642
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.005543097373467976
+      }
+    },
+    {
+      "fold": 10,
+      "condition": "retain_025",
+      "setting": "structure_lore",
+      "section": "with_statement",
+      "diseases": 678,
+      "metrics": {
+        "NDCG@10": 0.24770707833243827
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.032101060358272204
+      }
+    },
+    {
+      "fold": 10,
+      "condition": "retain_025",
+      "setting": "structure_lore",
+      "section": "no_statement",
+      "diseases": 2966,
+      "metrics": {
+        "NDCG@10": 0.15039969753573565
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.000963913285278839
+      }
+    },
+    {
+      "fold": 10,
+      "condition": "retain_025",
+      "setting": "full",
+      "section": "all",
+      "diseases": 3361,
+      "metrics": {
+        "NDCG@10": 0.1668337795254144
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 10,
+      "condition": "retain_025",
+      "setting": "full",
+      "section": "with_statement",
+      "diseases": 678,
+      "metrics": {
+        "NDCG@10": 0.2798081386907105
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    },
+    {
+      "fold": 10,
+      "condition": "retain_025",
+      "setting": "full",
+      "section": "no_statement",
+      "diseases": 2966,
+      "metrics": {
+        "NDCG@10": 0.1513636108210145
+      },
+      "full_minus_setting": {
+        "NDCG@10": 0.0
+      }
+    }
+  ],
+  "raw_ranks_sha256": {
+    "fold_01/retain_100/disease_ranks.jsonl": "536ae2bd52f009209336c1d9e25c8a796b7bb345cf180140c391e803c8ac15cc",
+    "fold_01/retain_050/disease_ranks.jsonl": "bd53bc663dacf4fdb9f92070e92f6a2b662450b9f5b23077a48449ad16120dbd",
+    "fold_01/retain_025/disease_ranks.jsonl": "93109cdeb65c39c3d6728509a27e117dd989940b2db0db449f43f992eca1ed51",
+    "fold_02/retain_100/disease_ranks.jsonl": "f237e88f54b0be5b7f974d7f0ed1547fc487d17b9420e19ddeb794c5a69d4196",
+    "fold_02/retain_050/disease_ranks.jsonl": "a10473050dfc73e58085af943e87201efbcc5ac3b6d3e0bfc7d9392d39b7da12",
+    "fold_02/retain_025/disease_ranks.jsonl": "f174f7e7c2edf8b236cac3e61b33ea74269e7508d797449b3b0a2710bd464ff5",
+    "fold_03/retain_100/disease_ranks.jsonl": "5079760aa0c26785b9a72f5a405a856ef023dbd68bda7324337aa33c35b200d6",
+    "fold_03/retain_050/disease_ranks.jsonl": "2b72e2e5d7873cb536dc31e630b8874f9254c6acb734f470c12d3077fa08f750",
+    "fold_03/retain_025/disease_ranks.jsonl": "1a97e5642dfa2aa4d6cdaa34de0bacc3a99ae3e401bf751a4a98fa9619d63ae2",
+    "fold_04/retain_100/disease_ranks.jsonl": "2509739df3029af25b28e6aaaaf3fb084bd1ff09197ca10ad203f01ca8e5eebc",
+    "fold_04/retain_050/disease_ranks.jsonl": "03e046ad5c80d0add5c6094adc2cb1915163a6da84b3f1dd5db4da015762e121",
+    "fold_04/retain_025/disease_ranks.jsonl": "d0b0b57ab7462fcf933f651d4313389817c0662e3b95fecb3ac857ec136d58be",
+    "fold_05/retain_100/disease_ranks.jsonl": "656afc3d37b91b213dc7af8f1cd6882177c14c0a071d72d1ebdae6760ecb6c43",
+    "fold_05/retain_050/disease_ranks.jsonl": "d2fcfae422a6674b3e54924f1cb911c9a763fab6bf585940a84a27a0754515ac",
+    "fold_05/retain_025/disease_ranks.jsonl": "44ea5b46efe70cf9c7b7cd606ff12e7e24a463d5c9bde917da9c4ac4ef60b028",
+    "fold_06/retain_100/disease_ranks.jsonl": "0ba414d67145374f8c8fbc11c4e6b0b2dc421a35d3a235998a95b9308adbb28f",
+    "fold_06/retain_050/disease_ranks.jsonl": "c1c6e27b970cfe98a847cbf4fdc4325b96d9f92f20d5564d9539203c44969f46",
+    "fold_06/retain_025/disease_ranks.jsonl": "3087c25fa9552914bec84386421a0d004c2cadb58856bec22431f42a1d11263c",
+    "fold_07/retain_100/disease_ranks.jsonl": "15995348e477a119c41672a385fa651fde24743b5358365f0d07b4b0f98375bc",
+    "fold_07/retain_050/disease_ranks.jsonl": "102f707743d1d710b611e905b9b6757f28a530c0c0db31dded833d21aa1ff3af",
+    "fold_07/retain_025/disease_ranks.jsonl": "732ba8caa154a43bbcf49d3b83ccd1e3caac43144e40275e353d579050fc88a8",
+    "fold_08/retain_100/disease_ranks.jsonl": "b48670a8033ab1c46311df9ef1093c9bae47d1e6ba00b287d9b92dccba087e43",
+    "fold_08/retain_050/disease_ranks.jsonl": "9ed796afd3977316bc71ded70ae7904c0298755833677794530bf6d0acb32892",
+    "fold_08/retain_025/disease_ranks.jsonl": "3e2c31ce9094af3a892df202b3fc4cbe985f4fa3acbdcf3a3e401406a4a16bcc",
+    "fold_09/retain_100/disease_ranks.jsonl": "74ea384b7d30db0b3dc95aaa419493084a0b3ad990075a44265cc878aa8161f0",
+    "fold_09/retain_050/disease_ranks.jsonl": "0e91a6eafe18fb62c8cc8a08668ab14111870ca1818f8330103b066ca3f46e5c",
+    "fold_09/retain_025/disease_ranks.jsonl": "bb499b63d1b51c03afe077ccfff60b4fdcebc1c2f5a6f17d05ebce6615a29e81",
+    "fold_10/retain_100/disease_ranks.jsonl": "24f204f771d0137df4fb6be111d7b8d489147f030d75090e6868924ba159ae40",
+    "fold_10/retain_050/disease_ranks.jsonl": "03dec008c78b7ec3075aee96bd41c5d68cb02b2821594070c4d446f1715767d5",
+    "fold_10/retain_025/disease_ranks.jsonl": "90482e7f1b429849a1111369a073e7ed724416738d40300714a92efde0a4e3f6"
+  },
+  "source_summary_sha256": "d3f5e98cd0a1a7126d44c3a0234ca9f34c0f81d354caaefb9e7b140cbb29361d",
+  "source_manifest_sha256": "a6435c170c50031573e9051a8c171e0a957e74ec30713cae7cc20c9afae66249",
+  "analysis_source_sha256": "2cdb038716bd969bebec27f5b77dd0056a37dbdbf56692a3c3959bbd027a4f35",
+  "validation": "recomputed AP, MRR, P@1, R@10 match each archived condition and subgroup"
+}

@@ -1,0 +1,59 @@
+{
+  "method": "BLANT-Predict",
+  "completed_folds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "metrics": {
+    "AP": {
+      "mean": 0.324062467489152,
+      "std": 0.0035252887514320035
+    },
+    "NDCG@10": {
+      "mean": 0.3739236368414084,
+      "std": 0.004384831107729174
+    },
+    "MRR": {
+      "mean": 0.44889141075415673,
+      "std": 0.006089010341764929
+    },
+    "P@1": {
+      "mean": 0.3578883147604799,
+      "std": 0.005847723111296908
+    },
+    "R@10": {
+      "mean": 0.42682199790484426,
+      "std": 0.005650154629800412
+    },
+    "HR@10": {
+      "mean": 0.6236057021441768,
+      "std": 0.008802028097841601
+    }
+  },
+  "metric_sources": {
+    "AP": "results/baselines/blant_predict/fold_metrics.csv",
+    "NDCG@10": "results/baselines/blant_predict/fold_metrics.csv",
+    "MRR": "results/baselines/blant_predict/fold_metrics.csv",
+    "P@1": "results/baselines/blant_predict/fold_metrics.csv",
+    "R@10": "results/baselines/blant_predict/fold_metrics.csv",
+    "HR@10": "results/baselines/blant_predict/fold_metrics.csv"
+  },
+  "evaluation_provenance": "Six metrics from the same archived formal CV10 experiment.",
+  "historical_metric_sources": {
+    "AP": "results/recent_baselines/blant_predict_k4_v1/ae44347e9725f49e7415/summary.json",
+    "NDCG@10": "results/recent_baselines/blant_predict_k4_v1/ae44347e9725f49e7415/summary.json",
+    "MRR": "results/recent_baselines/blant_predict_k4_v1/ae44347e9725f49e7415/summary.json",
+    "P@1": "results/recent_baselines/blant_predict_k4_v1/ae44347e9725f49e7415/summary.json",
+    "R@10": "results/recent_baselines/blant_predict_k4_v1/ae44347e9725f49e7415/summary.json",
+    "HR@10": "results/recent_baselines/blant_predict_k4_v1/ae44347e9725f49e7415/summary.json"
+  },
+  "result_detail": "Compact per-fold metric table; original AP and NDCG run provenance retained separately."
+}

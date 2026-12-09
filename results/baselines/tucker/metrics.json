@@ -1,0 +1,59 @@
+{
+  "method": "TuckER",
+  "completed_folds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "metrics": {
+    "AP": {
+      "mean": 0.292370134976343,
+      "std": 0.0023527316133498187
+    },
+    "NDCG@10": {
+      "mean": 0.33626390099808406,
+      "std": 0.002633905319312871
+    },
+    "MRR": {
+      "mean": 0.4091222701856667,
+      "std": 0.00427562742120221
+    },
+    "P@1": {
+      "mean": 0.32814303064807515,
+      "std": 0.004760382472792535
+    },
+    "R@10": {
+      "mean": 0.3827336858869925,
+      "std": 0.0038907883548452947
+    },
+    "HR@10": {
+      "mean": 0.5673415163981554,
+      "std": 0.004619386996593172
+    }
+  },
+  "metric_sources": {
+    "AP": "results/baselines/tucker/fold_metrics.csv",
+    "NDCG@10": "results/baselines/tucker/fold_metrics.csv",
+    "MRR": "results/baselines/tucker/fold_metrics.csv",
+    "P@1": "results/baselines/tucker/fold_metrics.csv",
+    "R@10": "results/baselines/tucker/fold_metrics.csv",
+    "HR@10": "results/baselines/tucker/fold_metrics.csv"
+  },
+  "evaluation_provenance": "NEW_TRAINING_NDCG_ONLY_DO_NOT_MERGE_WITH_OLD_AP; keep AP and independent NDCG evaluation provenance separate.",
+  "historical_metric_sources": {
+    "AP": "results/baselines/legacy/tucker_adam.json",
+    "NDCG@10": "results/ndcg_newrun_tucker_adam/tucker_adam/summary.json",
+    "MRR": "results/baselines/legacy/tucker_adam.json",
+    "P@1": "results/baselines/legacy/tucker_adam.json",
+    "R@10": "results/baselines/legacy/tucker_adam.json",
+    "HR@10": "results/baselines/legacy/tucker_adam.json"
+  },
+  "result_detail": "Compact per-fold metric table; original AP and NDCG run provenance retained separately."
+}

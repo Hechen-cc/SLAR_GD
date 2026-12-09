@@ -1,0 +1,341 @@
+{
+  "model": "blant_predict_k4",
+  "protocol": "hergepred_official_cv10",
+  "contract_sha256": "ae44347e9725f49e74159f6844bd2696def0a24e736b82bf98f2ae054feaaec4",
+  "status": "complete",
+  "publication_ready": true,
+  "folds_completed": 10,
+  "completed_fold_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "summary": {
+    "AP": {
+      "mean": 0.324062467489152,
+      "std": 0.0035252887514320035,
+      "fold_values": [
+        0.325230699836149,
+        0.32489463034565863,
+        0.3256586018636374,
+        0.32115597708166677,
+        0.3254500523340677,
+        0.3277309880045855,
+        0.3274358563457496,
+        0.3263800699060092,
+        0.3175508522224938,
+        0.31913694695150235
+      ]
+    },
+    "NDCG@10": {
+      "mean": 0.3739236368414084,
+      "std": 0.004384831107729174,
+      "fold_values": [
+        0.37488739891558837,
+        0.37400117395448224,
+        0.37493826472378394,
+        0.36853963986134164,
+        0.37741111561585194,
+        0.38052537819306503,
+        0.37737317153313615,
+        0.3752131013035932,
+        0.3663494556626244,
+        0.3699976686506168
+      ]
+    },
+    "MRR": {
+      "mean": 0.44889141075415673,
+      "std": 0.006089010341764929,
+      "fold_values": [
+        0.45490041224211186,
+        0.44719553787336414,
+        0.4502804243872146,
+        0.44134167320449896,
+        0.455986728583527,
+        0.45327610365708865,
+        0.452854615296246,
+        0.44724547914305623,
+        0.4367363655737542,
+        0.44909676758070544
+      ]
+    },
+    "P@1": {
+      "mean": 0.3578883147604799,
+      "std": 0.005847723111296908,
+      "fold_values": [
+        0.37000596302921884,
+        0.3574620196604111,
+        0.35889843055966836,
+        0.35010236911377596,
+        0.3603443158207183,
+        0.3589369158878505,
+        0.358367829686576,
+        0.35758286887650337,
+        0.3483606557377049,
+        0.3588217792323713
+      ]
+    },
+    "R@10": {
+      "mean": 0.42682199790484426,
+      "std": 0.005650154629800412,
+      "fold_values": [
+        0.42453960337758845,
+        0.42608464689367226,
+        0.42713438635465745,
+        0.4195966432704005,
+        0.42973557279933233,
+        0.43882252328845706,
+        0.4300376345367991,
+        0.42949066657714596,
+        0.42102405678509125,
+        0.42175424516529847
+      ]
+    },
+    "HR@10": {
+      "mean": 0.6236057021441768,
+      "std": 0.008802028097841601,
+      "fold_values": [
+        0.6219439475253429,
+        0.6193029490616622,
+        0.6224459579508439,
+        0.61099736765136,
+        0.6375779162956366,
+        0.6363901869158879,
+        0.6289178001182733,
+        0.6242299794661191,
+        0.6124121779859485,
+        0.6218387384706933
+      ]
+    }
+  },
+  "fold_reports": [
+    {
+      "status": "complete",
+      "fold": 1,
+      "fold_source": "hergepred_official_cv10",
+      "contract_sha256": "ae44347e9725f49e74159f6844bd2696def0a24e736b82bf98f2ae054feaaec4",
+      "train_sha256": "b0584212c6acd0cddd888f128d4295e4bc4e003d669f08d797fee4dc4625269a",
+      "test_sha256": "f3e8228a812983dde9d271ecb85c4853a2c542b27caf5d4007a9f34cea3d520f",
+      "evaluated_diseases": 3354,
+      "candidate_pairs": 28750818,
+      "macro": {
+        "AP": 0.325230699836149,
+        "NDCG@10": 0.37488739891558837,
+        "MRR": 0.45490041224211186,
+        "P@1": 0.37000596302921884,
+        "R@10": 0.42453960337758845,
+        "HR@10": 0.6219439475253429
+      },
+      "ranks_sha256": "91bbd8d262e31d579d7988e295eb9dbd62a92210e0833db372f3283164dca33f",
+      "method_variant": "BLANT-Predict k=4, author example orbit 11:11 (L3 closure); fixed before evaluation",
+      "scores_sha256": "b1b8389bc4d2edb207cc76a37b430c79daaecf75f15f13cb5c96e74697028193",
+      "current_invocation_seconds": 1212.6705419869977
+    },
+    {
+      "status": "complete",
+      "fold": 2,
+      "fold_source": "hergepred_official_cv10",
+      "contract_sha256": "ae44347e9725f49e74159f6844bd2696def0a24e736b82bf98f2ae054feaaec4",
+      "train_sha256": "40efc99cb6db3b622846d552e601ee07157b47928da78fac1f4785e21e21ee86",
+      "test_sha256": "c3e6048b5582182405e94db2f771ad5b29e068eaac0c74cfafee0b633d70f49e",
+      "evaluated_diseases": 3357,
+      "candidate_pairs": 28729658,
+      "macro": {
+        "AP": 0.32489463034565863,
+        "NDCG@10": 0.37400117395448224,
+        "MRR": 0.44719553787336414,
+        "P@1": 0.3574620196604111,
+        "R@10": 0.42608464689367226,
+        "HR@10": 0.6193029490616622
+      },
+      "ranks_sha256": "1d3f4104875a6f0f19fa577f9bea16656dc76c088207f18e09079a28af12449c",
+      "method_variant": "BLANT-Predict k=4, author example orbit 11:11 (L3 closure); fixed before evaluation",
+      "scores_sha256": "4164e04e7c483f7554313be67ae3bacfa4e9a7a17b2d765b9af15ed90793fb93",
+      "current_invocation_seconds": 1218.967172158009
+    },
+    {
+      "status": "complete",
+      "fold": 3,
+      "fold_source": "hergepred_official_cv10",
+      "contract_sha256": "ae44347e9725f49e74159f6844bd2696def0a24e736b82bf98f2ae054feaaec4",
+      "train_sha256": "f69422bcad7bf78613847052300e5b5a97f4962e95c1564382aa80f5ba718f1f",
+      "test_sha256": "c43d2df9845c4c514956d769023ea0f338812fad4d10b5a20e6af9843f455e2d",
+      "evaluated_diseases": 3377,
+      "candidate_pairs": 28941432,
+      "macro": {
+        "AP": 0.3256586018636374,
+        "NDCG@10": 0.37493826472378394,
+        "MRR": 0.4502804243872146,
+        "P@1": 0.35889843055966836,
+        "R@10": 0.42713438635465745,
+        "HR@10": 0.6224459579508439
+      },
+      "ranks_sha256": "57e6e0616f02d9058a712bebcbd7a7c7a4686c0498715200a34d0dfebe1bf1f2",
+      "method_variant": "BLANT-Predict k=4, author example orbit 11:11 (L3 closure); fixed before evaluation",
+      "scores_sha256": "6dbda8479284b7dfed9c9e940eb9f6a442d48661fbd8cbed698519c3acea53ea",
+      "current_invocation_seconds": 1271.8503716450068
+    },
+    {
+      "status": "complete",
+      "fold": 4,
+      "fold_source": "hergepred_official_cv10",
+      "contract_sha256": "ae44347e9725f49e74159f6844bd2696def0a24e736b82bf98f2ae054feaaec4",
+      "train_sha256": "5508db3e80a9409849b1dffcfbc278de7f8e12dd8aac758f2a0921d7b4e3630d",
+      "test_sha256": "9afa14afbbb1c302313929bb24683f196b722da500b0653a8d67a05f4a694e50",
+      "evaluated_diseases": 3419,
+      "candidate_pairs": 29237604,
+      "macro": {
+        "AP": 0.32115597708166677,
+        "NDCG@10": 0.36853963986134164,
+        "MRR": 0.44134167320449896,
+        "P@1": 0.35010236911377596,
+        "R@10": 0.4195966432704005,
+        "HR@10": 0.61099736765136
+      },
+      "ranks_sha256": "46140c0f335aace6bce95d26de2bb15078819e13898d57cd3acb5700ef49e3e6",
+      "method_variant": "BLANT-Predict k=4, author example orbit 11:11 (L3 closure); fixed before evaluation",
+      "scores_sha256": "df992c9491ed01d0e7dc58d2accc9cc6824777cf1263dc1930113fea9fd9cbe5",
+      "current_invocation_seconds": 1193.4475915590301
+    },
+    {
+      "status": "complete",
+      "fold": 5,
+      "fold_source": "hergepred_official_cv10",
+      "contract_sha256": "ae44347e9725f49e74159f6844bd2696def0a24e736b82bf98f2ae054feaaec4",
+      "train_sha256": "7d395fd8ebb3c8004230c434d3c6b3e4e1ddf3e9d2a628c4dd54111a96c4c60c",
+      "test_sha256": "3fca812ae5c59fe53777cabf4b9b6e3d8963a1df946f6dd03b61ca78dc4915a1",
+      "evaluated_diseases": 3369,
+      "candidate_pairs": 28913028,
+      "macro": {
+        "AP": 0.3254500523340677,
+        "NDCG@10": 0.37741111561585194,
+        "MRR": 0.455986728583527,
+        "P@1": 0.3603443158207183,
+        "R@10": 0.42973557279933233,
+        "HR@10": 0.6375779162956366
+      },
+      "ranks_sha256": "1a2b168ac2949ee30289581f9ee0dbb45b4705f403fc646a11dcea420f07085c",
+      "method_variant": "BLANT-Predict k=4, author example orbit 11:11 (L3 closure); fixed before evaluation",
+      "scores_sha256": "027e536c2d59fc7af9a6235b226a4598bc41cba4bd7c9973186e43381cf26958",
+      "current_invocation_seconds": 1204.5430366380024
+    },
+    {
+      "status": "complete",
+      "fold": 6,
+      "fold_source": "hergepred_official_cv10",
+      "contract_sha256": "ae44347e9725f49e74159f6844bd2696def0a24e736b82bf98f2ae054feaaec4",
+      "train_sha256": "6df165b6d937f1b0270db491d340c84d0e475ace3fa9ada738b1cae557771409",
+      "test_sha256": "06d672e254b776e01d5b568671ad2be36640a198b237af0dc566da6aec0dc22e",
+      "evaluated_diseases": 3424,
+      "candidate_pairs": 29420827,
+      "macro": {
+        "AP": 0.3277309880045855,
+        "NDCG@10": 0.38052537819306503,
+        "MRR": 0.45327610365708865,
+        "P@1": 0.3589369158878505,
+        "R@10": 0.43882252328845706,
+        "HR@10": 0.6363901869158879
+      },
+      "ranks_sha256": "f9f0940dd2e5711246a37d6f6a405d96998cbfa4abbda54971050d86a8230223",
+      "method_variant": "BLANT-Predict k=4, author example orbit 11:11 (L3 closure); fixed before evaluation",
+      "scores_sha256": "db01d2ae0459446034ce077c40930db060d6dfa7f69dbe39eaa377253bf16a4e",
+      "current_invocation_seconds": 1197.1670277329977
+    },
+    {
+      "status": "complete",
+      "fold": 7,
+      "fold_source": "hergepred_official_cv10",
+      "contract_sha256": "ae44347e9725f49e74159f6844bd2696def0a24e736b82bf98f2ae054feaaec4",
+      "train_sha256": "f504c98deea63bde9acc1d4cd6ea540cb75c21aeb622c8b17e47dd5aa64721e6",
+      "test_sha256": "ed31e6ec1d72c1617299151fec97c132b1cb83e1983a00b6426c76d292d7bf3c",
+      "evaluated_diseases": 3382,
+      "candidate_pairs": 28933720,
+      "macro": {
+        "AP": 0.3274358563457496,
+        "NDCG@10": 0.37737317153313615,
+        "MRR": 0.452854615296246,
+        "P@1": 0.358367829686576,
+        "R@10": 0.4300376345367991,
+        "HR@10": 0.6289178001182733
+      },
+      "ranks_sha256": "7a814e226667911f0118370f24cc5c795be03c42de7f680b00f056aab048520b",
+      "method_variant": "BLANT-Predict k=4, author example orbit 11:11 (L3 closure); fixed before evaluation",
+      "scores_sha256": "c288692237699bf793cfb6e818973210986f5799f2ceb54366f9c828574b65a4",
+      "current_invocation_seconds": 1198.927731379983
+    },
+    {
+      "status": "complete",
+      "fold": 8,
+      "fold_source": "hergepred_official_cv10",
+      "contract_sha256": "ae44347e9725f49e74159f6844bd2696def0a24e736b82bf98f2ae054feaaec4",
+      "train_sha256": "6f66ea12065829f713df6a20c2499f865926ff7797ec64e7f6737cbf39377b71",
+      "test_sha256": "a9aea0c3f8d9199b55fe329e8450851c5d8b222659bb145e2661954d3952b687",
+      "evaluated_diseases": 3409,
+      "candidate_pairs": 29107686,
+      "macro": {
+        "AP": 0.3263800699060092,
+        "NDCG@10": 0.3752131013035932,
+        "MRR": 0.44724547914305623,
+        "P@1": 0.35758286887650337,
+        "R@10": 0.42949066657714596,
+        "HR@10": 0.6242299794661191
+      },
+      "ranks_sha256": "8ed96e5c1d467c48637f7a6cb18ee09ad4d710c12c8bd21aba19c8eeee45ab42",
+      "method_variant": "BLANT-Predict k=4, author example orbit 11:11 (L3 closure); fixed before evaluation",
+      "scores_sha256": "879977cf9406ff1007032c466c96146468ca8b5f7b975c02a141928983991f23",
+      "current_invocation_seconds": 1214.504306679999
+    },
+    {
+      "status": "complete",
+      "fold": 9,
+      "fold_source": "hergepred_official_cv10",
+      "contract_sha256": "ae44347e9725f49e74159f6844bd2696def0a24e736b82bf98f2ae054feaaec4",
+      "train_sha256": "56058accc41f0ce7e14655c31d9f71076c6a336c4f48b9b69eaf8505f9086525",
+      "test_sha256": "06de5b66b89ab6e4dd46c4750c3d4c72d0512c8f5c357561a6fd1c69769a894f",
+      "evaluated_diseases": 3416,
+      "candidate_pairs": 29300250,
+      "macro": {
+        "AP": 0.3175508522224938,
+        "NDCG@10": 0.3663494556626244,
+        "MRR": 0.4367363655737542,
+        "P@1": 0.3483606557377049,
+        "R@10": 0.42102405678509125,
+        "HR@10": 0.6124121779859485
+      },
+      "ranks_sha256": "ce807ec3beaac3e3eb967940a502816a93ec8fc676559cf996e4686bff26b7f6",
+      "method_variant": "BLANT-Predict k=4, author example orbit 11:11 (L3 closure); fixed before evaluation",
+      "scores_sha256": "c64a70fd148c164940bd9df2ec9424b49059f2c511257186866a31eca81ed4c7",
+      "current_invocation_seconds": 1249.8602233970305
+    },
+    {
+      "status": "complete",
+      "fold": 10,
+      "fold_source": "hergepred_official_cv10",
+      "contract_sha256": "ae44347e9725f49e74159f6844bd2696def0a24e736b82bf98f2ae054feaaec4",
+      "train_sha256": "29235a9a46fb40f6329479ec77d9f6943da162fc81c4e37e7a14a460ff45f259",
+      "test_sha256": "3bb2ac9a5afe1a141cb9a08ea03c82a0df39c803242a95ff09b82af246330f7e",
+      "evaluated_diseases": 3361,
+      "candidate_pairs": 28763802,
+      "macro": {
+        "AP": 0.31913694695150235,
+        "NDCG@10": 0.3699976686506168,
+        "MRR": 0.44909676758070544,
+        "P@1": 0.3588217792323713,
+        "R@10": 0.42175424516529847,
+        "HR@10": 0.6218387384706933
+      },
+      "ranks_sha256": "af66c1546f5ea5b03f58c9035305b33e3bbab9e82adbe9cc48c44c9f624d6307",
+      "method_variant": "BLANT-Predict k=4, author example orbit 11:11 (L3 closure); fixed before evaluation",
+      "scores_sha256": "ffa28ab6a0283ce0a01290b87a0073a14186b5073907ae295f743d0e60c396bb",
+      "current_invocation_seconds": 1189.613236997975
+    }
+  ],
+  "aggregation": "disease macro within fold; equal weights across all ten folds; sample SD ddof=1"
+}

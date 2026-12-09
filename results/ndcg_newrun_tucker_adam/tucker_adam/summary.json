@@ -1,0 +1,2418 @@
+{
+  "version": "ndcg-supplement-v1",
+  "contract_sha256": "d72f505ec8d7eae1f9b859ebf3d891652447131004e8e0e15156a2de78103339",
+  "run_kind": "NEW_TRAINING_NDCG_ONLY_DO_NOT_MERGE_WITH_OLD_AP",
+  "status": "complete",
+  "publication_ready": true,
+  "folds_completed": 10,
+  "requested_folds": 10,
+  "std_ddof": 1,
+  "summary": {
+    "tucker_adam": {
+      "NDCG@10": {
+        "mean": 0.33626390099808406,
+        "std": 0.002633905319312871,
+        "fold_values": [
+          0.3400953219701795,
+          0.33933691556482803,
+          0.3385106658746875,
+          0.33621106730527067,
+          0.33232844777674275,
+          0.33378929039249344,
+          0.3373718683079514,
+          0.33639884229667055,
+          0.33314100018604725,
+          0.33545559030596933
+        ]
+      }
+    }
+  },
+  "fold_reports": [
+    {
+      "identity": {
+        "contract_sha256": "d72f505ec8d7eae1f9b859ebf3d891652447131004e8e0e15156a2de78103339",
+        "model": "tucker_adam",
+        "fold": 1,
+        "query_signature": "5ccffdbc3c93f35ece665100c420cc372f7ef33224d2c1347c4e480eb15e36d2",
+        "source": {
+          "kind": "new_training_run",
+          "path": "/root/HGB-LORE-GDA/results/ndcg_newrun_tucker_adam/tucker_adam/fold_01/trained_model.pt",
+          "sha256": "a783b8f282aacf79516d354daea1489f4f9c16bb4c6b8c2cac5b52feda707112",
+          "original_run": false,
+          "pair_with_original_metrics": false
+        }
+      },
+      "status": "complete",
+      "fold": 1,
+      "evaluated_diseases": 3354,
+      "candidate_pairs": 28750818,
+      "macro": {
+        "tucker_adam": {
+          "NDCG@10": 0.3400953219701795
+        }
+      },
+      "original_metrics_recalculated": false,
+      "training_started": true,
+      "source": {
+        "kind": "new_training_run",
+        "path": "/root/HGB-LORE-GDA/results/ndcg_newrun_tucker_adam/tucker_adam/fold_01/trained_model.pt",
+        "sha256": "a783b8f282aacf79516d354daea1489f4f9c16bb4c6b8c2cac5b52feda707112",
+        "original_run": false,
+        "pair_with_original_metrics": false
+      },
+      "ranks_sha256": "4db1ac8979050b9465d7cb32ddc7578709c0d4090fcd47753bdc60e42f6faf57",
+      "training_performed_this_invocation": true,
+      "training": {
+        "model": "tucker",
+        "entity_dim": 200,
+        "relation_dim": 200,
+        "epochs": 200,
+        "batch_size": 128,
+        "learning_rate": 0.0005,
+        "regularization": 0.0,
+        "validate_every": 5,
+        "patience": 4,
+        "validation_ratio": 0.1,
+        "refit": true,
+        "tucker_input_dropout": 0.3,
+        "tucker_hidden_dropout1": 0.4,
+        "tucker_hidden_dropout2": 0.5,
+        "tucker_label_smoothing": 0.1,
+        "optimizer": "Adam",
+        "device": "cuda",
+        "seed": 20260826,
+        "fit_label_edges": 103963,
+        "validation_label_edges": 13775,
+        "refit_label_edges": 117738,
+        "selected_epoch": 200,
+        "selection_validation": [
+          {
+            "epoch": 5,
+            "macro_AP": 0.0013151919426066016
+          },
+          {
+            "epoch": 10,
+            "macro_AP": 0.0017799386057917568
+          },
+          {
+            "epoch": 15,
+            "macro_AP": 0.014943742413298313
+          },
+          {
+            "epoch": 20,
+            "macro_AP": 0.019594612155322468
+          },
+          {
+            "epoch": 25,
+            "macro_AP": 0.019262591498439095
+          },
+          {
+            "epoch": 30,
+            "macro_AP": 0.02057273399390695
+          },
+          {
+            "epoch": 35,
+            "macro_AP": 0.021356352738417784
+          },
+          {
+            "epoch": 40,
+            "macro_AP": 0.022005320939109452
+          },
+          {
+            "epoch": 45,
+            "macro_AP": 0.023897308882969464
+          },
+          {
+            "epoch": 50,
+            "macro_AP": 0.025671194094800103
+          },
+          {
+            "epoch": 55,
+            "macro_AP": 0.024792684638150982
+          },
+          {
+            "epoch": 60,
+            "macro_AP": 0.02934160202378699
+          },
+          {
+            "epoch": 65,
+            "macro_AP": 0.035341213516684775
+          },
+          {
+            "epoch": 70,
+            "macro_AP": 0.04548219337546574
+          },
+          {
+            "epoch": 75,
+            "macro_AP": 0.05047635927016729
+          },
+          {
+            "epoch": 80,
+            "macro_AP": 0.06327321514934116
+          },
+          {
+            "epoch": 85,
+            "macro_AP": 0.07650865069322474
+          },
+          {
+            "epoch": 90,
+            "macro_AP": 0.08405248528876118
+          },
+          {
+            "epoch": 95,
+            "macro_AP": 0.09863815500911007
+          },
+          {
+            "epoch": 100,
+            "macro_AP": 0.1111761493377675
+          },
+          {
+            "epoch": 105,
+            "macro_AP": 0.1250544046303005
+          },
+          {
+            "epoch": 110,
+            "macro_AP": 0.13398889330260935
+          },
+          {
+            "epoch": 115,
+            "macro_AP": 0.14899897960971284
+          },
+          {
+            "epoch": 120,
+            "macro_AP": 0.15899948825735583
+          },
+          {
+            "epoch": 125,
+            "macro_AP": 0.16823267627577096
+          },
+          {
+            "epoch": 130,
+            "macro_AP": 0.17826456829441356
+          },
+          {
+            "epoch": 135,
+            "macro_AP": 0.18888830727520006
+          },
+          {
+            "epoch": 140,
+            "macro_AP": 0.193685433725656
+          },
+          {
+            "epoch": 145,
+            "macro_AP": 0.19980610496180384
+          },
+          {
+            "epoch": 150,
+            "macro_AP": 0.20375133413647115
+          },
+          {
+            "epoch": 155,
+            "macro_AP": 0.21044666494490175
+          },
+          {
+            "epoch": 160,
+            "macro_AP": 0.21229238732912503
+          },
+          {
+            "epoch": 165,
+            "macro_AP": 0.21546769538616245
+          },
+          {
+            "epoch": 170,
+            "macro_AP": 0.22286083931601025
+          },
+          {
+            "epoch": 175,
+            "macro_AP": 0.2239202559892887
+          },
+          {
+            "epoch": 180,
+            "macro_AP": 0.22354932778581596
+          },
+          {
+            "epoch": 185,
+            "macro_AP": 0.23071512184643916
+          },
+          {
+            "epoch": 190,
+            "macro_AP": 0.23226537060818783
+          },
+          {
+            "epoch": 195,
+            "macro_AP": 0.2331049727034997
+          },
+          {
+            "epoch": 200,
+            "macro_AP": 0.23587577905996948
+          }
+        ],
+        "selection_final_loss": 0.00103223078501787,
+        "refit_final_loss": 0.0010829035206087179,
+        "entities": 33628,
+        "forward_relations": 2,
+        "training_triples_with_reciprocals": 605138,
+        "extra_relation_sources": [
+          {
+            "logical_name": "disease-symptom",
+            "file": "/root/HGB-LORE-GDA/对比试验/KDGene/KDGene-master/src_data/disease-symptom.txt",
+            "triples": 184831,
+            "sha256": "5965f6e7249cd4bb3bf2eab92cc07517628991fd061b66fc6ace3c6e1a0354e5"
+          }
+        ],
+        "test_selection_forbidden": true,
+        "label_split_contract": "only disease_gene labels are folded; every declared extra relation is fixed external KG context and is recorded separately"
+      },
+      "run_kind": "NEW_TRAINING_NDCG_ONLY",
+      "pair_with_original_metrics": false
+    },
+    {
+      "identity": {
+        "contract_sha256": "d72f505ec8d7eae1f9b859ebf3d891652447131004e8e0e15156a2de78103339",
+        "model": "tucker_adam",
+        "fold": 2,
+        "query_signature": "f75c293ef73dacede1b709f32896c9beac6850cb5ea2eae624c123094683006c",
+        "source": {
+          "kind": "new_training_run",
+          "path": "/root/HGB-LORE-GDA/results/ndcg_newrun_tucker_adam/tucker_adam/fold_02/trained_model.pt",
+          "sha256": "7e41f10eeebe8745f35e191b8f5460f11ccde205db0196bb461bb034589b4e76",
+          "original_run": false,
+          "pair_with_original_metrics": false
+        }
+      },
+      "status": "complete",
+      "fold": 2,
+      "evaluated_diseases": 3357,
+      "candidate_pairs": 28729658,
+      "macro": {
+        "tucker_adam": {
+          "NDCG@10": 0.33933691556482803
+        }
+      },
+      "original_metrics_recalculated": false,
+      "training_started": true,
+      "source": {
+        "kind": "new_training_run",
+        "path": "/root/HGB-LORE-GDA/results/ndcg_newrun_tucker_adam/tucker_adam/fold_02/trained_model.pt",
+        "sha256": "7e41f10eeebe8745f35e191b8f5460f11ccde205db0196bb461bb034589b4e76",
+        "original_run": false,
+        "pair_with_original_metrics": false
+      },
+      "ranks_sha256": "9f869363775d6f53ec313b7b0c6ad70a86f5da84f9c7c106b799fc9755fac112",
+      "training_performed_this_invocation": true,
+      "training": {
+        "model": "tucker",
+        "entity_dim": 200,
+        "relation_dim": 200,
+        "epochs": 200,
+        "batch_size": 128,
+        "learning_rate": 0.0005,
+        "regularization": 0.0,
+        "validate_every": 5,
+        "patience": 4,
+        "validation_ratio": 0.1,
+        "refit": true,
+        "tucker_input_dropout": 0.3,
+        "tucker_hidden_dropout1": 0.4,
+        "tucker_hidden_dropout2": 0.5,
+        "tucker_label_smoothing": 0.1,
+        "optimizer": "Adam",
+        "device": "cuda",
+        "seed": 20260827,
+        "fit_label_edges": 103958,
+        "validation_label_edges": 13780,
+        "refit_label_edges": 117738,
+        "selected_epoch": 200,
+        "selection_validation": [
+          {
+            "epoch": 5,
+            "macro_AP": 0.0013726570487267416
+          },
+          {
+            "epoch": 10,
+            "macro_AP": 0.0023075795820646093
+          },
+          {
+            "epoch": 15,
+            "macro_AP": 0.014367922839510792
+          },
+          {
+            "epoch": 20,
+            "macro_AP": 0.020631581520595188
+          },
+          {
+            "epoch": 25,
+            "macro_AP": 0.022046902829572303
+          },
+          {
+            "epoch": 30,
+            "macro_AP": 0.02254726398756095
+          },
+          {
+            "epoch": 35,
+            "macro_AP": 0.02293383683477003
+          },
+          {
+            "epoch": 40,
+            "macro_AP": 0.019275386190210696
+          },
+          {
+            "epoch": 45,
+            "macro_AP": 0.023508130572194093
+          },
+          {
+            "epoch": 50,
+            "macro_AP": 0.023559709054057347
+          },
+          {
+            "epoch": 55,
+            "macro_AP": 0.025222221252139868
+          },
+          {
+            "epoch": 60,
+            "macro_AP": 0.027822455045928306
+          },
+          {
+            "epoch": 65,
+            "macro_AP": 0.035542435870021025
+          },
+          {
+            "epoch": 70,
+            "macro_AP": 0.043935631250973925
+          },
+          {
+            "epoch": 75,
+            "macro_AP": 0.05514177944555114
+          },
+          {
+            "epoch": 80,
+            "macro_AP": 0.06388720461202876
+          },
+          {
+            "epoch": 85,
+            "macro_AP": 0.06867394166916586
+          },
+          {
+            "epoch": 90,
+            "macro_AP": 0.08233515601639842
+          },
+          {
+            "epoch": 95,
+            "macro_AP": 0.09610863598527847
+          },
+          {
+            "epoch": 100,
+            "macro_AP": 0.11148893289568242
+          },
+          {
+            "epoch": 105,
+            "macro_AP": 0.11729965688035701
+          },
+          {
+            "epoch": 110,
+            "macro_AP": 0.13148035518048823
+          },
+          {
+            "epoch": 115,
+            "macro_AP": 0.13967356521986088
+          },
+          {
+            "epoch": 120,
+            "macro_AP": 0.1482301819345422
+          },
+          {
+            "epoch": 125,
+            "macro_AP": 0.15886879135300858
+          },
+          {
+            "epoch": 130,
+            "macro_AP": 0.1733747524214488
+          },
+          {
+            "epoch": 135,
+            "macro_AP": 0.18129376763497823
+          },
+          {
+            "epoch": 140,
+            "macro_AP": 0.17890354695999391
+          },
+          {
+            "epoch": 145,
+            "macro_AP": 0.18829676484518515
+          },
+          {
+            "epoch": 150,
+            "macro_AP": 0.19908372854025355
+          },
+          {
+            "epoch": 155,
+            "macro_AP": 0.20169608997981156
+          },
+          {
+            "epoch": 160,
+            "macro_AP": 0.2068832926862647
+          },
+          {
+            "epoch": 165,
+            "macro_AP": 0.20784227172671532
+          },
+          {
+            "epoch": 170,
+            "macro_AP": 0.2093694826153071
+          },
+          {
+            "epoch": 175,
+            "macro_AP": 0.21464542755535349
+          },
+          {
+            "epoch": 180,
+            "macro_AP": 0.2145151866754697
+          },
+          {
+            "epoch": 185,
+            "macro_AP": 0.22546240445722332
+          },
+          {
+            "epoch": 190,
+            "macro_AP": 0.221787698123726
+          },
+          {
+            "epoch": 195,
+            "macro_AP": 0.22646096707362495
+          },
+          {
+            "epoch": 200,
+            "macro_AP": 0.22680037488892102
+          }
+        ],
+        "selection_final_loss": 0.0010445137149298507,
+        "refit_final_loss": 0.0010877388061512963,
+        "entities": 33628,
+        "forward_relations": 2,
+        "training_triples_with_reciprocals": 605138,
+        "extra_relation_sources": [
+          {
+            "logical_name": "disease-symptom",
+            "file": "/root/HGB-LORE-GDA/对比试验/KDGene/KDGene-master/src_data/disease-symptom.txt",
+            "triples": 184831,
+            "sha256": "5965f6e7249cd4bb3bf2eab92cc07517628991fd061b66fc6ace3c6e1a0354e5"
+          }
+        ],
+        "test_selection_forbidden": true,
+        "label_split_contract": "only disease_gene labels are folded; every declared extra relation is fixed external KG context and is recorded separately"
+      },
+      "run_kind": "NEW_TRAINING_NDCG_ONLY",
+      "pair_with_original_metrics": false
+    },
+    {
+      "identity": {
+        "contract_sha256": "d72f505ec8d7eae1f9b859ebf3d891652447131004e8e0e15156a2de78103339",
+        "model": "tucker_adam",
+        "fold": 3,
+        "query_signature": "2c2061e4b221d12c579a3f9c3e822c8b634cd0682f85f5f087fa952fe1e9a506",
+        "source": {
+          "kind": "new_training_run",
+          "path": "/root/HGB-LORE-GDA/results/ndcg_newrun_tucker_adam/tucker_adam/fold_03/trained_model.pt",
+          "sha256": "44d2787e74a655fa7397212818a598525ab0b3983a9480c7e98df380ca70154d",
+          "original_run": false,
+          "pair_with_original_metrics": false
+        }
+      },
+      "status": "complete",
+      "fold": 3,
+      "evaluated_diseases": 3377,
+      "candidate_pairs": 28941432,
+      "macro": {
+        "tucker_adam": {
+          "NDCG@10": 0.3385106658746875
+        }
+      },
+      "original_metrics_recalculated": false,
+      "training_started": true,
+      "source": {
+        "kind": "new_training_run",
+        "path": "/root/HGB-LORE-GDA/results/ndcg_newrun_tucker_adam/tucker_adam/fold_03/trained_model.pt",
+        "sha256": "44d2787e74a655fa7397212818a598525ab0b3983a9480c7e98df380ca70154d",
+        "original_run": false,
+        "pair_with_original_metrics": false
+      },
+      "ranks_sha256": "a1da7c28856f9cdd167e6ad6a7c8c2556315ac574e60aeac68613e20e4876d88",
+      "training_performed_this_invocation": true,
+      "training": {
+        "model": "tucker",
+        "entity_dim": 200,
+        "relation_dim": 200,
+        "epochs": 200,
+        "batch_size": 128,
+        "learning_rate": 0.0005,
+        "regularization": 0.0,
+        "validate_every": 5,
+        "patience": 4,
+        "validation_ratio": 0.1,
+        "refit": true,
+        "tucker_input_dropout": 0.3,
+        "tucker_hidden_dropout1": 0.4,
+        "tucker_hidden_dropout2": 0.5,
+        "tucker_label_smoothing": 0.1,
+        "optimizer": "Adam",
+        "device": "cuda",
+        "seed": 20260828,
+        "fit_label_edges": 103968,
+        "validation_label_edges": 13770,
+        "refit_label_edges": 117738,
+        "selected_epoch": 195,
+        "selection_validation": [
+          {
+            "epoch": 5,
+            "macro_AP": 0.0018105835019552436
+          },
+          {
+            "epoch": 10,
+            "macro_AP": 0.002201761018145353
+          },
+          {
+            "epoch": 15,
+            "macro_AP": 0.012154785676211435
+          },
+          {
+            "epoch": 20,
+            "macro_AP": 0.018873095528551403
+          },
+          {
+            "epoch": 25,
+            "macro_AP": 0.01906933042019768
+          },
+          {
+            "epoch": 30,
+            "macro_AP": 0.019841567184972014
+          },
+          {
+            "epoch": 35,
+            "macro_AP": 0.019672704698832585
+          },
+          {
+            "epoch": 40,
+            "macro_AP": 0.020839756078225524
+          },
+          {
+            "epoch": 45,
+            "macro_AP": 0.021796927232922397
+          },
+          {
+            "epoch": 50,
+            "macro_AP": 0.02278338589487098
+          },
+          {
+            "epoch": 55,
+            "macro_AP": 0.024197676633629213
+          },
+          {
+            "epoch": 60,
+            "macro_AP": 0.026823652599717515
+          },
+          {
+            "epoch": 65,
+            "macro_AP": 0.034317301918161694
+          },
+          {
+            "epoch": 70,
+            "macro_AP": 0.0383126924982369
+          },
+          {
+            "epoch": 75,
+            "macro_AP": 0.04838259388491256
+          },
+          {
+            "epoch": 80,
+            "macro_AP": 0.0579340054664853
+          },
+          {
+            "epoch": 85,
+            "macro_AP": 0.06710689589383416
+          },
+          {
+            "epoch": 90,
+            "macro_AP": 0.08045513273396494
+          },
+          {
+            "epoch": 95,
+            "macro_AP": 0.09057138440646917
+          },
+          {
+            "epoch": 100,
+            "macro_AP": 0.1067442233620417
+          },
+          {
+            "epoch": 105,
+            "macro_AP": 0.12211121610070018
+          },
+          {
+            "epoch": 110,
+            "macro_AP": 0.13498980319827325
+          },
+          {
+            "epoch": 115,
+            "macro_AP": 0.1453895721170691
+          },
+          {
+            "epoch": 120,
+            "macro_AP": 0.15664584457084346
+          },
+          {
+            "epoch": 125,
+            "macro_AP": 0.16428180958954872
+          },
+          {
+            "epoch": 130,
+            "macro_AP": 0.17589118975363682
+          },
+          {
+            "epoch": 135,
+            "macro_AP": 0.18614096043067063
+          },
+          {
+            "epoch": 140,
+            "macro_AP": 0.19457912716560877
+          },
+          {
+            "epoch": 145,
+            "macro_AP": 0.197642401459015
+          },
+          {
+            "epoch": 150,
+            "macro_AP": 0.20593032584935222
+          },
+          {
+            "epoch": 155,
+            "macro_AP": 0.20997592588526948
+          },
+          {
+            "epoch": 160,
+            "macro_AP": 0.21337869184914637
+          },
+          {
+            "epoch": 165,
+            "macro_AP": 0.2151690310023413
+          },
+          {
+            "epoch": 170,
+            "macro_AP": 0.22203354216674498
+          },
+          {
+            "epoch": 175,
+            "macro_AP": 0.2243601239946448
+          },
+          {
+            "epoch": 180,
+            "macro_AP": 0.22722585657191297
+          },
+          {
+            "epoch": 185,
+            "macro_AP": 0.23091335996366308
+          },
+          {
+            "epoch": 190,
+            "macro_AP": 0.23365345661830325
+          },
+          {
+            "epoch": 195,
+            "macro_AP": 0.23545460172085975
+          },
+          {
+            "epoch": 200,
+            "macro_AP": 0.23381213568818646
+          }
+        ],
+        "selection_final_loss": 0.0010385113799994026,
+        "refit_final_loss": 0.0010837669665067409,
+        "entities": 33628,
+        "forward_relations": 2,
+        "training_triples_with_reciprocals": 605138,
+        "extra_relation_sources": [
+          {
+            "logical_name": "disease-symptom",
+            "file": "/root/HGB-LORE-GDA/对比试验/KDGene/KDGene-master/src_data/disease-symptom.txt",
+            "triples": 184831,
+            "sha256": "5965f6e7249cd4bb3bf2eab92cc07517628991fd061b66fc6ace3c6e1a0354e5"
+          }
+        ],
+        "test_selection_forbidden": true,
+        "label_split_contract": "only disease_gene labels are folded; every declared extra relation is fixed external KG context and is recorded separately"
+      },
+      "run_kind": "NEW_TRAINING_NDCG_ONLY",
+      "pair_with_original_metrics": false
+    },
+    {
+      "identity": {
+        "contract_sha256": "d72f505ec8d7eae1f9b859ebf3d891652447131004e8e0e15156a2de78103339",
+        "model": "tucker_adam",
+        "fold": 4,
+        "query_signature": "5707632180babed4245fd0072e7fc603ea9a6b2305b0882d76c5a6a5dafb8bb4",
+        "source": {
+          "kind": "new_training_run",
+          "path": "/root/HGB-LORE-GDA/results/ndcg_newrun_tucker_adam/tucker_adam/fold_04/trained_model.pt",
+          "sha256": "ee96fd067e7951c7efd660691c8b87c5e580fa9b48fb9985cb9b231b2a505b2c",
+          "original_run": false,
+          "pair_with_original_metrics": false
+        }
+      },
+      "status": "complete",
+      "fold": 4,
+      "evaluated_diseases": 3419,
+      "candidate_pairs": 29237604,
+      "macro": {
+        "tucker_adam": {
+          "NDCG@10": 0.33621106730527067
+        }
+      },
+      "original_metrics_recalculated": false,
+      "training_started": true,
+      "source": {
+        "kind": "new_training_run",
+        "path": "/root/HGB-LORE-GDA/results/ndcg_newrun_tucker_adam/tucker_adam/fold_04/trained_model.pt",
+        "sha256": "ee96fd067e7951c7efd660691c8b87c5e580fa9b48fb9985cb9b231b2a505b2c",
+        "original_run": false,
+        "pair_with_original_metrics": false
+      },
+      "ranks_sha256": "a8a163679c863a2f5d62585b136781d7c70acca5929a1ca4124fe0cfbdeadb7f",
+      "training_performed_this_invocation": true,
+      "training": {
+        "model": "tucker",
+        "entity_dim": 200,
+        "relation_dim": 200,
+        "epochs": 200,
+        "batch_size": 128,
+        "learning_rate": 0.0005,
+        "regularization": 0.0,
+        "validate_every": 5,
+        "patience": 4,
+        "validation_ratio": 0.1,
+        "refit": true,
+        "tucker_input_dropout": 0.3,
+        "tucker_hidden_dropout1": 0.4,
+        "tucker_hidden_dropout2": 0.5,
+        "tucker_label_smoothing": 0.1,
+        "optimizer": "Adam",
+        "device": "cuda",
+        "seed": 20260829,
+        "fit_label_edges": 103958,
+        "validation_label_edges": 13780,
+        "refit_label_edges": 117738,
+        "selected_epoch": 200,
+        "selection_validation": [
+          {
+            "epoch": 5,
+            "macro_AP": 0.00160853884385154
+          },
+          {
+            "epoch": 10,
+            "macro_AP": 0.0019117570046784944
+          },
+          {
+            "epoch": 15,
+            "macro_AP": 0.011728371149980935
+          },
+          {
+            "epoch": 20,
+            "macro_AP": 0.017992961462171313
+          },
+          {
+            "epoch": 25,
+            "macro_AP": 0.018852574529646653
+          },
+          {
+            "epoch": 30,
+            "macro_AP": 0.019063660396075675
+          },
+          {
+            "epoch": 35,
+            "macro_AP": 0.018046315574373882
+          },
+          {
+            "epoch": 40,
+            "macro_AP": 0.019188544543163252
+          },
+          {
+            "epoch": 45,
+            "macro_AP": 0.02167999414081962
+          },
+          {
+            "epoch": 50,
+            "macro_AP": 0.023084689243176814
+          },
+          {
+            "epoch": 55,
+            "macro_AP": 0.023242158203471436
+          },
+          {
+            "epoch": 60,
+            "macro_AP": 0.028181955263833075
+          },
+          {
+            "epoch": 65,
+            "macro_AP": 0.03212641521999633
+          },
+          {
+            "epoch": 70,
+            "macro_AP": 0.04114753553900612
+          },
+          {
+            "epoch": 75,
+            "macro_AP": 0.05055529081551483
+          },
+          {
+            "epoch": 80,
+            "macro_AP": 0.06131923289220642
+          },
+          {
+            "epoch": 85,
+            "macro_AP": 0.06831216917124061
+          },
+          {
+            "epoch": 90,
+            "macro_AP": 0.08085651851524184
+          },
+          {
+            "epoch": 95,
+            "macro_AP": 0.09644834571753313
+          },
+          {
+            "epoch": 100,
+            "macro_AP": 0.11329113871643241
+          },
+          {
+            "epoch": 105,
+            "macro_AP": 0.12911638736040457
+          },
+          {
+            "epoch": 110,
+            "macro_AP": 0.14075391842925167
+          },
+          {
+            "epoch": 115,
+            "macro_AP": 0.15172425037102624
+          },
+          {
+            "epoch": 120,
+            "macro_AP": 0.15831629719376178
+          },
+          {
+            "epoch": 125,
+            "macro_AP": 0.17573448045697554
+          },
+          {
+            "epoch": 130,
+            "macro_AP": 0.1812772370429882
+          },
+          {
+            "epoch": 135,
+            "macro_AP": 0.18565264190624117
+          },
+          {
+            "epoch": 140,
+            "macro_AP": 0.19489710819115327
+          },
+          {
+            "epoch": 145,
+            "macro_AP": 0.19678933927203285
+          },
+          {
+            "epoch": 150,
+            "macro_AP": 0.20411584888881487
+          },
+          {
+            "epoch": 155,
+            "macro_AP": 0.20792334484701014
+          },
+          {
+            "epoch": 160,
+            "macro_AP": 0.2146103992664618
+          },
+          {
+            "epoch": 165,
+            "macro_AP": 0.22027058489157852
+          },
+          {
+            "epoch": 170,
+            "macro_AP": 0.21778381423618473
+          },
+          {
+            "epoch": 175,
+            "macro_AP": 0.21994020777685147
+          },
+          {
+            "epoch": 180,
+            "macro_AP": 0.22468738712754596
+          },
+          {
+            "epoch": 185,
+            "macro_AP": 0.22998240529995861
+          },
+          {
+            "epoch": 190,
+            "macro_AP": 0.23004887501944996
+          },
+          {
+            "epoch": 195,
+            "macro_AP": 0.23173068390610044
+          },
+          {
+            "epoch": 200,
+            "macro_AP": 0.23678805028297267
+          }
+        ],
+        "selection_final_loss": 0.001041197608436993,
+        "refit_final_loss": 0.0010852847073309884,
+        "entities": 33628,
+        "forward_relations": 2,
+        "training_triples_with_reciprocals": 605138,
+        "extra_relation_sources": [
+          {
+            "logical_name": "disease-symptom",
+            "file": "/root/HGB-LORE-GDA/对比试验/KDGene/KDGene-master/src_data/disease-symptom.txt",
+            "triples": 184831,
+            "sha256": "5965f6e7249cd4bb3bf2eab92cc07517628991fd061b66fc6ace3c6e1a0354e5"
+          }
+        ],
+        "test_selection_forbidden": true,
+        "label_split_contract": "only disease_gene labels are folded; every declared extra relation is fixed external KG context and is recorded separately"
+      },
+      "run_kind": "NEW_TRAINING_NDCG_ONLY",
+      "pair_with_original_metrics": false
+    },
+    {
+      "identity": {
+        "contract_sha256": "d72f505ec8d7eae1f9b859ebf3d891652447131004e8e0e15156a2de78103339",
+        "model": "tucker_adam",
+        "fold": 5,
+        "query_signature": "fb80664fbb145d459b929d4266fc10806596d890a97a0fdf6e2e602c40f45a19",
+        "source": {
+          "kind": "new_training_run",
+          "path": "/root/HGB-LORE-GDA/results/ndcg_newrun_tucker_adam/tucker_adam/fold_05/trained_model.pt",
+          "sha256": "83dcc6fde4c294f101f73cea09d773419b09c461c9a45e2d942f3502177ad778",
+          "original_run": false,
+          "pair_with_original_metrics": false
+        }
+      },
+      "status": "complete",
+      "fold": 5,
+      "evaluated_diseases": 3369,
+      "candidate_pairs": 28913028,
+      "macro": {
+        "tucker_adam": {
+          "NDCG@10": 0.33232844777674275
+        }
+      },
+      "original_metrics_recalculated": false,
+      "training_started": true,
+      "source": {
+        "kind": "new_training_run",
+        "path": "/root/HGB-LORE-GDA/results/ndcg_newrun_tucker_adam/tucker_adam/fold_05/trained_model.pt",
+        "sha256": "83dcc6fde4c294f101f73cea09d773419b09c461c9a45e2d942f3502177ad778",
+        "original_run": false,
+        "pair_with_original_metrics": false
+      },
+      "ranks_sha256": "801a93bfe84273a434c3c077873deecd0bdadb3622ccfa4465df2f682ea90615",
+      "training_performed_this_invocation": true,
+      "training": {
+        "model": "tucker",
+        "entity_dim": 200,
+        "relation_dim": 200,
+        "epochs": 200,
+        "batch_size": 128,
+        "learning_rate": 0.0005,
+        "regularization": 0.0,
+        "validate_every": 5,
+        "patience": 4,
+        "validation_ratio": 0.1,
+        "refit": true,
+        "tucker_input_dropout": 0.3,
+        "tucker_hidden_dropout1": 0.4,
+        "tucker_hidden_dropout2": 0.5,
+        "tucker_label_smoothing": 0.1,
+        "optimizer": "Adam",
+        "device": "cuda",
+        "seed": 20260830,
+        "fit_label_edges": 103978,
+        "validation_label_edges": 13760,
+        "refit_label_edges": 117738,
+        "selected_epoch": 200,
+        "selection_validation": [
+          {
+            "epoch": 5,
+            "macro_AP": 0.0019267834536646142
+          },
+          {
+            "epoch": 10,
+            "macro_AP": 0.0023244234691401633
+          },
+          {
+            "epoch": 15,
+            "macro_AP": 0.012026629578871083
+          },
+          {
+            "epoch": 20,
+            "macro_AP": 0.020093579026602155
+          },
+          {
+            "epoch": 25,
+            "macro_AP": 0.021238691470223295
+          },
+          {
+            "epoch": 30,
+            "macro_AP": 0.020110648192115454
+          },
+          {
+            "epoch": 35,
+            "macro_AP": 0.02023706683073921
+          },
+          {
+            "epoch": 40,
+            "macro_AP": 0.022365078491647865
+          },
+          {
+            "epoch": 45,
+            "macro_AP": 0.022497407836096914
+          },
+          {
+            "epoch": 50,
+            "macro_AP": 0.02279842646808398
+          },
+          {
+            "epoch": 55,
+            "macro_AP": 0.02480296326417624
+          },
+          {
+            "epoch": 60,
+            "macro_AP": 0.03019566051968928
+          },
+          {
+            "epoch": 65,
+            "macro_AP": 0.031956250252357855
+          },
+          {
+            "epoch": 70,
+            "macro_AP": 0.04002609628377208
+          },
+          {
+            "epoch": 75,
+            "macro_AP": 0.050062447337598015
+          },
+          {
+            "epoch": 80,
+            "macro_AP": 0.06059097683504045
+          },
+          {
+            "epoch": 85,
+            "macro_AP": 0.07332125943268876
+          },
+          {
+            "epoch": 90,
+            "macro_AP": 0.08500304772040299
+          },
+          {
+            "epoch": 95,
+            "macro_AP": 0.09764744415139108
+          },
+          {
+            "epoch": 100,
+            "macro_AP": 0.11254504869695921
+          },
+          {
+            "epoch": 105,
+            "macro_AP": 0.12538416730019655
+          },
+          {
+            "epoch": 110,
+            "macro_AP": 0.13758535408760367
+          },
+          {
+            "epoch": 115,
+            "macro_AP": 0.1484379182737485
+          },
+          {
+            "epoch": 120,
+            "macro_AP": 0.16002335191512793
+          },
+          {
+            "epoch": 125,
+            "macro_AP": 0.16824134319699421
+          },
+          {
+            "epoch": 130,
+            "macro_AP": 0.17788657606787603
+          },
+          {
+            "epoch": 135,
+            "macro_AP": 0.18551902620618574
+          },
+          {
+            "epoch": 140,
+            "macro_AP": 0.1902377337897249
+          },
+          {
+            "epoch": 145,
+            "macro_AP": 0.19581320060731935
+          },
+          {
+            "epoch": 150,
+            "macro_AP": 0.2035513263773345
+          },
+          {
+            "epoch": 155,
+            "macro_AP": 0.20926348430203112
+          },
+          {
+            "epoch": 160,
+            "macro_AP": 0.21210322933768147
+          },
+          {
+            "epoch": 165,
+            "macro_AP": 0.21333063012673262
+          },
+          {
+            "epoch": 170,
+            "macro_AP": 0.21830445157112277
+          },
+          {
+            "epoch": 175,
+            "macro_AP": 0.22238366116290675
+          },
+          {
+            "epoch": 180,
+            "macro_AP": 0.22589320449792072
+          },
+          {
+            "epoch": 185,
+            "macro_AP": 0.22551331086211973
+          },
+          {
+            "epoch": 190,
+            "macro_AP": 0.2291597463200387
+          },
+          {
+            "epoch": 195,
+            "macro_AP": 0.2306246103063598
+          },
+          {
+            "epoch": 200,
+            "macro_AP": 0.23297580305299478
+          }
+        ],
+        "selection_final_loss": 0.0010436277486928476,
+        "refit_final_loss": 0.0010774431678950542,
+        "entities": 33628,
+        "forward_relations": 2,
+        "training_triples_with_reciprocals": 605138,
+        "extra_relation_sources": [
+          {
+            "logical_name": "disease-symptom",
+            "file": "/root/HGB-LORE-GDA/对比试验/KDGene/KDGene-master/src_data/disease-symptom.txt",
+            "triples": 184831,
+            "sha256": "5965f6e7249cd4bb3bf2eab92cc07517628991fd061b66fc6ace3c6e1a0354e5"
+          }
+        ],
+        "test_selection_forbidden": true,
+        "label_split_contract": "only disease_gene labels are folded; every declared extra relation is fixed external KG context and is recorded separately"
+      },
+      "run_kind": "NEW_TRAINING_NDCG_ONLY",
+      "pair_with_original_metrics": false
+    },
+    {
+      "identity": {
+        "contract_sha256": "d72f505ec8d7eae1f9b859ebf3d891652447131004e8e0e15156a2de78103339",
+        "model": "tucker_adam",
+        "fold": 6,
+        "query_signature": "da50f89da12bd0d24351be7a469d9ba611330d339f43a3e33705d89cfe0da842",
+        "source": {
+          "kind": "new_training_run",
+          "path": "/root/HGB-LORE-GDA/results/ndcg_newrun_tucker_adam/tucker_adam/fold_06/trained_model.pt",
+          "sha256": "f699dacb1775cd6eac940016c402244e87be82fde2b87444fb07bcf7fa974746",
+          "original_run": false,
+          "pair_with_original_metrics": false
+        }
+      },
+      "status": "complete",
+      "fold": 6,
+      "evaluated_diseases": 3424,
+      "candidate_pairs": 29420827,
+      "macro": {
+        "tucker_adam": {
+          "NDCG@10": 0.33378929039249344
+        }
+      },
+      "original_metrics_recalculated": false,
+      "training_started": true,
+      "source": {
+        "kind": "new_training_run",
+        "path": "/root/HGB-LORE-GDA/results/ndcg_newrun_tucker_adam/tucker_adam/fold_06/trained_model.pt",
+        "sha256": "f699dacb1775cd6eac940016c402244e87be82fde2b87444fb07bcf7fa974746",
+        "original_run": false,
+        "pair_with_original_metrics": false
+      },
+      "ranks_sha256": "a386ea554fd84925d88a0d060983d8ba496519beeaf568162238733303135585",
+      "training_performed_this_invocation": true,
+      "training": {
+        "model": "tucker",
+        "entity_dim": 200,
+        "relation_dim": 200,
+        "epochs": 200,
+        "batch_size": 128,
+        "learning_rate": 0.0005,
+        "regularization": 0.0,
+        "validate_every": 5,
+        "patience": 4,
+        "validation_ratio": 0.1,
+        "refit": true,
+        "tucker_input_dropout": 0.3,
+        "tucker_hidden_dropout1": 0.4,
+        "tucker_hidden_dropout2": 0.5,
+        "tucker_label_smoothing": 0.1,
+        "optimizer": "Adam",
+        "device": "cuda",
+        "seed": 20260831,
+        "fit_label_edges": 103984,
+        "validation_label_edges": 13754,
+        "refit_label_edges": 117738,
+        "selected_epoch": 200,
+        "selection_validation": [
+          {
+            "epoch": 5,
+            "macro_AP": 0.00128411243406697
+          },
+          {
+            "epoch": 10,
+            "macro_AP": 0.002030544795038292
+          },
+          {
+            "epoch": 15,
+            "macro_AP": 0.010932179511861333
+          },
+          {
+            "epoch": 20,
+            "macro_AP": 0.01939147984344854
+          },
+          {
+            "epoch": 25,
+            "macro_AP": 0.01952841323455109
+          },
+          {
+            "epoch": 30,
+            "macro_AP": 0.02103260118033982
+          },
+          {
+            "epoch": 35,
+            "macro_AP": 0.020930945654727594
+          },
+          {
+            "epoch": 40,
+            "macro_AP": 0.020242009943725353
+          },
+          {
+            "epoch": 45,
+            "macro_AP": 0.02075912415675438
+          },
+          {
+            "epoch": 50,
+            "macro_AP": 0.023921286524516878
+          },
+          {
+            "epoch": 55,
+            "macro_AP": 0.024696131447729915
+          },
+          {
+            "epoch": 60,
+            "macro_AP": 0.028182960040815754
+          },
+          {
+            "epoch": 65,
+            "macro_AP": 0.033983472349169846
+          },
+          {
+            "epoch": 70,
+            "macro_AP": 0.04156361659167644
+          },
+          {
+            "epoch": 75,
+            "macro_AP": 0.048414052238859785
+          },
+          {
+            "epoch": 80,
+            "macro_AP": 0.06134335708879474
+          },
+          {
+            "epoch": 85,
+            "macro_AP": 0.07188885413641077
+          },
+          {
+            "epoch": 90,
+            "macro_AP": 0.07942031884866285
+          },
+          {
+            "epoch": 95,
+            "macro_AP": 0.09793240829906567
+          },
+          {
+            "epoch": 100,
+            "macro_AP": 0.11371625624006877
+          },
+          {
+            "epoch": 105,
+            "macro_AP": 0.12484751345017638
+          },
+          {
+            "epoch": 110,
+            "macro_AP": 0.14056887098400977
+          },
+          {
+            "epoch": 115,
+            "macro_AP": 0.14931173151991348
+          },
+          {
+            "epoch": 120,
+            "macro_AP": 0.16106537516998173
+          },
+          {
+            "epoch": 125,
+            "macro_AP": 0.17053376605002868
+          },
+          {
+            "epoch": 130,
+            "macro_AP": 0.1813607840369779
+          },
+          {
+            "epoch": 135,
+            "macro_AP": 0.18517214406926583
+          },
+          {
+            "epoch": 140,
+            "macro_AP": 0.19481885105303628
+          },
+          {
+            "epoch": 145,
+            "macro_AP": 0.19827724445607553
+          },
+          {
+            "epoch": 150,
+            "macro_AP": 0.20797791634883073
+          },
+          {
+            "epoch": 155,
+            "macro_AP": 0.20917426663928645
+          },
+          {
+            "epoch": 160,
+            "macro_AP": 0.21357547488363932
+          },
+          {
+            "epoch": 165,
+            "macro_AP": 0.21521024119211646
+          },
+          {
+            "epoch": 170,
+            "macro_AP": 0.2210068905610828
+          },
+          {
+            "epoch": 175,
+            "macro_AP": 0.2237501574693101
+          },
+          {
+            "epoch": 180,
+            "macro_AP": 0.22663969491016836
+          },
+          {
+            "epoch": 185,
+            "macro_AP": 0.2328069609308211
+          },
+          {
+            "epoch": 190,
+            "macro_AP": 0.22986169017259941
+          },
+          {
+            "epoch": 195,
+            "macro_AP": 0.2327237769349695
+          },
+          {
+            "epoch": 200,
+            "macro_AP": 0.23345312738524363
+          }
+        ],
+        "selection_final_loss": 0.0010369661686608926,
+        "refit_final_loss": 0.001080407710680064,
+        "entities": 33628,
+        "forward_relations": 2,
+        "training_triples_with_reciprocals": 605138,
+        "extra_relation_sources": [
+          {
+            "logical_name": "disease-symptom",
+            "file": "/root/HGB-LORE-GDA/对比试验/KDGene/KDGene-master/src_data/disease-symptom.txt",
+            "triples": 184831,
+            "sha256": "5965f6e7249cd4bb3bf2eab92cc07517628991fd061b66fc6ace3c6e1a0354e5"
+          }
+        ],
+        "test_selection_forbidden": true,
+        "label_split_contract": "only disease_gene labels are folded; every declared extra relation is fixed external KG context and is recorded separately"
+      },
+      "run_kind": "NEW_TRAINING_NDCG_ONLY",
+      "pair_with_original_metrics": false
+    },
+    {
+      "identity": {
+        "contract_sha256": "d72f505ec8d7eae1f9b859ebf3d891652447131004e8e0e15156a2de78103339",
+        "model": "tucker_adam",
+        "fold": 7,
+        "query_signature": "39ba6f96d54cb30b68c9d19366cc46cb9d53b1cae47397afe90d4563d002b958",
+        "source": {
+          "kind": "new_training_run",
+          "path": "/root/HGB-LORE-GDA/results/ndcg_newrun_tucker_adam/tucker_adam/fold_07/trained_model.pt",
+          "sha256": "e43b86ef40077e4a1ae1d31f1acad9e7881d2e3efd770e56911206bcd7eb8c43",
+          "original_run": false,
+          "pair_with_original_metrics": false
+        }
+      },
+      "status": "complete",
+      "fold": 7,
+      "evaluated_diseases": 3382,
+      "candidate_pairs": 28933720,
+      "macro": {
+        "tucker_adam": {
+          "NDCG@10": 0.3373718683079514
+        }
+      },
+      "original_metrics_recalculated": false,
+      "training_started": true,
+      "source": {
+        "kind": "new_training_run",
+        "path": "/root/HGB-LORE-GDA/results/ndcg_newrun_tucker_adam/tucker_adam/fold_07/trained_model.pt",
+        "sha256": "e43b86ef40077e4a1ae1d31f1acad9e7881d2e3efd770e56911206bcd7eb8c43",
+        "original_run": false,
+        "pair_with_original_metrics": false
+      },
+      "ranks_sha256": "0649beaa7fab359e45df3fe56b66aef581caa80356c6084254bedcc6f129e883",
+      "training_performed_this_invocation": true,
+      "training": {
+        "model": "tucker",
+        "entity_dim": 200,
+        "relation_dim": 200,
+        "epochs": 200,
+        "batch_size": 128,
+        "learning_rate": 0.0005,
+        "regularization": 0.0,
+        "validate_every": 5,
+        "patience": 4,
+        "validation_ratio": 0.1,
+        "refit": true,
+        "tucker_input_dropout": 0.3,
+        "tucker_hidden_dropout1": 0.4,
+        "tucker_hidden_dropout2": 0.5,
+        "tucker_label_smoothing": 0.1,
+        "optimizer": "Adam",
+        "device": "cuda",
+        "seed": 20260832,
+        "fit_label_edges": 103947,
+        "validation_label_edges": 13791,
+        "refit_label_edges": 117738,
+        "selected_epoch": 195,
+        "selection_validation": [
+          {
+            "epoch": 5,
+            "macro_AP": 0.0011688488721289972
+          },
+          {
+            "epoch": 10,
+            "macro_AP": 0.0019296626667959782
+          },
+          {
+            "epoch": 15,
+            "macro_AP": 0.01392551648379687
+          },
+          {
+            "epoch": 20,
+            "macro_AP": 0.017451980806988055
+          },
+          {
+            "epoch": 25,
+            "macro_AP": 0.018771865123698418
+          },
+          {
+            "epoch": 30,
+            "macro_AP": 0.019414808095711812
+          },
+          {
+            "epoch": 35,
+            "macro_AP": 0.018964523200113752
+          },
+          {
+            "epoch": 40,
+            "macro_AP": 0.0193594721427549
+          },
+          {
+            "epoch": 45,
+            "macro_AP": 0.020373858609558947
+          },
+          {
+            "epoch": 50,
+            "macro_AP": 0.022003478429234006
+          },
+          {
+            "epoch": 55,
+            "macro_AP": 0.024900003371928634
+          },
+          {
+            "epoch": 60,
+            "macro_AP": 0.026959473577197184
+          },
+          {
+            "epoch": 65,
+            "macro_AP": 0.033259471746076116
+          },
+          {
+            "epoch": 70,
+            "macro_AP": 0.04029038267734999
+          },
+          {
+            "epoch": 75,
+            "macro_AP": 0.04812440298901883
+          },
+          {
+            "epoch": 80,
+            "macro_AP": 0.05930173467906623
+          },
+          {
+            "epoch": 85,
+            "macro_AP": 0.07066823036769153
+          },
+          {
+            "epoch": 90,
+            "macro_AP": 0.08037538008623221
+          },
+          {
+            "epoch": 95,
+            "macro_AP": 0.09627126240772287
+          },
+          {
+            "epoch": 100,
+            "macro_AP": 0.11049273137158254
+          },
+          {
+            "epoch": 105,
+            "macro_AP": 0.12173422345285008
+          },
+          {
+            "epoch": 110,
+            "macro_AP": 0.13611018418917653
+          },
+          {
+            "epoch": 115,
+            "macro_AP": 0.14564466442353957
+          },
+          {
+            "epoch": 120,
+            "macro_AP": 0.15740446047746026
+          },
+          {
+            "epoch": 125,
+            "macro_AP": 0.17254919093261356
+          },
+          {
+            "epoch": 130,
+            "macro_AP": 0.17591007276330056
+          },
+          {
+            "epoch": 135,
+            "macro_AP": 0.18357562267585328
+          },
+          {
+            "epoch": 140,
+            "macro_AP": 0.18821532573094543
+          },
+          {
+            "epoch": 145,
+            "macro_AP": 0.19706104200408975
+          },
+          {
+            "epoch": 150,
+            "macro_AP": 0.19929113015737637
+          },
+          {
+            "epoch": 155,
+            "macro_AP": 0.20462568243921778
+          },
+          {
+            "epoch": 160,
+            "macro_AP": 0.21092637410615758
+          },
+          {
+            "epoch": 165,
+            "macro_AP": 0.21209487553731113
+          },
+          {
+            "epoch": 170,
+            "macro_AP": 0.2157734784235148
+          },
+          {
+            "epoch": 175,
+            "macro_AP": 0.21610644213225902
+          },
+          {
+            "epoch": 180,
+            "macro_AP": 0.21924176547462323
+          },
+          {
+            "epoch": 185,
+            "macro_AP": 0.22317426989133904
+          },
+          {
+            "epoch": 190,
+            "macro_AP": 0.22442767763572127
+          },
+          {
+            "epoch": 195,
+            "macro_AP": 0.23167300480014297
+          },
+          {
+            "epoch": 200,
+            "macro_AP": 0.22646553539024686
+          }
+        ],
+        "selection_final_loss": 0.0010434513899228502,
+        "refit_final_loss": 0.0010908590943711858,
+        "entities": 33628,
+        "forward_relations": 2,
+        "training_triples_with_reciprocals": 605138,
+        "extra_relation_sources": [
+          {
+            "logical_name": "disease-symptom",
+            "file": "/root/HGB-LORE-GDA/对比试验/KDGene/KDGene-master/src_data/disease-symptom.txt",
+            "triples": 184831,
+            "sha256": "5965f6e7249cd4bb3bf2eab92cc07517628991fd061b66fc6ace3c6e1a0354e5"
+          }
+        ],
+        "test_selection_forbidden": true,
+        "label_split_contract": "only disease_gene labels are folded; every declared extra relation is fixed external KG context and is recorded separately"
+      },
+      "run_kind": "NEW_TRAINING_NDCG_ONLY",
+      "pair_with_original_metrics": false
+    },
+    {
+      "identity": {
+        "contract_sha256": "d72f505ec8d7eae1f9b859ebf3d891652447131004e8e0e15156a2de78103339",
+        "model": "tucker_adam",
+        "fold": 8,
+        "query_signature": "26418c6997f9006a870bd2c101f514312007886f7b391b4501eaec4026b5f8b0",
+        "source": {
+          "kind": "new_training_run",
+          "path": "/root/HGB-LORE-GDA/results/ndcg_newrun_tucker_adam/tucker_adam/fold_08/trained_model.pt",
+          "sha256": "1c3283620fb5976b00c121e172a0bd00b44c8a9951b0d394140da5c2cd4eb72a",
+          "original_run": false,
+          "pair_with_original_metrics": false
+        }
+      },
+      "status": "complete",
+      "fold": 8,
+      "evaluated_diseases": 3409,
+      "candidate_pairs": 29107686,
+      "macro": {
+        "tucker_adam": {
+          "NDCG@10": 0.33639884229667055
+        }
+      },
+      "original_metrics_recalculated": false,
+      "training_started": true,
+      "source": {
+        "kind": "new_training_run",
+        "path": "/root/HGB-LORE-GDA/results/ndcg_newrun_tucker_adam/tucker_adam/fold_08/trained_model.pt",
+        "sha256": "1c3283620fb5976b00c121e172a0bd00b44c8a9951b0d394140da5c2cd4eb72a",
+        "original_run": false,
+        "pair_with_original_metrics": false
+      },
+      "ranks_sha256": "23a92b8708a470cab4a243803f02a38ee041e0252cc2af6f5a3cb87d64352ba4",
+      "training_performed_this_invocation": true,
+      "training": {
+        "model": "tucker",
+        "entity_dim": 200,
+        "relation_dim": 200,
+        "epochs": 200,
+        "batch_size": 128,
+        "learning_rate": 0.0005,
+        "regularization": 0.0,
+        "validate_every": 5,
+        "patience": 4,
+        "validation_ratio": 0.1,
+        "refit": true,
+        "tucker_input_dropout": 0.3,
+        "tucker_hidden_dropout1": 0.4,
+        "tucker_hidden_dropout2": 0.5,
+        "tucker_label_smoothing": 0.1,
+        "optimizer": "Adam",
+        "device": "cuda",
+        "seed": 20260833,
+        "fit_label_edges": 104018,
+        "validation_label_edges": 13720,
+        "refit_label_edges": 117738,
+        "selected_epoch": 200,
+        "selection_validation": [
+          {
+            "epoch": 5,
+            "macro_AP": 0.001098356850234685
+          },
+          {
+            "epoch": 10,
+            "macro_AP": 0.0017836024457359083
+          },
+          {
+            "epoch": 15,
+            "macro_AP": 0.013981971036574467
+          },
+          {
+            "epoch": 20,
+            "macro_AP": 0.018404249858374452
+          },
+          {
+            "epoch": 25,
+            "macro_AP": 0.020064754003990944
+          },
+          {
+            "epoch": 30,
+            "macro_AP": 0.021136002042015167
+          },
+          {
+            "epoch": 35,
+            "macro_AP": 0.019946989442805308
+          },
+          {
+            "epoch": 40,
+            "macro_AP": 0.018498254983476955
+          },
+          {
+            "epoch": 45,
+            "macro_AP": 0.021661564382289285
+          },
+          {
+            "epoch": 50,
+            "macro_AP": 0.023057653622862585
+          },
+          {
+            "epoch": 55,
+            "macro_AP": 0.024147091082008774
+          },
+          {
+            "epoch": 60,
+            "macro_AP": 0.028990781210473462
+          },
+          {
+            "epoch": 65,
+            "macro_AP": 0.03479493251090848
+          },
+          {
+            "epoch": 70,
+            "macro_AP": 0.04018374245184155
+          },
+          {
+            "epoch": 75,
+            "macro_AP": 0.04778043455655452
+          },
+          {
+            "epoch": 80,
+            "macro_AP": 0.05842043429496451
+          },
+          {
+            "epoch": 85,
+            "macro_AP": 0.07093442047794185
+          },
+          {
+            "epoch": 90,
+            "macro_AP": 0.07998381005398733
+          },
+          {
+            "epoch": 95,
+            "macro_AP": 0.09185949238345999
+          },
+          {
+            "epoch": 100,
+            "macro_AP": 0.11035975985779792
+          },
+          {
+            "epoch": 105,
+            "macro_AP": 0.1225668734836109
+          },
+          {
+            "epoch": 110,
+            "macro_AP": 0.13040209178164278
+          },
+          {
+            "epoch": 115,
+            "macro_AP": 0.14536883073160425
+          },
+          {
+            "epoch": 120,
+            "macro_AP": 0.1544264683363043
+          },
+          {
+            "epoch": 125,
+            "macro_AP": 0.1650710201685869
+          },
+          {
+            "epoch": 130,
+            "macro_AP": 0.1748083873699564
+          },
+          {
+            "epoch": 135,
+            "macro_AP": 0.1824013123595788
+          },
+          {
+            "epoch": 140,
+            "macro_AP": 0.1856344519536034
+          },
+          {
+            "epoch": 145,
+            "macro_AP": 0.19208782174905106
+          },
+          {
+            "epoch": 150,
+            "macro_AP": 0.1942105463023214
+          },
+          {
+            "epoch": 155,
+            "macro_AP": 0.20360376977527367
+          },
+          {
+            "epoch": 160,
+            "macro_AP": 0.20901008249769001
+          },
+          {
+            "epoch": 165,
+            "macro_AP": 0.21070573912336987
+          },
+          {
+            "epoch": 170,
+            "macro_AP": 0.21037066770615878
+          },
+          {
+            "epoch": 175,
+            "macro_AP": 0.21432850335853518
+          },
+          {
+            "epoch": 180,
+            "macro_AP": 0.21411841568984888
+          },
+          {
+            "epoch": 185,
+            "macro_AP": 0.218751565600473
+          },
+          {
+            "epoch": 190,
+            "macro_AP": 0.22457565135409685
+          },
+          {
+            "epoch": 195,
+            "macro_AP": 0.22380463153729827
+          },
+          {
+            "epoch": 200,
+            "macro_AP": 0.22550524797903126
+          }
+        ],
+        "selection_final_loss": 0.0010362849145372742,
+        "refit_final_loss": 0.001085957317914826,
+        "entities": 33628,
+        "forward_relations": 2,
+        "training_triples_with_reciprocals": 605138,
+        "extra_relation_sources": [
+          {
+            "logical_name": "disease-symptom",
+            "file": "/root/HGB-LORE-GDA/对比试验/KDGene/KDGene-master/src_data/disease-symptom.txt",
+            "triples": 184831,
+            "sha256": "5965f6e7249cd4bb3bf2eab92cc07517628991fd061b66fc6ace3c6e1a0354e5"
+          }
+        ],
+        "test_selection_forbidden": true,
+        "label_split_contract": "only disease_gene labels are folded; every declared extra relation is fixed external KG context and is recorded separately"
+      },
+      "run_kind": "NEW_TRAINING_NDCG_ONLY",
+      "pair_with_original_metrics": false
+    },
+    {
+      "identity": {
+        "contract_sha256": "d72f505ec8d7eae1f9b859ebf3d891652447131004e8e0e15156a2de78103339",
+        "model": "tucker_adam",
+        "fold": 9,
+        "query_signature": "509d46c8262b6942f21d86678191e630c2abd31fe8fe7362ecece7a6164e0fbd",
+        "source": {
+          "kind": "new_training_run",
+          "path": "/root/HGB-LORE-GDA/results/ndcg_newrun_tucker_adam/tucker_adam/fold_09/trained_model.pt",
+          "sha256": "6da4fbb67ef92efee5e61732176df426e406da175ae3ec133517269d353dc89a",
+          "original_run": false,
+          "pair_with_original_metrics": false
+        }
+      },
+      "status": "complete",
+      "fold": 9,
+      "evaluated_diseases": 3416,
+      "candidate_pairs": 29300250,
+      "macro": {
+        "tucker_adam": {
+          "NDCG@10": 0.33314100018604725
+        }
+      },
+      "original_metrics_recalculated": false,
+      "training_started": true,
+      "source": {
+        "kind": "new_training_run",
+        "path": "/root/HGB-LORE-GDA/results/ndcg_newrun_tucker_adam/tucker_adam/fold_09/trained_model.pt",
+        "sha256": "6da4fbb67ef92efee5e61732176df426e406da175ae3ec133517269d353dc89a",
+        "original_run": false,
+        "pair_with_original_metrics": false
+      },
+      "ranks_sha256": "cf1229c7fff6e14e84b4a164ce3d9c4317d769a5c3a3729b16828701858a3f11",
+      "training_performed_this_invocation": true,
+      "training": {
+        "model": "tucker",
+        "entity_dim": 200,
+        "relation_dim": 200,
+        "epochs": 200,
+        "batch_size": 128,
+        "learning_rate": 0.0005,
+        "regularization": 0.0,
+        "validate_every": 5,
+        "patience": 4,
+        "validation_ratio": 0.1,
+        "refit": true,
+        "tucker_input_dropout": 0.3,
+        "tucker_hidden_dropout1": 0.4,
+        "tucker_hidden_dropout2": 0.5,
+        "tucker_label_smoothing": 0.1,
+        "optimizer": "Adam",
+        "device": "cuda",
+        "seed": 20260834,
+        "fit_label_edges": 103978,
+        "validation_label_edges": 13760,
+        "refit_label_edges": 117738,
+        "selected_epoch": 200,
+        "selection_validation": [
+          {
+            "epoch": 5,
+            "macro_AP": 0.0013131139244932626
+          },
+          {
+            "epoch": 10,
+            "macro_AP": 0.003110371759161171
+          },
+          {
+            "epoch": 15,
+            "macro_AP": 0.013814793711910881
+          },
+          {
+            "epoch": 20,
+            "macro_AP": 0.019188362564860346
+          },
+          {
+            "epoch": 25,
+            "macro_AP": 0.0205336576109459
+          },
+          {
+            "epoch": 30,
+            "macro_AP": 0.020178258350047364
+          },
+          {
+            "epoch": 35,
+            "macro_AP": 0.021246145964662132
+          },
+          {
+            "epoch": 40,
+            "macro_AP": 0.022249747797792714
+          },
+          {
+            "epoch": 45,
+            "macro_AP": 0.022523504773842858
+          },
+          {
+            "epoch": 50,
+            "macro_AP": 0.02122777564394703
+          },
+          {
+            "epoch": 55,
+            "macro_AP": 0.023151915724298696
+          },
+          {
+            "epoch": 60,
+            "macro_AP": 0.027454828094816638
+          },
+          {
+            "epoch": 65,
+            "macro_AP": 0.033650640703807
+          },
+          {
+            "epoch": 70,
+            "macro_AP": 0.04347605765508291
+          },
+          {
+            "epoch": 75,
+            "macro_AP": 0.05466966696346923
+          },
+          {
+            "epoch": 80,
+            "macro_AP": 0.06508989754487408
+          },
+          {
+            "epoch": 85,
+            "macro_AP": 0.0687445024357757
+          },
+          {
+            "epoch": 90,
+            "macro_AP": 0.08147959800582666
+          },
+          {
+            "epoch": 95,
+            "macro_AP": 0.09371789834604075
+          },
+          {
+            "epoch": 100,
+            "macro_AP": 0.10463713009574406
+          },
+          {
+            "epoch": 105,
+            "macro_AP": 0.11539534288734317
+          },
+          {
+            "epoch": 110,
+            "macro_AP": 0.13227064355634457
+          },
+          {
+            "epoch": 115,
+            "macro_AP": 0.14490968939567941
+          },
+          {
+            "epoch": 120,
+            "macro_AP": 0.1513907573003157
+          },
+          {
+            "epoch": 125,
+            "macro_AP": 0.15695149303919181
+          },
+          {
+            "epoch": 130,
+            "macro_AP": 0.1652975207521376
+          },
+          {
+            "epoch": 135,
+            "macro_AP": 0.18275279280430481
+          },
+          {
+            "epoch": 140,
+            "macro_AP": 0.1871213641940749
+          },
+          {
+            "epoch": 145,
+            "macro_AP": 0.19153238061391925
+          },
+          {
+            "epoch": 150,
+            "macro_AP": 0.1977231721359614
+          },
+          {
+            "epoch": 155,
+            "macro_AP": 0.2050205768506
+          },
+          {
+            "epoch": 160,
+            "macro_AP": 0.21045632352193563
+          },
+          {
+            "epoch": 165,
+            "macro_AP": 0.21294222741560467
+          },
+          {
+            "epoch": 170,
+            "macro_AP": 0.215741487157553
+          },
+          {
+            "epoch": 175,
+            "macro_AP": 0.2223010720147333
+          },
+          {
+            "epoch": 180,
+            "macro_AP": 0.22207753547461945
+          },
+          {
+            "epoch": 185,
+            "macro_AP": 0.2281543956900922
+          },
+          {
+            "epoch": 190,
+            "macro_AP": 0.22555831435055707
+          },
+          {
+            "epoch": 195,
+            "macro_AP": 0.22875999377099707
+          },
+          {
+            "epoch": 200,
+            "macro_AP": 0.23085610274769106
+          }
+        ],
+        "selection_final_loss": 0.0010384852561979424,
+        "refit_final_loss": 0.001078363273815117,
+        "entities": 33628,
+        "forward_relations": 2,
+        "training_triples_with_reciprocals": 605138,
+        "extra_relation_sources": [
+          {
+            "logical_name": "disease-symptom",
+            "file": "/root/HGB-LORE-GDA/对比试验/KDGene/KDGene-master/src_data/disease-symptom.txt",
+            "triples": 184831,
+            "sha256": "5965f6e7249cd4bb3bf2eab92cc07517628991fd061b66fc6ace3c6e1a0354e5"
+          }
+        ],
+        "test_selection_forbidden": true,
+        "label_split_contract": "only disease_gene labels are folded; every declared extra relation is fixed external KG context and is recorded separately"
+      },
+      "run_kind": "NEW_TRAINING_NDCG_ONLY",
+      "pair_with_original_metrics": false
+    },
+    {
+      "identity": {
+        "contract_sha256": "d72f505ec8d7eae1f9b859ebf3d891652447131004e8e0e15156a2de78103339",
+        "model": "tucker_adam",
+        "fold": 10,
+        "query_signature": "92bc89653fa9d28fe8c62d6b5fe8ee4e8f62a0868a866069c4e94f9422d8ce75",
+        "source": {
+          "kind": "new_training_run",
+          "path": "/root/HGB-LORE-GDA/results/ndcg_newrun_tucker_adam/tucker_adam/fold_10/trained_model.pt",
+          "sha256": "31149ca24e91c2032ececb10c662abcb532997daac71ca1c7b46b32f0d41d782",
+          "original_run": false,
+          "pair_with_original_metrics": false
+        }
+      },
+      "status": "complete",
+      "fold": 10,
+      "evaluated_diseases": 3361,
+      "candidate_pairs": 28763802,
+      "macro": {
+        "tucker_adam": {
+          "NDCG@10": 0.33545559030596933
+        }
+      },
+      "original_metrics_recalculated": false,
+      "training_started": true,
+      "source": {
+        "kind": "new_training_run",
+        "path": "/root/HGB-LORE-GDA/results/ndcg_newrun_tucker_adam/tucker_adam/fold_10/trained_model.pt",
+        "sha256": "31149ca24e91c2032ececb10c662abcb532997daac71ca1c7b46b32f0d41d782",
+        "original_run": false,
+        "pair_with_original_metrics": false
+      },
+      "ranks_sha256": "50c7a68782dc2265a68adfa15a83cde37e82653b859f0afc094f2b8b7bed00ff",
+      "training_performed_this_invocation": true,
+      "training": {
+        "model": "tucker",
+        "entity_dim": 200,
+        "relation_dim": 200,
+        "epochs": 200,
+        "batch_size": 128,
+        "learning_rate": 0.0005,
+        "regularization": 0.0,
+        "validate_every": 5,
+        "patience": 4,
+        "validation_ratio": 0.1,
+        "refit": true,
+        "tucker_input_dropout": 0.3,
+        "tucker_hidden_dropout1": 0.4,
+        "tucker_hidden_dropout2": 0.5,
+        "tucker_label_smoothing": 0.1,
+        "optimizer": "Adam",
+        "device": "cuda",
+        "seed": 20260835,
+        "fit_label_edges": 103948,
+        "validation_label_edges": 13790,
+        "refit_label_edges": 117738,
+        "selected_epoch": 200,
+        "selection_validation": [
+          {
+            "epoch": 5,
+            "macro_AP": 0.0011160451890904755
+          },
+          {
+            "epoch": 10,
+            "macro_AP": 0.001720360928149254
+          },
+          {
+            "epoch": 15,
+            "macro_AP": 0.013920805858818797
+          },
+          {
+            "epoch": 20,
+            "macro_AP": 0.020291038461897934
+          },
+          {
+            "epoch": 25,
+            "macro_AP": 0.020307963655029158
+          },
+          {
+            "epoch": 30,
+            "macro_AP": 0.02045641461882134
+          },
+          {
+            "epoch": 35,
+            "macro_AP": 0.019164184489621143
+          },
+          {
+            "epoch": 40,
+            "macro_AP": 0.019077175236665186
+          },
+          {
+            "epoch": 45,
+            "macro_AP": 0.02380923973631853
+          },
+          {
+            "epoch": 50,
+            "macro_AP": 0.02555666161676329
+          },
+          {
+            "epoch": 55,
+            "macro_AP": 0.02687370825511638
+          },
+          {
+            "epoch": 60,
+            "macro_AP": 0.028591187170956812
+          },
+          {
+            "epoch": 65,
+            "macro_AP": 0.036673914428242436
+          },
+          {
+            "epoch": 70,
+            "macro_AP": 0.04580233124996338
+          },
+          {
+            "epoch": 75,
+            "macro_AP": 0.055333986246920396
+          },
+          {
+            "epoch": 80,
+            "macro_AP": 0.06411254493041614
+          },
+          {
+            "epoch": 85,
+            "macro_AP": 0.0719483806207936
+          },
+          {
+            "epoch": 90,
+            "macro_AP": 0.08397884515180501
+          },
+          {
+            "epoch": 95,
+            "macro_AP": 0.10023651106977541
+          },
+          {
+            "epoch": 100,
+            "macro_AP": 0.11476138088019823
+          },
+          {
+            "epoch": 105,
+            "macro_AP": 0.12754335459481045
+          },
+          {
+            "epoch": 110,
+            "macro_AP": 0.14025417462417636
+          },
+          {
+            "epoch": 115,
+            "macro_AP": 0.14898905741429586
+          },
+          {
+            "epoch": 120,
+            "macro_AP": 0.16105968878386095
+          },
+          {
+            "epoch": 125,
+            "macro_AP": 0.1719408460799847
+          },
+          {
+            "epoch": 130,
+            "macro_AP": 0.1805043973330181
+          },
+          {
+            "epoch": 135,
+            "macro_AP": 0.18788947451106938
+          },
+          {
+            "epoch": 140,
+            "macro_AP": 0.19235749390092727
+          },
+          {
+            "epoch": 145,
+            "macro_AP": 0.2000366294948474
+          },
+          {
+            "epoch": 150,
+            "macro_AP": 0.20662630768959322
+          },
+          {
+            "epoch": 155,
+            "macro_AP": 0.2100154843796188
+          },
+          {
+            "epoch": 160,
+            "macro_AP": 0.2151612865286113
+          },
+          {
+            "epoch": 165,
+            "macro_AP": 0.21608920770543233
+          },
+          {
+            "epoch": 170,
+            "macro_AP": 0.2193037913119463
+          },
+          {
+            "epoch": 175,
+            "macro_AP": 0.22411825418990122
+          },
+          {
+            "epoch": 180,
+            "macro_AP": 0.22584923404557472
+          },
+          {
+            "epoch": 185,
+            "macro_AP": 0.22698570632941367
+          },
+          {
+            "epoch": 190,
+            "macro_AP": 0.22681877050929247
+          },
+          {
+            "epoch": 195,
+            "macro_AP": 0.2327329655318615
+          },
+          {
+            "epoch": 200,
+            "macro_AP": 0.23481764781584646
+          }
+        ],
+        "selection_final_loss": 0.0010383945968670406,
+        "refit_final_loss": 0.001093932339005589,
+        "entities": 33628,
+        "forward_relations": 2,
+        "training_triples_with_reciprocals": 605138,
+        "extra_relation_sources": [
+          {
+            "logical_name": "disease-symptom",
+            "file": "/root/HGB-LORE-GDA/对比试验/KDGene/KDGene-master/src_data/disease-symptom.txt",
+            "triples": 184831,
+            "sha256": "5965f6e7249cd4bb3bf2eab92cc07517628991fd061b66fc6ace3c6e1a0354e5"
+          }
+        ],
+        "test_selection_forbidden": true,
+        "label_split_contract": "only disease_gene labels are folded; every declared extra relation is fixed external KG context and is recorded separately"
+      },
+      "run_kind": "NEW_TRAINING_NDCG_ONLY",
+      "pair_with_original_metrics": false
+    }
+  ],
+  "aggregation": "equal disease weights within fold, then equal fold weights",
+  "final_metrics": [
+    "NDCG@10"
+  ],
+  "original_metrics_recalculated": false,
+  "pair_with_original_metrics": false
+}
